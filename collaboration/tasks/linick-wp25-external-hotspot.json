@@ -1,0 +1,43 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp25-external-hotspot",
+ "revision": 3,
+ "title": "External pseudo-colour UAV thermal hotspot data (PV-HSD-2025) for test colour IR frames",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-18T19:50:00+08:00",
+ "hypothesis": "Training IR is all grey, test has 200 DJI ironbow 640x512 frames where blob z is the only hotspot signal. A spot detector trained on labelled DJI Mavic 3T thermal hotspots (PV-HSD-2025) finds colour-frame hotspots that blob z misses.",
+ "deliverables": [
+  "scripts/wp25_pvhsd_train.py (sequence-grouped re-split, YOLO11s training)",
+  "scripts/wp25_det_scores.py (per-module detector scores on test IR)",
+  "scripts/wp25_det_gate.py (raise colour-frame modules with det >= t)",
+  "cand-wp25-z6-det04-splitir and cand-wp25-z6-det03-splitir (outside Git), official check passed"
+ ],
+ "validation": {
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": "8120ff5a1013e1e3103bee0ab213da3589473119e91b3c85d7ba2ede0bf27e7d",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+ },
+ "budget": {
+  "max_gpu_hours": 4,
+  "max_runs": 6
+ },
+ "experiments": [],
+ "results": {
+  "external_sources": "Used: PV-HSD-2025 (huggingface.co/datasets/MisakaMikoto128/PV-HSD-2025; gitee.com/liuyuanlin6445/pv-hsd-2025; paper PMC13301451; README: academic research use only, Roboflow export marked Public Domain; 4025 DJI Mavic 3T IR images, single class hot_spot) and Ultralytics yolo11s.pt (AGPL-3.0, github.com/ultralytics/assets v8.3.0). Inspected, not used: Mendeley 82vzccxb6y (CC BY 4.0, grey oblique, no labels), Mendeley 5jkd8b3zh5 (CC BY 4.0, 30 H20T ironbow images, no labels), Zenodo 16420123 (CC BY 4.0, panel boxes only).",
+  "detector": "YOLO11s, 60 epochs, 640, sequence-grouped split 3425/600 (the shipped split shares 745 sequences). External val P .70 R .69 mAP50 .70.",
+  "training_ir_check": "Module-level AP on training IR (G01-G04 hotspots): grey frames det .14 vs blob z .71; grey rendered with the test palette det .43 vs blob z .72 (per group det G04 .80 vs .59, G01 .01, G03 .12). The palette render does not reproduce test noise (known from WP15/calibration), so this gate is indicative only.",
+  "test_check": "On 200 test colour frames det and blob z are weakly correlated (Spearman .24): det>=.3 flags 493 modules, 275 of them with z<6. Random crops of det>=.3 & z<6 mostly show distinct white spots on bright modules (palette-compressed spots that blob z misses). Grey test frames untouched (grey hotspots already gated off by WP22).",
+  "model_sweep": "Same sequence split, 60 epochs, 640. External val mAP50: YOLO11s .703, YOLO11m .719, YOLO26m .749. Training IR with test palette, module AP: 11s .434, 11m .304, 26m .530 (blob z .718). Precision of added modules (z<6) on palette training IR and test additions: 11s>=.4 P .34 (+163 test), 26m>=.4 P .21 (+87), mean(11s,26m)>=.35 P .26 (+130), both>=.3 P .27 (+120), union>=.4 P .19 (+174). Inference at 960 instead of 640: 11s AP .434 -> .145. Kept YOLO11s >=.4 at 640.",
+  "candidates": "cand-wp25-z6-det04-splitir = cand-wp23-gate-z6-splitir + 151 colour-frame hotspot modules (det>=.4); cand-wp25-z6-det03-splitir = +262 (det>=.3). Verified: only colour IR frames change, geometry identical, crack/EO/grey IR identical. Break-even precision of an added hotspot is about F1/2 = .15."
+ },
+ "handoff": {
+  "summary": "External labelled DJI thermal hotspots give a detector whose test-colour detections complement blob z.",
+  "next_action": "Upload cand-wp25-z6-det04-splitir; if hotspot rises, try det03 next; then consider larger model / tiled inference.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp25-external-hotspot.json"
+  ]
+ }
+}

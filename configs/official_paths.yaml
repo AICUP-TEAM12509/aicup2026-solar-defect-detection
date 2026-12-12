@@ -1,0 +1,5 @@
+train_base: D:/aicup-solar/data/9_16_train_set/extracted/9_16_train_set
+test_base: D:/aicup-solar/data/9_30_test_set/extracted/9_30_test_set
+supplement: D:/aicup-solar/data/SolarDefectDataset_supplement/extracted/SolarDefectDataset_supplement
+kit: D:/aicup-solar/data/evaluation_kit/extracted/author-kit_1012
+output: D:/aicup-solar/runs/wp7

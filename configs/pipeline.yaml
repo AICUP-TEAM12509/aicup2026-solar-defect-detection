@@ -1,0 +1,12 @@
+# Post-processing chosen on the held-out dense-array fold (fold 2); see collaboration/reports/BASELINE.md.
+# grow is in working-resolution pixels (EO x1, IR x2).
+split:
+  EO: {seed_threshold: 0.95, grow: 0.0, fg_threshold: 10, max_distance: 8.0}
+  IR: {seed_threshold: 0.97, grow: -1.5, fg_threshold: 10, max_distance: 8.0}
+anomaly_threshold: {EO: 0.5, IR: 0.5}
+# LOCAL proxy, not the unpublished official reference count. See TEXT_SELECTION.md.
+reason_selection: {reference_count: 4}
+# crop height/width fed to the module classifiers and the model file suffix trained at that size
+classifier:
+  EO: {size: [192, 320], suffix: "-hr"}
+  IR: {size: [96, 160], suffix: ""}

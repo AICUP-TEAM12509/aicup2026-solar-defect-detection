@@ -1,0 +1,31 @@
+{
+  "python": "3.11.18",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "executable": "/mnt/d/aicup-solar/venvs/linux-wp2-20261116/bin/python",
+  "prefix": "/mnt/d/aicup-solar/venvs/linux-wp2-20261116",
+  "base_prefix": "/mnt/d/aicup-solar/python/cpython-3.11.18-20261110",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "cudnn": 92600,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "architectures": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "geos": "3.14.1",
+  "opencv": "5.0.0",
+  "ultralytics_headless": "8.4.214",
+  "opencv_headless": "5.0.0.93",
+  "sam_extension_present": false,
+  "pytest": {
+    "passed": 45,
+    "deselected": 1,
+    "seconds": 91.87
+  },
+  "full_models_tested": false,
+  "colab_tested": false
+}

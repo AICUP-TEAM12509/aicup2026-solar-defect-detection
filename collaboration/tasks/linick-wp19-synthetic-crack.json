@@ -1,0 +1,25 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp19-synthetic-crack",
+  "revision": 1,
+  "title": "Synthetic EO crack augmentation judged by transfer to unseen crack types",
+  "status": "done",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-17T23:40:00+08:00",
+  "hypothesis": "Test cracks beyond the top ~20 are mostly non-G04 types the classifier never saw (WP17/WP18). Synthetic defects (bright chips 45%, shattered patches 35%, line cracks 20%; styles chosen after viewing training crack crops) may teach crack in general.",
+  "deliverables": [
+    "scripts/wp19_synthetic_crack.py: train without G01 and G07 (only G04 cracks), evaluate AP on held-out G01 surface and G07 impact crops",
+    "Candidate D:/aicup-solar/runs/wp7/submissions/cand-wp19-blob6-synthkeep20 (not uploaded)"
+  ],
+  "validation": {"dataset_version": null, "split_sha256": null, "evaluator_version": null},
+  "budget": {"max_gpu_hours": 2, "max_runs": 8},
+  "experiments": [],
+  "handoff": {
+    "summary": "Unseen-type transfer, two seeds (control -> synthetic 50% of positive draws): G01 surface AP .034/.045 -> .169/.165, AUC .80/.85 -> .95/.95, recall@.1 0 -> .97, oracle F1 .08/.12 -> .38/.36; G07 impact (8 positives) AP 1.0/1.0 -> .91/.92. The pre-declared gate (G01 +.05 and G07 not lower) FAILED on G07; the control was already at the 1.0 ceiling with 8 positives, a gate design flaw recorded here rather than re-judged. Final model (all groups, synth .5) changes the test top-24 a lot (11/24 kept vs 19-20 for seed noise), so the candidate keeps the old model's 20 most confident cracks (the ~90%-precision band) and ranks positions 21-72 by the synthetic model: 52 of 72 crack calls change; hotspot (853) and panel identical to cand-wp12-blob6; format check PASS, sha256 5fd6f1eb. ~0.5 GPU h.",
+    "next_action": "Human decided 2026-11-18: upload cand-wp19-blob6-synthkeep20 as upload 1 instead of cand-wp12-blob6 (hotspot/panel identical, so the blob6 hotspot reading still holds); upload 2 stays cand-wp12-blob8-greyonly. Pre-declared reading of leaderboard crack F1 vs the 72-crack baseline (~.209): higher -> synthetic picks beat the ~15% marginal precision, develop synthetic further (share, styles, seeds); lower or equal -> drop synthetic cracks.",
+    "leaderboard_2026_11_18": "Uploaded. Public LB 0.5910: TIoU_crack .0308 (vs .2090 for the 72-crack baseline), hotspot .2869, panel .9297. Pre-declared reading: lower -> drop synthetic cracks. The 52 synthetic picks added ~0 soft precision. Re-derivation with the official soft metric (src/aicup_solar/official_scoring.py) and the 89-crack superset (.1839) shows the earlier '~90% precision for the top 24' reading was wrong: the 72-crack set has precision <= ~18% and recall >= ~25%, so public crack GT is small (roughly 35-55) and precision, not recall, limits crack F1.",
+    "blockers": [],
+    "evidence": ["scripts/wp19_synthetic_crack.py", "scripts/wp18_crack_candidate.py", "tests/test_wp19_synthetic_crack.py"]
+  }
+}

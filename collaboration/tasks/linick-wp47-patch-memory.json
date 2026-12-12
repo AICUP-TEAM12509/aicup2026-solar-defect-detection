@@ -1,0 +1,74 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp47-patch-memory",
+  "revision": 1,
+  "title": "Crack as patch-level anomaly vs normal-module memory bank (PatchCore/AnomalyDINO style)",
+  "status": "done",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-22T00:30:00+08:00",
+  "hypothesis": "A positional nearest-neighbour memory of normal DINOv2 patch tokens finds crack types unseen in the ~3 cracked modules.",
+  "deliverables": [
+    "scripts/wp47_patch_memory.py",
+    "collaboration/tasks/linick-wp47-patch-memory.json"
+  ],
+  "validation": {
+    "dataset_version": "WP7 EO GT module crops 192x320",
+    "split_sha256": null,
+    "evaluator_version": "held-group AP (all positives + 2000 sampled negatives)"
+  },
+  "budget": {
+    "max_gpu_hours": 0.5,
+    "max_runs": 2
+  },
+  "experiments": [],
+  "results": {
+    "vits14_bank1500": {
+      "G04": {
+        "cnn": 0.8687,
+        "patch": 0.5278,
+        "fused": 0.9108
+      },
+      "G01": {
+        "cnn": 0.0223,
+        "patch": 0.0452,
+        "fused": 0.0471
+      },
+      "G07": {
+        "cnn": 1.0,
+        "patch": 0.6016,
+        "fused": 1.0
+      }
+    },
+    "vitl14_bank1000": {
+      "G04": {
+        "cnn": 0.8685,
+        "patch": 0.4135,
+        "fused": 0.8428
+      },
+      "G01": {
+        "cnn": 0.0223,
+        "patch": 0.0843,
+        "fused": 0.0631
+      },
+      "G07": {
+        "cnn": 1.0,
+        "patch": 0.7116,
+        "fused": 1.0
+      }
+    },
+    "eo_native_module_px": {
+      "long_median": 470,
+      "short_median": 307,
+      "crop_used": "320x192"
+    }
+  },
+  "handoff": {
+    "summary": "Patch memory alone is weaker than the CNN; rank fusion with vits14 lifts held-out G04 AP .869->.911 but G01 (surface speckle) stays ~.05-.08 (prevalence .017), so the unseen crack type is still not found. Crops are ~1.5x downsampled from native 470x307 modules; native-resolution tiles are the remaining untested variant.",
+    "next_action": "Try native-resolution module tiles before giving up on G01; otherwise keep CNN and use fusion only as a G04-type re-ranker.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/tasks/linick-wp47-patch-memory.json"
+    ]
+  }
+}

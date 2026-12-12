@@ -1,0 +1,56 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp40-external-crack",
+ "revision": 1,
+ "title": "External EO damage crops (Roboflow Solar Panel Damage Detection, Public Domain) for crack",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-20T00:30:00+08:00",
+ "hypothesis": "Real damage crops from other panels/sites teach crack morphologies missing from the 3 competition crack entities, lifting held-out G01/G07 AP.",
+ "deliverables": [
+  "scripts/wp40_external_crack.py"
+ ],
+ "validation": {
+  "dataset_version": "Roboflow solar-panel-damage-detection-vfg96 fork v1 (797 imgs, COCO) + 9_16 EO GT crops",
+  "split_sha256": null,
+  "evaluator_version": "leave-one-group-out crack AP, frozen DINOv2-L linear probe (C=.01)"
+ },
+ "budget": {
+  "max_gpu_hours": 0.2,
+  "max_runs": 1
+ },
+ "experiments": [],
+ "results": {
+  "external_crops": {
+   "n": 4857,
+   "physical_damage": 934
+  },
+  "G04": {
+   "cnn_oof": 0.8672,
+   "comp_only": 0.8442,
+   "comp+ext": 0.8128,
+   "ext_only": 0.2004
+  },
+  "G01": {
+   "cnn_oof": 0.0192,
+   "comp_only": 0.0592,
+   "comp+ext": 0.0461,
+   "ext_only": 0.0399
+  },
+  "G07": {
+   "cnn_oof": 1.0,
+   "comp_only": 1.0,
+   "comp+ext": 1.0,
+   "ext_only": 0.0598
+  }
+ },
+ "handoff": {
+  "summary": "Negative: external Physical Damage crops do not transfer (ext-only G07 AP .06 although the CNN gets 1.0; adding them lowers G01 and G04). The external damage (close-up shattered glass / impact spots) is a different appearance from competition drone-scale cracks. Data kept locally only, not used in any submission, so it need not be listed in the report.",
+  "next_action": "Stop spending on crack data; focus uploads on hotspot (e1/e2/i1).",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp40-external-crack.json"
+  ]
+ }
+}

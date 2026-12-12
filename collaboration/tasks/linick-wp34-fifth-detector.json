@@ -1,0 +1,36 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp34-fifth-detector",
+ "revision": 1,
+ "title": "Masked YOLO11m as a fifth PV-HSD hotspot detector",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T11:00:00+08:00",
+ "hypothesis": "A YOLO11m trained on WP28 masked PV-HSD adds diversity and raises the WP27 module AP of the detector mean above .947.",
+ "deliverables": [
+  "D:/aicup-solar/runs/wp34/y11m-masked trained with the WP25 recipe (60 epochs, batch 16, 640)",
+  "WP27 module metrics for the five-detector mean",
+  "Guarded candidate with a short file name if AP improves; no upload by the agent"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 WP27 val600 modules",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp27_pvhsd_module_eval.py after 8d57b0c"
+ },
+ "budget": {
+  "max_gpu_hours": 3,
+  "max_runs": 1
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "Marginal: y11m-masked alone AP .916 (val mAP50 .595); five-detector mean .9485 vs four-detector .9467; best subset y11s+y26m+m26+m11m .9494. All 3-5 member means fall in .945-.949, within val600 noise. No candidate built.",
+  "next_action": "Stop adding PV-HSD detectors; the proxy is saturated. Use LB uploads for the threshold direction (a15/a25).",
+  "blockers": [
+   "PV-HSD proxy saturated; competition-label transfer only measurable on LB"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp34-fifth-detector.json"
+  ]
+ }
+}

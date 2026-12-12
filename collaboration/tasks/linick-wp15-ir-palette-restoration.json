@@ -1,0 +1,36 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp15-ir-palette-restoration",
+  "revision": 2,
+  "title": "CPU blind pseudocolour IR temperature ordering audit",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-cpu",
+  "updated_at": "2026-11-17T13:20:00+00:00",
+  "hypothesis": "Nonmonotonic test-palette luminance may explain weak blob recall; verify numerically before considering any restoration or candidate.",
+  "deliverables": [
+    "Aggregate test colour-curve statistics and clustering",
+    "Training-only synthetic22-palette direction validation",
+    "Conditional count-F1 detector comparison and candidate only if justified"
+  ],
+  "validation": {
+    "dataset_version": null,
+    "split_sha256": null,
+    "evaluator_version": null
+  },
+  "budget": {
+    "max_gpu_hours": 0,
+    "max_runs": 3
+  },
+  "experiments": [],
+  "handoff": {
+    "summary": "Codex ran out of credits after pinning; Claude ran phase A with the pinned script (CPU, 31 s, aggregates only, no images viewed). Premise refuted: all 200 test pseudo-colour IR frames have luminance monotonic along the fitted colour curve (curve-luma Spearman median .9988, min .930; pixel-luma median .9875, min .977; 198/200 pass the .95 rule). Geometry thresholds (coverage>=.90, RMSE<=8) fail for all frames (median coverage .60, RMSE 18), so the curve is a loose fit, but luminance ordering is not the cause of the weak test hotspot score. Curve shapes form ~2-5 clusters (k=2: 192/8). Per the order C and D were skipped.",
+    "next_action": "Do not pursue palette restoration. Hotspot test gap remains unexplained; next information comes from the cand-wp12-blob6 (z>=6) leaderboard probe.",
+    "blockers": [],
+    "evidence": [
+      "configs/experiments/linick-wp15-palette-audit.json",
+      "scripts/wp15_palette_audit.py",
+      "tests/test_palette_audit.py"
+    ]
+  }
+}

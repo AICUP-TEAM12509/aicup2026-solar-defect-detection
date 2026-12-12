@@ -1,0 +1,44 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp27-pvhsd-module-validation",
+ "revision": 1,
+ "title": "Same-camera module-level validation of colour-IR hotspot rules on PV-HSD-2025",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-18T22:30:00+08:00",
+ "hypothesis": "PV-HSD-2025 (DJI ironbow 640x512, same camera/palette as the 200 test colour frames) reproduces test colour-frame noise better than test-palette renders of grey training IR, so it can choose the detector threshold for added colour modules without uploads.",
+ "deliverables": [
+  "scripts/wp27_pvhsd_module_eval.py: split PV-HSD val frames with our IR splitter, black out non-module pixels like the test set, score modules with blob z and detectors, label by PV-HSD hot_spot box centres",
+  "AP and added-module (z<6) precision bands per detector threshold",
+  "Candidate with the threshold the validation supports; official check and SHA; no upload"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 HF MisakaMikoto128/PV-HSD-2025 (zip in D:/aicup-solar/external/pvhsd2025)",
+  "split_sha256": null,
+  "evaluator_version": "module-level centre-in-0.9-module labels (this script); official-soft-tiou unchanged for candidate check"
+ },
+ "budget": {
+  "max_gpu_hours": 1,
+  "max_runs": 3
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "On same-camera PV-HSD modules blob z is weak (AP .25, precision ~.31 at every z threshold) and the detector is strong (AP .91-.93); added z<6 modules with det>=.2 still have precision .75. New candidate cand-wp25-z6-det02-splitir (hotspot 964).",
+  "next_action": "Upload cand-wp25-z6-det02-splitir first; det03/det04 bracket it if hotspot does not rise. Do not lower below .2: band [.1,.2) precision .12-.14 on PV-HSD, below break-even.",
+  "blockers": [
+   "PV-HSD hot_spot definition may differ from the competition's hotspot labels; detector transfer to test is unverified until LB"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp27-pvhsd-module-validation.json",
+   "scripts/wp27_pvhsd_module_eval.py"
+  ]
+ },
+ "results": {
+  "data": "600 sequence-held-out val frames (182 sequences, no train/val sequence overlap; 256-bit dHash nearest train distance median 84, none <=30). 12585 non-small kept modules, 715 positive (5.7%; test colour frames have 16338 modules and LB-estimated G~900, i.e. a similar ~5.5% base rate). 1093 of 4132 spots fall inside kept module interiors (others in dropped quads or module margins).",
+  "ranking": "AP: blob z .253, YOLO11s .914, YOLO26m .928. Blob precision z>=4/6/8/10: .30/.31/.31/.31 (test LB decomposition gave colour z>=8 .45, z6-8 .25: consistent order of magnitude, supporting PV-HSD as a test proxy).",
+  "added_bands_y11s_z<6": "[.1,.2) .14, [.2,.3) .28, [.3,.4) .44, [.4,.5) .79, >=.5 .94; cumulative >=.2 .75 (n535), >=.3 .82, >=.4 .90. 26m nearly identical.",
+  "decision": "Break-even for an added hotspot is F1/2 (~.15-.25 at the expected test hotspot F1). Bands down to .2 clear it with margin even if test precision is ~half of PV-HSD; [.1,.2) does not. Built det>=.2: wp25_det_gate --t .2 (421 newly raised) -> wp23_split_merged (59 IR splits) -> reassemble thr .1/.1. submissions/cand-wp25-z6-det02-splitir.json sha256 d49fe0f79b1e01f48b8588b89010d97f3f09cc2e14f37ebac668fc9c64229def, solar_panel 64102 / hotspot 964 / crack 57, official checker exit 0. Not uploaded.",
+  "caveat": "Test colour frames fire the detector less often (det>=.3 on 3.0% of modules vs 5.7% on PV-HSD), so the test distribution differs; only the LB can confirm transfer."
+ }
+}

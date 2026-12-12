@@ -1,0 +1,39 @@
+{
+ "protocol_version": 1,
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-26T22:30:00+08:00",
+ "task_id": "linick-wp54-ism-shape",
+ "revision": 1,
+ "status": "done",
+ "title": "InfraredSolarModules 12-class thermal-shape classifier as a hotspot scorer for detector-miss colour modules (GPT round 5)",
+ "hypothesis": "A shape classifier trained on 20k labelled module crops (Cell, Hot-Spot, Diode, ...) separates real hotspots from warm/reflective modules in the pool the PV-HSD detectors miss.",
+ "deliverables": [
+  "scratch ism_exp.py / ism_pools.py (diagnostic only; InfraredSolarModules licence unclear, never used in a submission)"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD sequence-held-out val (runs/wp25/val.txt) + 12 LB-measured test pools",
+  "split_sha256": null,
+  "evaluator_version": "pool-level Spearman vs LB precision"
+ },
+ "budget": {
+  "max_gpu_hours": 1,
+  "max_runs": 2
+ },
+ "experiments": [
+  "pvhsd-miss-pool",
+  "test-pools"
+ ],
+ "handoff": {
+  "summary": "Done (negative).",
+  "next_action": "Do not use ISM shape scores.",
+  "blockers": [],
+  "evidence": [
+   "submissions/檔名對照.md (11-26 WP54 bullet)"
+  ]
+ },
+ "results": {
+  "verdict": "negative",
+  "summary": "PV-HSD detector-miss pool (det<.15, base .4%): AUC .655 < blob z .733. Test: Spearman vs 12 LB pool precisions -.29 (the 0% pool scores highest)."
+ }
+}

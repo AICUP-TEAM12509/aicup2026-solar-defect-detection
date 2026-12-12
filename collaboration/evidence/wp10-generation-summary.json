@@ -1,0 +1,112 @@
+{
+ "EO": {
+  "modules": 29905,
+  "positives": 352,
+  "groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12"
+  ],
+  "parameters": {
+   "modality": "EO",
+   "delta": [
+    4.625,
+    10.625
+   ],
+   "area": [
+    0.21115788551334683,
+    0.2631540127574616
+   ],
+   "contrast": [
+    89.03999999999978,
+    157.90000000000003
+   ],
+   "line_width": [
+    0.7162499874830246,
+    1.1937499791383743
+   ],
+   "groups": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12"
+   ],
+   "calibration_count": 352,
+   "synthetic_only": false,
+   "calibration_source": "training-positive distribution, normal fallback"
+  },
+  "note": "Whole-module brightness, bright-area and dark-line proxies, not pixel-level defect ground truth"
+ },
+ "IR": {
+  "modules": 26701,
+  "positives": 444,
+  "groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12"
+  ],
+  "parameters": {
+   "modality": "IR",
+   "delta": [
+    1.1304347826086956,
+    2.265614035087719
+   ],
+   "area": [
+    0.015,
+    0.12727004716981133
+   ],
+   "contrast": [
+    43.300000000000004,
+    142.0
+   ],
+   "line_width": [
+    1.4324999749660492,
+    2.3874999582767487
+   ],
+   "groups": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12"
+   ],
+   "calibration_count": 444,
+   "synthetic_only": false,
+   "calibration_source": "training-positive distribution, normal fallback"
+  },
+  "note": "Whole-module brightness, bright-area and dark-line proxies, not pixel-level defect ground truth"
+ }
+}

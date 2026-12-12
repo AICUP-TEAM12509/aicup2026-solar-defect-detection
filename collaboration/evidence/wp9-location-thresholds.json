@@ -1,0 +1,810 @@
+[
+  {
+    "modality": "EO",
+    "tag": "wp9-base-v1",
+    "candidates": 4603,
+    "selected": {
+      "source": {
+        "threshold": 0.0005912872147746384,
+        "source": {
+          "objective": 0.5151333094169523,
+          "anomaly": {
+            "gt": 352,
+            "pred": 328.0,
+            "precision": 0.11764872362861192,
+            "recall": 0.10921331696168003,
+            "f1": 0.11327419351740173
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 4797.0,
+            "precision": 0.9076138486379814,
+            "recall": 0.9265668475674727,
+            "f1": 0.916992425316503
+          }
+        },
+        "anonymous70": {
+          "objective": 0.8841401059945134,
+          "anomaly": {
+            "gt": 102,
+            "pred": 143.0,
+            "precision": 0.7083109929301344,
+            "recall": 0.9912639391230268,
+            "f1": 0.8262338208623398
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 9070.0,
+            "precision": 0.9463208880497587,
+            "recall": 0.9378103360564463,
+            "f1": 0.9420463911266871
+          }
+        }
+      },
+      "anonymous70": {
+        "threshold": 0.7687765955924988,
+        "source": {
+          "objective": 0.49390500455557124,
+          "anomaly": {
+            "gt": 352,
+            "pred": 12.0,
+            "precision": 0.6622674813395498,
+            "recall": 0.022536219863818093,
+            "f1": 0.043589149830522964
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 5113.0,
+            "precision": 0.9059473029860236,
+            "recall": 0.9858709499397075,
+            "f1": 0.9442208592806195
+          }
+        },
+        "anonymous70": {
+          "objective": 0.965630718731092,
+          "anomaly": {
+            "gt": 102,
+            "pred": 103.0,
+            "precision": 0.9833832231942643,
+            "recall": 0.9912639391230268,
+            "f1": 0.9873078553913451
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 9110.0,
+            "precision": 0.9461125230729708,
+            "recall": 0.9418044716423922,
+            "f1": 0.9439535820708388
+          }
+        }
+      },
+      "compromise": {
+        "threshold": 0.0005912872147746384,
+        "source": {
+          "objective": 0.5151333094169523,
+          "anomaly": {
+            "gt": 352,
+            "pred": 328.0,
+            "precision": 0.11764872362861192,
+            "recall": 0.10921331696168003,
+            "f1": 0.11327419351740173
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 4797.0,
+            "precision": 0.9076138486379814,
+            "recall": 0.9265668475674727,
+            "f1": 0.916992425316503
+          }
+        },
+        "anonymous70": {
+          "objective": 0.8841401059945134,
+          "anomaly": {
+            "gt": 102,
+            "pred": 143.0,
+            "precision": 0.7083109929301344,
+            "recall": 0.9912639391230268,
+            "f1": 0.8262338208623398
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 9070.0,
+            "precision": 0.9463208880497587,
+            "recall": 0.9378103360564463,
+            "f1": 0.9420463911266871
+          }
+        }
+      }
+    },
+    "grid_agreement_max_abs_error": 2.220446049250313E-16,
+    "objective": "mean of official anomaly and normal TIoU within one modality; maximize worst validation regime for compromise",
+    "note": "Thresholds and model choices selected on these validation sets; descriptive, not independent nested estimates",
+    "inputs": [
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\EO-wp9-base-v1-source-raw.json",
+        "sha256": "1ee08f9ff76869c43e4e46ea4fe71217cc836aac5086717fbc70f40932a648d7"
+      },
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\EO-wp9-base-v1-anonymous70-raw.json",
+        "sha256": "5209477b6f4321c36e6431fa018cfb68ad1cbb5d264d249cea9532e217616b95"
+      }
+    ],
+    "models": {
+      "source": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-base-v1-source-G01.pt",
+          "sha256": "5b22a2fe991fd778264b8dcbe02532b5924bf36cca3d3f2e0b7abaa2e3b0487c"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-base-v1-source-G04.pt",
+          "sha256": "87e6bff5ea431f390cd2b96662aa7ce8b97e32ed24058665a4ef02e1fc41492c"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-base-v1-source-G07.pt",
+          "sha256": "10f4e85cacbbfa7b666a161a6d4bdf8d5d6e7dd2cf87aa059ea21c2d194c5554"
+        }
+      ],
+      "anonymous70": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-base-v1-anonymous70-anonymous70.pt",
+          "sha256": "c2691b79f84eff8df5005d7d07746443811455f5436014a133b42c5d1a0fe794"
+        }
+      ]
+    },
+    "geometry_sha256": "f73e8416948ac30f540749e77f219695914eaf83858a21775126ab3830d7e222",
+    "truth_sha256": "df4304aef0db09b5d4a4bc38c0bd9f2e40396e27d3d5e08691988a5c9a0e652e",
+    "implementation": {
+      "scripts/optimize_anomaly_geometry.py": "4c9f1f3b62edea9a14865a71b970f9b10e1049dcbeba3f2c6b9a51d48d1d4ea9",
+      "src/aicup_solar/location_thresholds.py": "9ecbedc2bc19aad9182905595d605d529b8b9e5eee4722ef80a440c004b50e0f",
+      "src/aicup_solar/official_scoring.py": "a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+    }
+  },
+  {
+    "modality": "EO",
+    "tag": "wp9-full-efficientnet-v1",
+    "candidates": 3080,
+    "selected": {
+      "source": {
+        "threshold": 8.045481808949262E-05,
+        "source": {
+          "objective": 0.6940048296166614,
+          "anomaly": {
+            "gt": 352,
+            "pred": 389.0,
+            "precision": 0.42649042904513873,
+            "recall": 0.4705970887372278,
+            "f1": 0.44745947369568595
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 4736.0,
+            "precision": 0.9368986985600769,
+            "recall": 0.9442302466314262,
+            "f1": 0.9405501855376368
+          }
+        },
+        "anonymous70": {
+          "objective": 0.7853699524226299,
+          "anomaly": {
+            "gt": 102,
+            "pred": 218.0,
+            "precision": 0.46462601829820743,
+            "recall": 0.9912639391230268,
+            "f1": 0.6326948197831029
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 8995.0,
+            "precision": 0.9464209639218074,
+            "recall": 0.929816159655907,
+            "f1": 0.9380450850621568
+          }
+        }
+      },
+      "anonymous70": {
+        "threshold": 0.9757161140441895,
+        "source": {
+          "objective": 0.4943542529516748,
+          "anomaly": {
+            "gt": 352,
+            "pred": 8.0,
+            "precision": 0.9934012220093247,
+            "recall": 0.022536219863818093,
+            "f1": 0.04407261201223288
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 5117.0,
+            "precision": 0.9060064418571131,
+            "recall": 0.9867061440600848,
+            "f1": 0.9446358938911167
+          }
+        },
+        "anonymous70": {
+          "objective": 0.963207974984909,
+          "anomaly": {
+            "gt": 102,
+            "pred": 104.0,
+            "precision": 0.9739276152789349,
+            "recall": 0.9912639391230268,
+            "f1": 0.9825193093055856
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 9109.0,
+            "precision": 0.9461074840939385,
+            "recall": 0.9416961056479116,
+            "f1": 0.9438966406642323
+          }
+        }
+      },
+      "compromise": {
+        "threshold": 8.045481808949262E-05,
+        "source": {
+          "objective": 0.6940048296166614,
+          "anomaly": {
+            "gt": 352,
+            "pred": 389.0,
+            "precision": 0.42649042904513873,
+            "recall": 0.4705970887372278,
+            "f1": 0.44745947369568595
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 4736.0,
+            "precision": 0.9368986985600769,
+            "recall": 0.9442302466314262,
+            "f1": 0.9405501855376368
+          }
+        },
+        "anonymous70": {
+          "objective": 0.7853699524226299,
+          "anomaly": {
+            "gt": 102,
+            "pred": 218.0,
+            "precision": 0.46462601829820743,
+            "recall": 0.9912639391230268,
+            "f1": 0.6326948197831029
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 8995.0,
+            "precision": 0.9464209639218074,
+            "recall": 0.929816159655907,
+            "f1": 0.9380450850621568
+          }
+        }
+      }
+    },
+    "grid_agreement_max_abs_error": 2.220446049250313E-16,
+    "objective": "mean of official anomaly and normal TIoU within one modality; maximize worst validation regime for compromise",
+    "note": "Thresholds and model choices selected on these validation sets; descriptive, not independent nested estimates",
+    "inputs": [
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\EO-wp9-full-efficientnet-v1-source-raw.json",
+        "sha256": "c861815e1d74497065345eac20e33665401aa4440ccddd523fdfcc4e58ef08df"
+      },
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\EO-wp9-full-efficientnet-v1-anonymous70-raw.json",
+        "sha256": "f2e36599aa56e2b2aa3bda287adcab02ee03f37ef00360af3bbbe55ef3b440b9"
+      }
+    ],
+    "models": {
+      "source": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-source-G01.pt",
+          "sha256": "f39df314ce1aae73dfb69dac8e27e24bf9f90fc917a149b56ccc9b1dc18951ce"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-source-G04.pt",
+          "sha256": "4d815890b3431af5259c339585876651242893db89d13e1a831322bdcaeb69fa"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-source-G07.pt",
+          "sha256": "aa0db040fbe07168677de381f57199be17414d35476f5dc4aa4457f88e81c64a"
+        }
+      ],
+      "anonymous70": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-anonymous70-anonymous70.pt",
+          "sha256": "a9b051f08930e86255319c7b90f921c253787d6e28b59195deb28df0c4740598"
+        }
+      ]
+    },
+    "geometry_sha256": "f73e8416948ac30f540749e77f219695914eaf83858a21775126ab3830d7e222",
+    "truth_sha256": "df4304aef0db09b5d4a4bc38c0bd9f2e40396e27d3d5e08691988a5c9a0e652e",
+    "implementation": {
+      "scripts/optimize_anomaly_geometry.py": "4c9f1f3b62edea9a14865a71b970f9b10e1049dcbeba3f2c6b9a51d48d1d4ea9",
+      "src/aicup_solar/location_thresholds.py": "9ecbedc2bc19aad9182905595d605d529b8b9e5eee4722ef80a440c004b50e0f",
+      "src/aicup_solar/official_scoring.py": "a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+    }
+  },
+  {
+    "modality": "EO",
+    "tag": "wp9-full-swap-v1",
+    "candidates": 3725,
+    "selected": {
+      "source": {
+        "threshold": 0.0004529758298303932,
+        "source": {
+          "objective": 0.798602930535307,
+          "anomaly": {
+            "gt": 352,
+            "pred": 573.0,
+            "precision": 0.5217442781811101,
+            "recall": 0.8478832079213717,
+            "f1": 0.6459832571813903
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 4552.0,
+            "precision": 0.9665912381932897,
+            "recall": 0.9363350379607347,
+            "f1": 0.9512226038892236
+          }
+        },
+        "anonymous70": {
+          "objective": 0.7030943506083203,
+          "anomaly": {
+            "gt": 102,
+            "pred": 331.0,
+            "precision": 0.30600746824474084,
+            "recall": 0.9912639391230268,
+            "f1": 0.4676495090396349
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 8882.0,
+            "precision": 0.952695837683705,
+            "recall": 0.9247971096268827,
+            "f1": 0.9385391921770055
+          }
+        }
+      },
+      "anonymous70": {
+        "threshold": 0.9830688238143921,
+        "source": {
+          "objective": 0.4943542529516748,
+          "anomaly": {
+            "gt": 352,
+            "pred": 8.0,
+            "precision": 0.9934012220093247,
+            "recall": 0.022536219863818093,
+            "f1": 0.04407261201223288
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 5117.0,
+            "precision": 0.9060064418571131,
+            "recall": 0.9867061440600848,
+            "f1": 0.9446358938911167
+          }
+        },
+        "anonymous70": {
+          "objective": 0.963207974984909,
+          "anomaly": {
+            "gt": 102,
+            "pred": 104.0,
+            "precision": 0.9739276152789349,
+            "recall": 0.9912639391230268,
+            "f1": 0.9825193093055856
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 9109.0,
+            "precision": 0.9461074840939385,
+            "recall": 0.9416961056479116,
+            "f1": 0.9438966406642323
+          }
+        }
+      },
+      "compromise": {
+        "threshold": 0.000845112488605082,
+        "source": {
+          "objective": 0.7345381554287298,
+          "anomaly": {
+            "gt": 352,
+            "pred": 385.0,
+            "precision": 0.49806315979991783,
+            "recall": 0.5439636581474608,
+            "f1": 0.520002467742492
+          },
+          "normal": {
+            "gt": 4688,
+            "pred": 4740.0,
+            "precision": 0.944977836153566,
+            "recall": 0.9532055129460456,
+            "f1": 0.9490738431149675
+          }
+        },
+        "anonymous70": {
+          "objective": 0.7342052552188418,
+          "anomaly": {
+            "gt": 102,
+            "pred": 282.0,
+            "precision": 0.3591789786844299,
+            "recall": 0.9912639391230268,
+            "f1": 0.527295399999539
+          },
+          "normal": {
+            "gt": 9135,
+            "pred": 8931.0,
+            "precision": 0.9526219639667809,
+            "recall": 0.9298829249325504,
+            "f1": 0.9411151104381448
+          }
+        }
+      }
+    },
+    "grid_agreement_max_abs_error": 2.220446049250313E-16,
+    "objective": "mean of official anomaly and normal TIoU within one modality; maximize worst validation regime for compromise",
+    "note": "Thresholds and model choices selected on these validation sets; descriptive, not independent nested estimates",
+    "inputs": [
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\EO-wp9-full-swap-v1-source-raw.json",
+        "sha256": "38e383a1c06118b98f356318bbfff707778ea42d4d17b1bb89e00e5408f2bb72"
+      },
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\EO-wp9-full-swap-v1-anonymous70-raw.json",
+        "sha256": "9a2d749b2bd7b3e90772ed35262cad3cad01b35b96b7f7b855f84c07705b3bcd"
+      }
+    ],
+    "models": {
+      "source": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-source-G01.pt",
+          "sha256": "af67395674cced17c9fb44c78ce3fa15b8706175cc34694b09887ffd78afd097"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-source-G04.pt",
+          "sha256": "c07955b5ad3d95c7856716cef68ef56b112bece751048613899097a923de1144"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-source-G07.pt",
+          "sha256": "a00c4fee2c27b9db5411c827c911d5198cbb0b2620a1f705e6056a295eed6ec1"
+        }
+      ],
+      "anonymous70": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-anonymous70-anonymous70.pt",
+          "sha256": "71b546bb65fac3d94fc612f8f7334f1cd9abb991e1414f62470c82eab9f725e8"
+        }
+      ]
+    },
+    "geometry_sha256": "f73e8416948ac30f540749e77f219695914eaf83858a21775126ab3830d7e222",
+    "truth_sha256": "df4304aef0db09b5d4a4bc38c0bd9f2e40396e27d3d5e08691988a5c9a0e652e",
+    "implementation": {
+      "scripts/optimize_anomaly_geometry.py": "4c9f1f3b62edea9a14865a71b970f9b10e1049dcbeba3f2c6b9a51d48d1d4ea9",
+      "src/aicup_solar/location_thresholds.py": "9ecbedc2bc19aad9182905595d605d529b8b9e5eee4722ef80a440c004b50e0f",
+      "src/aicup_solar/official_scoring.py": "a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+    }
+  },
+  {
+    "modality": "IR",
+    "tag": "wp9-base-v1",
+    "candidates": 3327,
+    "selected": {
+      "source": {
+        "threshold": 0.001666257157921791,
+        "source": {
+          "objective": 0.7136871165336747,
+          "anomaly": {
+            "gt": 444,
+            "pred": 217.0,
+            "precision": 0.7776695633659632,
+            "recall": 0.3728535708367714,
+            "f1": 0.5040435346534783
+          },
+          "normal": {
+            "gt": 20561,
+            "pred": 20266.0,
+            "precision": 0.9293945453430936,
+            "recall": 0.9173454658621228,
+            "f1": 0.9233306984138709
+          }
+        },
+        "anonymous70": {
+          "objective": 0.9217053143791442,
+          "anomaly": {
+            "gt": 137,
+            "pred": 141.0,
+            "precision": 0.9140935243169906,
+            "recall": 0.9273878737075465,
+            "f1": 0.9206927105487663
+          },
+          "normal": {
+            "gt": 8102,
+            "pred": 7966.0,
+            "precision": 0.9325841643054018,
+            "recall": 0.9130582459788559,
+            "f1": 0.922717918209522
+          }
+        }
+      },
+      "anonymous70": {
+        "threshold": 0.9977149963378906,
+        "source": {
+          "objective": 0.4753486571092116,
+          "anomaly": {
+            "gt": 444,
+            "pred": 8.0,
+            "precision": 0.865483840481394,
+            "recall": 0.015502593744293393,
+            "f1": 0.0304595935873326
+          },
+          "normal": {
+            "gt": 20561,
+            "pred": 20475.0,
+            "precision": 0.9213672009672267,
+            "recall": 0.9191110061061613,
+            "f1": 0.9202377206310905
+          }
+        },
+        "anonymous70": {
+          "objective": 0.9302420057946292,
+          "anomaly": {
+            "gt": 137,
+            "pred": 131.0,
+            "precision": 0.9659871727287371,
+            "recall": 0.911007194022253,
+            "f1": 0.9376919603785294
+          },
+          "normal": {
+            "gt": 8102,
+            "pred": 7976.0,
+            "precision": 0.9320758475397923,
+            "recall": 0.9136913706012333,
+            "f1": 0.9227920512107289
+          }
+        }
+      },
+      "compromise": {
+        "threshold": 0.001666257157921791,
+        "source": {
+          "objective": 0.7136871165336747,
+          "anomaly": {
+            "gt": 444,
+            "pred": 217.0,
+            "precision": 0.7776695633659632,
+            "recall": 0.3728535708367714,
+            "f1": 0.5040435346534783
+          },
+          "normal": {
+            "gt": 20561,
+            "pred": 20266.0,
+            "precision": 0.9293945453430936,
+            "recall": 0.9173454658621228,
+            "f1": 0.9233306984138709
+          }
+        },
+        "anonymous70": {
+          "objective": 0.9217053143791442,
+          "anomaly": {
+            "gt": 137,
+            "pred": 141.0,
+            "precision": 0.9140935243169906,
+            "recall": 0.9273878737075465,
+            "f1": 0.9206927105487663
+          },
+          "normal": {
+            "gt": 8102,
+            "pred": 7966.0,
+            "precision": 0.9325841643054018,
+            "recall": 0.9130582459788559,
+            "f1": 0.922717918209522
+          }
+        }
+      }
+    },
+    "grid_agreement_max_abs_error": 3.3306690738754696E-16,
+    "objective": "mean of official anomaly and normal TIoU within one modality; maximize worst validation regime for compromise",
+    "note": "Thresholds and model choices selected on these validation sets; descriptive, not independent nested estimates",
+    "inputs": [
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\IR-wp9-base-v1-source-raw.json",
+        "sha256": "d28d55fa75ee0878b84b2c443cc7b83a0aa9ec33fea4c6534363d83e41a6a890"
+      },
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\IR-wp9-base-v1-anonymous70-raw.json",
+        "sha256": "58d8d2b5cc88891a038418145360719fc944edfbbfc7d7ac24e252c696bdab5a"
+      }
+    ],
+    "models": {
+      "source": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-base-v1-source-G01.pt",
+          "sha256": "22e5518edb143a58345dbcdb183e5bf00903ccdcccdf2947f28375dd63617743"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-base-v1-source-G02.pt",
+          "sha256": "33a63aa2ab9af7681b7226c8fc88783e3d4ae277cb8c98a95bc9143f82e90b72"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-base-v1-source-G03.pt",
+          "sha256": "e5152419581cb1ef6a720cb203edf9f48d8d364a5f9af54a066b9fdcc2bae73b"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-base-v1-source-G04.pt",
+          "sha256": "2adb7a3c3d6e1d8ac8a0cd059e8ec1a826945d88ea2bed40b2546023184918c3"
+        }
+      ],
+      "anonymous70": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-base-v1-anonymous70-anonymous70.pt",
+          "sha256": "db0e61851caac7e7e29b5907eb4c973740b2208d43e16fb9cefaeeecf8410736"
+        }
+      ]
+    },
+    "geometry_sha256": "f73e8416948ac30f540749e77f219695914eaf83858a21775126ab3830d7e222",
+    "truth_sha256": "df4304aef0db09b5d4a4bc38c0bd9f2e40396e27d3d5e08691988a5c9a0e652e",
+    "implementation": {
+      "scripts/optimize_anomaly_geometry.py": "4c9f1f3b62edea9a14865a71b970f9b10e1049dcbeba3f2c6b9a51d48d1d4ea9",
+      "src/aicup_solar/location_thresholds.py": "9ecbedc2bc19aad9182905595d605d529b8b9e5eee4722ef80a440c004b50e0f",
+      "src/aicup_solar/official_scoring.py": "a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+    }
+  },
+  {
+    "modality": "IR",
+    "tag": "wp9-full-relative-v1",
+    "candidates": 4159,
+    "selected": {
+      "source": {
+        "threshold": 0.00010658251994755119,
+        "source": {
+          "objective": 0.7515062387182965,
+          "anomaly": {
+            "gt": 444,
+            "pred": 626.0,
+            "precision": 0.49912029091240273,
+            "recall": 0.6948056044701253,
+            "f1": 0.5809264658248935
+          },
+          "normal": {
+            "gt": 20561,
+            "pred": 19857.0,
+            "precision": 0.9390504567911363,
+            "recall": 0.9057236331984874,
+            "f1": 0.9220860116116993
+          }
+        },
+        "anonymous70": {
+          "objective": 0.6784182917669889,
+          "anomaly": {
+            "gt": 137,
+            "pred": 437.0,
+            "precision": 0.2962721424097847,
+            "recall": 0.9316227568183358,
+            "f1": 0.4495724678940944
+          },
+          "normal": {
+            "gt": 8102,
+            "pred": 7670.0,
+            "precision": 0.9372408199318653,
+            "recall": 0.8791455307010014,
+            "f1": 0.9072641156398833
+          }
+        }
+      },
+      "anonymous70": {
+        "threshold": 0.9963286519050598,
+        "source": {
+          "objective": 0.4644146642534371,
+          "anomaly": {
+            "gt": 444,
+            "pred": 2.0,
+            "precision": 0.9806080260563881,
+            "recall": 0.00435853509778138,
+            "f1": 0.008678496646068184
+          },
+          "normal": {
+            "gt": 20561,
+            "pred": 20481.0,
+            "precision": 0.9211453403610149,
+            "recall": 0.9191584684737449,
+            "f1": 0.9201508318608059
+          }
+        },
+        "anonymous70": {
+          "objective": 0.9301406570893702,
+          "anomaly": {
+            "gt": 137,
+            "pred": 131.0,
+            "precision": 0.9658550173457694,
+            "recall": 0.9107420948123546,
+            "f1": 0.9374892629680114
+          },
+          "normal": {
+            "gt": 8102,
+            "pred": 7976.0,
+            "precision": 0.9320758475397923,
+            "recall": 0.9136913706012333,
+            "f1": 0.9227920512107289
+          }
+        }
+      },
+      "compromise": {
+        "threshold": 0.0003416283580008894,
+        "source": {
+          "objective": 0.748122014640332,
+          "anomaly": {
+            "gt": 444,
+            "pred": 278.0,
+            "precision": 0.7507258815341445,
+            "recall": 0.4624397766155833,
+            "f1": 0.5723299314055258
+          },
+          "normal": {
+            "gt": 20561,
+            "pred": 20205.0,
+            "precision": 0.9314895919571939,
+            "recall": 0.9164608277186453,
+            "f1": 0.9239140978751382
+          }
+        },
+        "anonymous70": {
+          "objective": 0.8372178830157213,
+          "anomaly": {
+            "gt": 137,
+            "pred": 203.0,
+            "precision": 0.635508962962402,
+            "recall": 0.9282695067621621,
+            "f1": 0.7544848621633065
+          },
+          "normal": {
+            "gt": 8102,
+            "pred": 7904.0,
+            "precision": 0.9344769249008021,
+            "recall": 0.9058695712064507,
+            "f1": 0.9199509038681362
+          }
+        }
+      }
+    },
+    "grid_agreement_max_abs_error": 3.3306690738754696E-16,
+    "objective": "mean of official anomaly and normal TIoU within one modality; maximize worst validation regime for compromise",
+    "note": "Thresholds and model choices selected on these validation sets; descriptive, not independent nested estimates",
+    "inputs": [
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\IR-wp9-full-relative-v1-source-raw.json",
+        "sha256": "1c1df7d87c4d5d7eb2fb3a8cbeb7343f253e7135c19f07807929197bc1d906c6"
+      },
+      {
+        "path": "D:\\aicup-solar\\runs\\wp9\\geometry\\IR-wp9-full-relative-v1-anonymous70-raw.json",
+        "sha256": "67db83fd9ae80925cc7ae250f91d27cc242ff73e0940ff43c6e6e0783af1c6e5"
+      }
+    ],
+    "models": {
+      "source": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-full-relative-v1-source-G01.pt",
+          "sha256": "9100011ca57c8d478489ee3ee701a60c3f0c88991dccb04fdb94cb2518c42443"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-full-relative-v1-source-G02.pt",
+          "sha256": "b56ee63d424fb67e74dcd058190dc5277dcd5268046681877fa650eb31dcb810"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-full-relative-v1-source-G03.pt",
+          "sha256": "bf108654a14c64f3a32218e07bd9f0ac80bda496f528b0aea078aafd3d204f45"
+        },
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-full-relative-v1-source-G04.pt",
+          "sha256": "bbff27f1e9ff86a8439f498f1714a905d173c8ff0b86a2f3c7f3173cc3df4e50"
+        }
+      ],
+      "anonymous70": [
+        {
+          "path": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-full-relative-v1-anonymous70-anonymous70.pt",
+          "sha256": "3c0600be3c1826fb201565a066c6b7c30ef3f5e8f7b00190011dcd70f03749f4"
+        }
+      ]
+    },
+    "geometry_sha256": "f73e8416948ac30f540749e77f219695914eaf83858a21775126ab3830d7e222",
+    "truth_sha256": "df4304aef0db09b5d4a4bc38c0bd9f2e40396e27d3d5e08691988a5c9a0e652e",
+    "implementation": {
+      "scripts/optimize_anomaly_geometry.py": "4c9f1f3b62edea9a14865a71b970f9b10e1049dcbeba3f2c6b9a51d48d1d4ea9",
+      "src/aicup_solar/location_thresholds.py": "9ecbedc2bc19aad9182905595d605d529b8b9e5eee4722ef80a440c004b50e0f",
+      "src/aicup_solar/official_scoring.py": "a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+    }
+  }
+]

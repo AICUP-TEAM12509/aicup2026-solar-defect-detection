@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp13-ir-blob-recall",
+ "git_commit": "05b07bfdf4d28bfdf426e9ac0d4db513df3558d5",
+ "task": "cpu-ir-blob-validation",
+ "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+ "parameters": {
+  "split": "leave-one-training-group-out-all-12",
+  "families": {
+   "edge": [
+    0,
+    1
+   ],
+   "broad": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "trim": [
+    1,
+    2
+   ]
+  },
+  "broad_kernel": 31,
+  "thresholds": [
+   4,
+   6,
+   8,
+   10,
+   12,
+   16
+  ],
+  "second_thresholds": [
+   12,
+   16,
+   20,
+   30,
+   1000000
+  ],
+  "reference": {
+   "threshold": 8,
+   "second_threshold": 20
+  },
+  "selection": "training F1 maximum subject to per-training-group FP <= floor(1.2*reference FP), G02 F1 nondecrease when present; fallback to reference when none feasible",
+  "nuisance_fit": "fallback centre/scale upper quartiles of eligible training images only",
+  "recolour": [
+   "INFERNO",
+   "MAGMA",
+   "HOT"
+  ],
+  "jpeg_quality": 90,
+  "acceptance": {
+   "minimum_all_f1": 0.777,
+   "minimum_gain_over_reference": 0.02,
+   "max_group_fp_factor": 1.2,
+   "max_recolour_f1_drop": 0.05
+  },
+  "diagnostic": "exclusive largest threshold-rescuing counterfactual lift, plus nonexclusive rescue counts; operational attribution, not pixel-level causal truth"
+ },
+ "resources": {
+  "gpus": 0,
+  "timeout_minutes": 120
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp13-ir-blob-recall",
+  "revision": 10,
+  "title": "CPU-only IR blob recall diagnosis and OOF geometry evaluation",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-cpu",
+  "updated_at": "2026-11-17T12:16:52.360116+00:00",
+  "hypothesis": "Coordinator reopened WP13 after cap LB rejection: no image cap, recall-first uncapped z8 baseline. Select all parameters on outer training sources, requiring >=95% precision retention, normal-group FP guard, G02 F1 nondecrease and recolour robustness.",
+  "deliverables": [
+    "Counterfactual miss diagnosis counts",
+    "Leave-one-group-out count metrics and JPEG recolour validation",
+    "Official hotspot soft-IoU on existing OOF geometry",
+    "Conditional candidate only if all acceptance gates pass"
+  ],
+  "validation": {
+    "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+    "split_sha256": "ed2cfd071a4fc496946b66769a874dd97e6205d424a014c5a2dff8b3f68d0382",
+    "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4;count-f1-v1"
+  },
+  "budget": {
+    "max_gpu_hours": 0,
+    "max_runs": 2
+  },
+  "experiments": [
+    "linick-20261117-wp13-ir-blob-recall",
+    "linick-20261117-wp13-recall-no-cap"
+  ],
+  "handoff": {
+    "summary": "Revised uncapped recall-first LOGO complete. Original count F1/recall .660156/.761261; revised .659512/.761261; official OOF soft F1 .662681 -> .660664. All folds choose base z8. No candidate.",
+    "next_action": "Keep uncapped z8 original. Never apply per-image cap. Review conservative source-precision/G02 guards before any separately predeclared follow-up. No GPU or upload.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/reports/linick-wp13-ir-blob-recall--linick-20261117-wp13-recall-no-cap.md",
+      "collaboration/evidence/linick-wp13-ir-blob-recall--linick-20261117-wp13-recall-no-cap.json",
+      "collaboration/results/linick-20261117-wp13-recall-no-cap.json",
+      "tests/test_blob_recall.py"
+    ]
+  }
+}

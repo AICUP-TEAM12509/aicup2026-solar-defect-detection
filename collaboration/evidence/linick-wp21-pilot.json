@@ -1,0 +1,132 @@
+{
+  "stage": "pilot-only-full-blocked",
+  "source_commit": "5bfc6cfa756f99d936ee9482f62d68b1a1a8764d",
+  "model": "official Qwen3-VL-8B-Instruct NF4",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "side": 384,
+  "batch": 4,
+  "rows": [
+    {
+      "modality": "IR",
+      "mode": "original",
+      "new_modules": 600,
+      "seconds": 43.92937569998321,
+      "seconds_per_module": 0.07321562616663868,
+      "calls": 150,
+      "last_batch": {
+        "input_width": 222,
+        "image_grids": [
+          [
+            1,
+            20,
+            32
+          ],
+          [
+            1,
+            20,
+            32
+          ],
+          [
+            1,
+            20,
+            32
+          ],
+          [
+            1,
+            20,
+            32
+          ]
+        ],
+        "verification": null
+      },
+      "dense_verification": {
+        "max_abs_error": 0.0,
+        "yes_token": 9693,
+        "no_token": 2152
+      },
+      "peak_vram_mib": 7180.3994140625
+    },
+    {
+      "modality": "IR",
+      "mode": "palette",
+      "new_modules": 600,
+      "seconds": 42.658799599987105,
+      "seconds_per_module": 0.07109799933331185,
+      "calls": 150,
+      "last_batch": {
+        "input_width": 222,
+        "image_grids": [
+          [
+            1,
+            20,
+            32
+          ],
+          [
+            1,
+            20,
+            32
+          ],
+          [
+            1,
+            20,
+            32
+          ],
+          [
+            1,
+            20,
+            32
+          ]
+        ],
+        "verification": null
+      },
+      "dense_verification": null,
+      "peak_vram_mib": 7180.3994140625
+    },
+    {
+      "modality": "EO",
+      "mode": "original",
+      "new_modules": 600,
+      "seconds": 39.221675099863205,
+      "seconds_per_module": 0.065369458499772,
+      "calls": 150,
+      "last_batch": {
+        "input_width": 197,
+        "image_grids": [
+          [
+            1,
+            18,
+            30
+          ],
+          [
+            1,
+            18,
+            30
+          ],
+          [
+            1,
+            18,
+            30
+          ],
+          [
+            1,
+            18,
+            30
+          ]
+        ],
+        "verification": null
+      },
+      "dense_verification": null,
+      "peak_vram_mib": 7180.3994140625
+    }
+  ],
+  "load_seconds": 19.915293099998962,
+  "seconds": 152.27374309999868,
+  "seconds_per_module": 0.06989436133324084,
+  "projected_total_seconds": 13182.700942917843,
+  "prior_failed_pilot_seconds": 215,
+  "full_metrics_available": false,
+  "pytest_passed": 327,
+  "pytest_deselected": 18,
+  "wp11_changed_files": 0,
+  "pilot_source_commit": "3dc9bb531d985c7748cd4740cb866bdc15a7f339"
+}

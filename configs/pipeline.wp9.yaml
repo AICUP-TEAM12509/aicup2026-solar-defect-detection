@@ -1,0 +1,37 @@
+# Exploratory maximin candidate; source/proxy tradeoffs are documented in collaboration/reports/WP9_CALIBRATION.md.
+split:
+  EO:
+    seed_threshold: 0.95
+    grow: 0.0
+    fg_threshold: 10
+    max_distance: 8.0
+  IR:
+    seed_threshold: 0.97
+    grow: -1.5
+    fg_threshold: 10
+    max_distance: 8.0
+anomaly_threshold:
+  EO: 0.000845112488605082
+  IR: 0.0003416283580008894
+reason_selection:
+  reference_count: 4
+classifier:
+  EO:
+    size:
+    - 192
+    - 320
+    suffix: -hr
+    anomaly_checkpoint: D:/aicup-solar/runs/wp9/models/EO-wp9-final-swap-v1-final.pt
+    margin: 0.25
+    relative: false
+  IR:
+    size:
+    - 96
+    - 160
+    suffix: ''
+    anomaly_checkpoint: D:/aicup-solar/runs/wp9/models/IR-wp9-final-relative-v1-final.pt
+    cause_checkpoint: D:/aicup-solar/runs/wp9/models/IR-wp9-cause-corrected-relative-v1-final.pt
+    margin: 0.25
+    relative: true
+    cause_relative: true
+    cause_margin: 0.25

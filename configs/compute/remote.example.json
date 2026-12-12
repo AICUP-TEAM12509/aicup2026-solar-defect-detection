@@ -1,0 +1,6 @@
+{
+  "backend": "http",
+  "endpoint": "https://compute-gateway.example.invalid",
+  "token_env": "AICUP_COMPUTE_TOKEN",
+  "timeout_seconds": 30
+}

@@ -1,0 +1,11 @@
+modules 12740 pos 716 sequences 182
+[he   ] agc  AP old 0.727 new 0.846 | R@FPR1% old 0.624 new 0.797 | gated adds taus [0.15, 0.15, 0.15] n 90 prec 0.74 | F1 A 0.517 -> B 0.566
+[he   ] cam  AP old 0.727 new 0.852 | R@FPR1% old 0.624 new 0.809 | gated adds taus [0.15, 0.15, 0.15] n 88 prec 0.82 | F1 A 0.517 -> B 0.572
+[soft ] agc  AP old 0.718 new 0.813 | R@FPR1% old 0.634 new 0.711 | gated adds taus [0.15, 0.15, 0.15] n 78 prec 0.77 | F1 A 0.501 -> B 0.555
+[soft ] cam  AP old 0.718 new 0.813 | R@FPR1% old 0.634 new 0.716 | gated adds taus [0.15, 0.15, 0.15] n 73 prec 0.81 | F1 A 0.501 -> B 0.555
+[sharp] agc  AP old 0.589 new 0.773 | R@FPR1% old 0.501 new 0.677 | gated adds taus [0.15, 0.15, 0.15] n 84 prec 0.80 | F1 A 0.481 -> B 0.526
+[sharp] cam  AP old 0.589 new 0.820 | R@FPR1% old 0.501 new 0.725 | gated adds taus [0.15, 0.15, 0.15] n 97 prec 0.79 | F1 A 0.481 -> B 0.533
+[far  ] agc  AP old 0.731 new 0.849 | R@FPR1% old 0.654 new 0.768 | gated adds taus [0.15, 0.15, 0.15] n 85 prec 0.71 | F1 A 0.519 -> B 0.561
+[far  ] cam  AP old 0.731 new 0.850 | R@FPR1% old 0.654 new 0.775 | gated adds taus [0.15, 0.15, 0.15] n 87 prec 0.69 | F1 A 0.519 -> B 0.561
+[sub  ] agc  AP old 0.590 new 0.796 | R@FPR1% old 0.507 new 0.711 | gated adds taus [0.15, 0.15, 0.15] n 105 prec 0.78 | F1 A 0.444 -> B 0.500
+[sub  ] cam  AP old 0.590 new 0.824 | R@FPR1% old 0.507 new 0.765 | gated adds taus [0.15, 0.15, 0.15] n 103 prec 0.83 | F1 A 0.444 -> B 0.505

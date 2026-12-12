@@ -1,0 +1,221 @@
+{
+  "protocol_version": 1,
+  "reports": [
+    {
+      "path": "collaboration/reports/AUDIT.md",
+      "previous_path": "docs/AUDIT.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/AUDIT_WP8.md",
+      "previous_path": "docs/AUDIT_WP8.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/BASELINE.md",
+      "previous_path": "docs/BASELINE.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/DATA.md",
+      "previous_path": "docs/DATA.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/DUAL_MODAL.md",
+      "previous_path": "docs/DUAL_MODAL.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/EXTERNAL_DATA.md",
+      "previous_path": "docs/EXTERNAL_DATA.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/IR_SMALL_MODULES.md",
+      "previous_path": "docs/IR_SMALL_MODULES.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/REHEARSAL.md",
+      "previous_path": "docs/REHEARSAL.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/REPRODUCIBILITY.md",
+      "previous_path": "docs/REPRODUCIBILITY.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/STACK_SMOKE.md",
+      "previous_path": "docs/STACK_SMOKE.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/TEXT_SELECTION.md",
+      "previous_path": "docs/TEXT_SELECTION.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/VLM_FEASIBILITY.md",
+      "previous_path": "docs/VLM_FEASIBILITY.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Historical record; not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/LB_FEEDBACK.md",
+      "previous_path": "docs/LB_FEEDBACK.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP10_CLOSEOUT.md",
+      "previous_path": "docs/WP10_CLOSEOUT.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP10_GENERATION.md",
+      "previous_path": "docs/WP10_GENERATION.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP10_RESULTS.md",
+      "previous_path": "docs/WP10_RESULTS.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP10_THERMAL.md",
+      "previous_path": "docs/WP10_THERMAL.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP10_THERMAL_RESULTS.md",
+      "previous_path": "docs/WP10_THERMAL_RESULTS.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP10_VALIDATION.md",
+      "previous_path": "docs/WP10_VALIDATION.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP11_NOISE.md",
+      "previous_path": "docs/WP11_NOISE.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP11_PROTOCOL.md",
+      "previous_path": "docs/WP11_PROTOCOL.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP9_CALIBRATION.md",
+      "previous_path": "docs/WP9_CALIBRATION.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP9_CAUSES.md",
+      "previous_path": "docs/WP9_CAUSES.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP9_CLOSEOUT.md",
+      "previous_path": "docs/WP9_CLOSEOUT.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP9_CROSS_MODAL.md",
+      "previous_path": "docs/WP9_CROSS_MODAL.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP9_EXPERIMENTS.md",
+      "previous_path": "docs/WP9_EXPERIMENTS.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    },
+    {
+      "path": "collaboration/reports/WP9_VALIDATION.md",
+      "previous_path": "docs/WP9_VALIDATION.md",
+      "provenance": "legacy-unverified",
+      "owner": null,
+      "task_id": null,
+      "note": "Pre-protocol WP report from linick's environment (merged 2026-11-17); not reproduced on current participants compute resources."
+    }
+  ]
+}

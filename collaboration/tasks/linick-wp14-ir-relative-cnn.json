@@ -1,0 +1,43 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp14-ir-relative-cnn",
+  "revision": 4,
+  "title": "IR relative-channel CNN and post-recolour feature recomputation",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-17T13:02:24.512805+00:00",
+  "hypothesis": "Zero-initialized extra channels carrying repeat-suppressed top-hat and same-image normalized brightness differences, recomputed after palette/JPEG augmentation, may improve held-group official hotspot soft F1.",
+  "deliverables": [
+    "Relative-channel preprocessing and zero-initialized ResNet34 input extension with tests",
+    "Three-seed fixed-group and anomaly-source validation with train-only threshold selection",
+    "Recoloured validation soft-IoU and probability caches on existing geometry",
+    "Conditional uncapped candidate only after preregistered acceptance passes"
+  ],
+  "validation": {
+    "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+    "split_sha256": "cd1497be2f1f7aa2d4e4606fd1cc292f18fbfacfd1e9f14159b67ad67c1885c7",
+    "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4;wp14-sufficient-statistics-v1"
+  },
+  "budget": {
+    "max_gpu_hours": 8,
+    "max_runs": 12
+  },
+  "experiments": [
+    "linick-20261117-wp14-stage1"
+  ],
+  "handoff": {
+    "summary": "Stage1 complete; gate=False; best main recolour F1=0.675513; strongest control=0.675513; GPU hours=0.4376.",
+    "next_action": "Stop per coordinator first-stage rule. Keep existing uncapped pipeline. No stage2, no candidate, no upload.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/reports/linick-wp14-ir-relative-cnn--linick-20261117-wp14-stage1.md",
+      "collaboration/evidence/linick-wp14-ir-relative-cnn--linick-20261117-wp14-stage1.json",
+      "collaboration/results/linick-20261117-wp14-stage1.json",
+      "tests/test_relative_ir.py",
+      "tests/test_gpu_guard.py",
+      "tests/test_wp14_dataset.py",
+      "tests/test_wp14_safety.py"
+    ]
+  }
+}

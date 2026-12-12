@@ -1,0 +1,70 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp53-comp-finetune",
+ "revision": 2,
+ "title": "Fine-tune the PV-HSD masked YOLO11s on competition whole-module hotspot boxes only (fixes WP35 box-granularity conflict)",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-24T18:00:00+08:00",
+ "hypothesis": "WP35 put PV-HSD spot boxes and competition whole-module boxes (polygon bounds) in one class, so its collapse (G04 module AP .923 -> .308) reflects a supervision-unit conflict, not unusable competition labels. Starting from the PV-HSD detector and training only on palette-rendered competition frames with module boxes learns the competition module definition without that conflict, and may flag test colour modules that the spot detectors score near zero.",
+ "deliverables": [
+  "scripts/wp53_comp_finetune.py (held-out folds G04 / G02 / G01+G03 and a full model that scores test colour modules)",
+  "D:/aicup-solar/runs/wp53/*/result.json and full/test_scores.json (outside Git)"
+ ],
+ "validation": {
+  "dataset_version": "competition train IR rendered with runs/wp26/test_palette_curve.npy (WP35 comp dataset, one box per hotspot polygon)",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp35_joint_train.py module_eval"
+ },
+ "budget": {
+  "max_gpu_hours": 2,
+  "max_runs": 4
+ },
+ "experiments": [
+  "hold-g04",
+  "hold-g02"
+ ],
+ "handoff": {
+  "summary": "Done (negative). Competition hotspot module boxes do not teach a detector anything that transfers across sites, with or without PV-HSD boxes in the same head.",
+  "next_action": "Do not reuse competition hotspot boxes as detector supervision; keep PV-HSD/blob z for scoring.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp53-comp-finetune.json",
+   "D:/aicup-solar/runs/wp53/hold-G04/result.json (outside Git)",
+   "D:/aicup-solar/runs/wp53/hold-G02/result.json (outside Git)"
+  ]
+ },
+ "results": {
+  "verdict": "negative",
+  "summary": "Fine-tuning on competition whole-module boxes alone overfits the training sites (val = train[::8]: mAP50 .995, recall 1.0) and transfers to nothing on held-out sites: G02 AP .012 equals the positive rate (183/14805), G04 .131 vs PV-HSD-only .923. Separating the box definitions does not rescue the competition labels; the WP35 drop was not only a granularity conflict.",
+  "folds": {
+   "hold-G04": {
+    "heldout_modules": 2581,
+    "positives": 216,
+    "ap": {
+     "z": 0.587,
+     "finetuned": 0.131,
+     "pvhsd_only": 0.923
+    }
+   },
+   "hold-G02": {
+    "heldout_modules": 14805,
+    "positives": 183,
+    "ap": {
+     "z": 0.986,
+     "finetuned": 0.012,
+     "pvhsd_only": 0.768
+    }
+   },
+   "hold-G01-G03": {
+    "status": "not_run",
+    "note": "GPU guard refused (another inference job held the GPU); not rerun because both completed folds failed"
+   },
+   "full": {
+    "status": "not_run",
+    "note": "skipped: held-out evidence shows no cross-site transfer"
+   }
+  }
+ }
+}

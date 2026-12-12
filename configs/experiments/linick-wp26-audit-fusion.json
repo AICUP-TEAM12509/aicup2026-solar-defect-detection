@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp26-audit-fusion",
+ "git_commit": "2eb250f5badfabe4f4a44958904fadea8a8bbc85",
+ "task": "module-detector-audit-and-relative-logo-fusion",
+ "dataset_version": "official-training-IR-G01-G04-provided-test-palette-JPEG90;pvhsd2025-fixed-sequence-split",
+ "parameters": {
+  "model": "logistic regression C1 balanced max_iter1000 random_state42, no search",
+  "split": "G01,G02,G03,G04 leave-one-group-out; held labels used for final metrics only",
+  "detectors": "existing YOLO11s and YOLO26m best.pt, conf .02 imgsz640 FP32; sequential inference only",
+  "render": "provided256x3 curve indexing original RGB-to-grey, foreground maxRGB>10, black background, JPEG90",
+  "features": [
+   "11s maximum confidence",
+   "11s box count",
+   "26m maximum confidence",
+   "26m box count",
+   "blob z",
+   "module mean-brightness robust z",
+   "module area divided by image median"
+  ],
+  "transform": "per-image midranks for all7 features, no absolute confidence/intensity model thresholds",
+  "quota": "151 final additional colour-test modules divided by eligible test output capacity; same fixed rate per held-group eligible population. Split multiplicities consume budget; SHA(frame+polygon) breaks ties without labels.",
+  "ap": "standard tie-aware sklearn AP, group macro; compare blob z and11s confidence, report26m as extra control",
+  "precision": "both macro and pooled precision at matched quotas must beat blob and11s; pooled also beats literal det>=.4. Literal blob>=6 has no extra z<6 predictions and undefined extra precision.",
+  "candidate": "only after all criteria pass; fit fixed LR on all4 training groups, top151 final output modules by relative score, preserve WP22 positives/EO/grey/small exclusions, IR split then reassemble; no upload"
+ },
+ "resources": {
+  "gpus": 1,
+  "timeout_minutes": 60
+ }
+}

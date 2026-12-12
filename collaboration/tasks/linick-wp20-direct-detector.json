@@ -1,0 +1,54 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp20-direct-detector",
+ "revision": 3,
+ "title": "Direct whole-image YOLO11s OBB anomaly detectors as independent signals",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-18T10:40:00+08:00",
+ "hypothesis": "Whole-image oriented anomaly detection may complement module-crop classifiers and blob scores across scenes without depending on the existing module splitter.",
+ "deliverables": [
+  "Anomaly GT minimum-rectangle IoU distributions",
+  "Separate IR hotspot and EO crack group-OOF YOLO11s OBB models",
+  "Official soft-F1, AP50 and overlap against existing module pipeline on identical images",
+  "Automatic detector-only and union candidates, official check and SHA summaries; no upload"
+ ],
+ "validation": {
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": "8120ff5a1013e1e3103bee0ab213da3589473119e91b3c85d7ba2ede0bf27e7d",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+ },
+ "budget": {
+  "max_gpu_hours": 8,
+  "max_runs": 8
+ },
+ "experiments": [],
+ "license": {
+  "software": "Ultralytics8.4.214 AGPL-3.0",
+  "weights": "Official YOLO11s-OBB DOTA pretrained weights, AGPL-3.0 distribution; no Enterprise license asserted",
+  "sources": [
+   "https://www.ultralytics.com/license",
+   "https://docs.ultralytics.com/tasks/obb/",
+   "https://huggingface.co/Ultralytics/YOLO11/blob/main/README.md"
+  ],
+  "checked_date": "2026-11-18",
+  "private_assets": "Competition images, labels, reason strings, trained weights and predictions remain outside Git; this experiment does not authorize distributing private assets."
+ },
+ "preregistered_leaderboard_reading": {
+  "candidate_A_hotspot_above_0.35": "Switch to detector mainline after human review",
+  "candidate_A_hotspot_0.29_to_0.35": "Combine both signals",
+  "candidate_A_hotspot_below_0.29": "Detector also fails in test domain; seek another explanation",
+  "upload": "Human only; agent never uploads"
+ },
+ "handoff": {
+  "summary": "Run complete (~1.6 GPU h; Codex ran out of credits mid-turn, coordinator finished the review). GT->min-rectangle IoU median .976 (IR) / .974 (EO). Group OOF with the official soft scorer: IR detector F1 .000 (5 predictions at conf .25 for 444 GT; AP50 .024) vs current pipeline .663 (AP50 .520); synthetic-palette views equally ~0. EO detector F1 .044 vs .128, gate failed, no EO candidate. Not a prediction bug: the fold-0 model detects 65/65 GT on its own training images and 0/60 on held-out-group images through the same predict path. The whole-image detector memorises each site and does not transfer across groups, while training-free blob z does. Candidates cand-wp20-ir-obb-a (203 hotspots) and -b (blob6 + 60 detector boxes) were built automatically and pass the checker. Candidate A also drops the replaced hotspot modules instead of returning them to solar_panel (small panel loss).",
+  "next_action": "Do not upload A (OOF says the detector does not generalise to unseen sites; the test is an unseen domain). B differs from blob6 by only 60 boxes; not worth a slot. Hotspot gains should stay with training-free, site-relative signals (blob z: cand-wp12-blob5 built, 1090 hotspots).",
+  "blockers": [],
+  "evidence": [
+   "scripts/wp20_direct_detector.py",
+   "src/aicup_solar/direct_detector.py",
+   "tests/test_direct_detector.py"
+  ]
+ }
+}

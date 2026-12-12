@@ -1,0 +1,5 @@
+# DEMONSTRATION ONLY. Neither matching nor weights/aggregation are official.
+kind: placeholder
+matching: {threshold: 0.5, class_aware: true}
+weights: [1, 1]
+text_scorer: {kind: placeholder_exact}

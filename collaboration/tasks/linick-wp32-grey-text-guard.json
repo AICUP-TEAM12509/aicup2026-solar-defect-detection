@@ -1,0 +1,53 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp32-grey-text-guard",
+ "revision": 2,
+ "title": "Restore greyscale-IR hotspots so the official text score is not zeroed",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-cpu",
+ "updated_at": "2026-11-19T21:00:00+08:00",
+ "hypothesis": "mean02 scored F1_TEXT 0.0 because the WP22 gate removed every greyscale-IR hotspot, leaving a cause group with no matched pair (official rule: any present group with no match -> text 0).",
+ "deliverables": [
+  "scripts/wp32_grey_text_guard.py and tests",
+  "Guarded candidates for mean02, mean4-02 and veto05 (minimal grey73 and robust variants)",
+  "No upload by the agent"
+ ],
+ "validation": {
+  "dataset_version": "public LB 2026-11-19 cand-wp28-z6-mean02-splitir",
+  "split_sha256": null,
+  "evaluator_version": "official LB"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 6
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "LB mean02 = .3614: F1_TEXT 0.0, F1_TIoU .516 (hotspot .410 vs .258 for cand-wp12-d, crack .209, panel .930). Every upload with F1_TEXT 1.0 had 73-310 greyscale-IR hotspots; every gate-z6 descendant has 0. With text restored the same TIoU gives about .661.",
+  "next_action": "Upload a10 (t.10) and a05 (t.05) next; if a10 > a15 keep lowering, else settle near t.15 and try b15 (four-detector).",
+  "blockers": [
+   "Which greyscale module carries the needed match is unknown; the robust variant keeps all 208 earlier grey hotspots and the 15 impact cracks to protect the private split as well"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp32-grey-text-guard.json"
+  ]
+ },
+ "results": {
+  "diagnosis": "Geometry of mean02 identical to cand-wp23-gate-z6-splitir; only 568 panel->hotspot relabels. Grey-IR hotspots: sub03 73, probe-both01 88, cand-wp12-d/blob8 209, blob6 310 (all F1_TEXT 1.0); gate-z6, det0x, mean02, mean4-02, veto05 all 0. The 15 impact cracks removed by the gate do not change public crack TIoU (.20895 with 72 or 57), so they lie outside the public subset.",
+  "grey73": "Copies sub03's 73 grey-IR hotspots (reason from cand-wp12-d). mean02 -> hotspot 1184 sha256 afb76a5e7289d1dc0c0e952c01c85b27841db6e057cc4bfae46f23d8e495fd5f; mean4-02 -> 1069 c19e7138d7ce3fd22833e87412141dcdde49abe2f1ff572d984ddf1c10a4e01a; veto05 -> 1135 aba1a11a16f253515e6cc302e9ae835b393843f93eb126d9ef73309525481903.",
+  "robust": "Copies cand-wp12-blob8's 209 grey hotspots (208 geometry match, 1 split by wp23) and its 72 cracks (15 impact restored). mean02 -> hotspot 1319 / crack 72 sha256 e99c3b90b3fbcebdb0e43395ce74ef4a3e83a79f43ef51e044f4330652c7d5a1; mean4-02 -> 1204 136c8649914c83df74f46e9c178e7d07433851ef698ba15c68421de80fbe4f28; veto05 -> 1270 42e26a605e532e9efa5d144ca2045e6756ec7e1b7a3cbf222635f266427f6a6f. Official checker exit 0 for all six.",
+  "lb_r1": "2026-11-19 upload of cand-wp32-z6-mean02-splitir-robust (short name r1): 0.6591468, rank 142/263; F1_TEXT 1.0, F1_TIoU .51306, crack .20895, hotspot .40128, panel .92896. New best (+.0388 over cand-wp12-d). Fix confirmed.",
+  "threshold_variants": "Prepared for the r2 outcome (all robust-guarded, official checker passed, short names in submissions/): a15 = mean02 t.15 hotspot 1513 dbb28577; a25 = mean02 t.25 hotspot 1151 7e277932; b15 = mean4 t.15 hotspot 1409 4d71e940; b25 = mean4 t.25 hotspot 1057 fa8b5a52. Build: wp25_det_gate -> wp23_split_merged --modality IR -> pipeline reassemble .1/.1 -> wp32 --ref cand-wp12-blob8 --copy-crack; mean02 t.2 rebuilt bit-identical (eb550c33) as a control. Work dir D:/aicup-solar/runs/wp33.",
+  "lesson": "Never ship a candidate whose prediction-group structure (grey vs colour IR, crack type) differs from every upload that scored F1_TEXT 1.0 without checking the text-zero rule.",
+  "lb_a15": {
+   "total": 0.661382,
+   "text": 1.0,
+   "tiou": 0.51626,
+   "hotspot": 0.41183,
+   "crack": 0.20895,
+   "panel": 0.92799,
+   "note": "two-detector mean t.15 beats r1 (t.20) .6591; lower threshold helps"
+  }
+ }
+}

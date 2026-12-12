@@ -1,0 +1,71 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp26-audit-fusion",
+ "revision": 3,
+ "title": "Audit WP25 hotspot detector pipeline and validate relative module fusion by held-out group",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-18T20:05:00+08:00",
+ "hypothesis": "Image-relative detector/blob features can improve held-out-group ranking and precision of additional colour-IR modules, without learning absolute confidence cutoffs from mismatched synthetic palette noise.",
+ "deliverables": [
+  "Reproduce original det04 then IR split then reassembly and compare exact submission SHA",
+  "Audit module identity, channel/coordinate conventions, five deterministic scratch overlays, sequence separation and perceptual duplicate search",
+  "Patch confirmed bugs and add synthetic regression tests; preserve uncommitted WP11 files",
+  "G01-G04 test-palette rendered training modules with detector11s/26m maximum confidence/count, blob z, relative brightness and area features",
+  "LOGO logistic regression with fixed settings, relative ranks, group AP and quota-matched added-module precision",
+  "Only qualifying fusion produces an automatic checked candidate; no upload"
+ ],
+ "validation": {
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": null,
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+ },
+ "budget": {
+  "max_gpu_hours": 1,
+  "max_runs": 6
+ },
+ "experiments": [],
+ "audit": {
+  "reproduction": {
+   "status": "planned"
+  },
+  "alignment": {
+   "status": "planned"
+  },
+  "coordinates": {
+   "status": "planned"
+  },
+  "leakage": {
+   "status": "planned"
+  },
+  "exclusions": {
+   "status": "planned"
+  },
+  "regressions": {
+   "status": "planned"
+  }
+ },
+ "execution_contract": {
+  "features": "Per-frame midranks of each detector max confidence/count, blob z, robust module mean-brightness z and module area/median area. Raw features retained privately for audit; model consumes relative ranks only.",
+  "model": "One fixed logistic regression C=1, class_weight balanced, max_iter1000, random_state42; leave G01/G02/G03/G04 out in turn. No held-out labels for feature fitting or threshold choice; no hyperparameter search.",
+  "quota": "Use the prespecified151 added test modules to define a common budget. Report literal blob>=6 and det>=.4 plus quota-matched blob/det ranking controls; choose held-group additions by the same training-declared rate over eligible z<6 non-small modules, never by held labels.",
+  "eligibility": "Both macro LOGO AP and added-module precision must beat both relevant controls; report pooled and macro precision, require both to improve. Literal blob>=6 adds zero, so its added precision is undefined rather than fabricated zero.",
+  "test_use": "Only automatic inference, exact budget calibration and five preselected geometry audit overlays; no labels, pseudo-labels, self-supervision, manual individual corrections or image-driven model selection.",
+  "coordination": "User explicitly assigns local serial work, no push or deployed compute gateway claim; check GPU guard before each inference job and never overlap GPU processes. WP21 is already complete/reviewed."
+ },
+ "handoff": {
+  "summary": "WP25 det04 candidate audited and reproduced bit-exact; relative-rank LOGO fusion is negative.",
+  "next_action": "Keep cand-wp25-z6-det04-splitir as next upload; do not pursue LR fusion of detector+blob on palette renders.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp26-audit-fusion.json",
+   "configs/experiments/linick-wp26-audit-fusion.json"
+  ]
+ },
+ "results": {
+  "audit": "Reproduced cand-wp25-z6-det04-splitir from WP22 gate-z6 cache with the same SHA afef1ff9. Recomputed 11s/26m detections on the 200 colour test frames match the stored scores value for value (det>=.4 decisions identical); original-image coordinates and BGR input checked; blob z/small/colour flags recomputed identically; 5 annotated frames (outside Git) plus geometric check confirm box centres fall in raised modules. External split: train 3425 images/1051 sequences, val 600/182, zero sequence overlap, zero identical-pixel duplicates; 64-bit pHash over all 1392 test images: no pair >= .95 similarity with PV-HSD. No bug found in the candidate.",
+  "hardening": "detector_fusion.apply_gate now refuses mismatched geometry for both detector and blob scores (geometry_sha256 or exact canonical reference), scores carry geometry fingerprints, python -I enforced; tests/test_detector_fusion.py 20 pass with test_merge_split.",
+  "fusion_logo": "Per-image rank features (11s/26m max conf and count, blob z, mean-brightness z, area ratio), logistic regression, leave-one-group-out over G01-G04 on test-palette renders: macro AP fusion .410 vs blob z .814; matched-budget added-module precision fusion .103 vs blob rank .120, detector rank .130, literal det>=.4 .357. Acceptance failed -> no WP26 candidate (D:/aicup-solar/runs/wp26/candidate-summary.json)."
+ }
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "channels": 3,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 3,
+    "shape": [
+      255,
+      129
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      128,
+      128
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      129,
+      257
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      255,
+      129
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      255,
+      129
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      255,
+      129
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  },
+  {
+    "channels": 4,
+    "shape": [
+      255,
+      129
+    ],
+    "iou": 1.0,
+    "different_pixels": 0
+  }
+]

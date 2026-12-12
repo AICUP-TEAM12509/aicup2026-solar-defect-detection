@@ -1,0 +1,208 @@
+[
+ {
+  "modality": "EO",
+  "tag": "wp9-full-swap-v1",
+  "source_macro": {
+   "ap": 0.666982155539151,
+   "auc": 0.9558532612676723,
+   "recall_at_precision90": 0.6043010752688173
+  },
+  "anonymous70": {
+   "positives": 102,
+   "negatives": 9135,
+   "ap": 0.9919747234729162,
+   "auc": 0.9999264840035631,
+   "recall_at_precision90": 1.0,
+   "threshold90": 0.14369012415409088
+  },
+  "anonymous_case": {
+   "case": "anonymous70",
+   "modality": "EO",
+   "validation": "anonymous70",
+   "recipe": "swap",
+   "task": "binary",
+   "metrics": {
+    "positives": 102,
+    "negatives": 9135,
+    "ap": 0.9919747234729162,
+    "auc": 0.9999264840035631,
+    "recall_at_precision90": 1.0,
+    "threshold90": 0.14369012415409088
+   },
+   "train_modules": 20668,
+   "validation_modules": 9237,
+   "training_positives": 250,
+   "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-anonymous70-anonymous70.pt",
+   "sha256": "71b546bb65fac3d94fc612f8f7334f1cd9abb991e1414f62470c82eab9f725e8",
+   "seconds": 342.75240570000096
+  },
+  "source_cases": [
+   {
+    "case": "G01",
+    "modality": "EO",
+    "validation": "source",
+    "recipe": "swap",
+    "task": "binary",
+    "metrics": {
+     "positives": 34,
+     "negatives": 2337,
+     "ap": 0.07643973463725152,
+     "auc": 0.8762050391401748,
+     "recall_at_precision90": 0.0,
+     "threshold90": null
+    },
+    "train_modules": 27534,
+    "validation_modules": 2371,
+    "training_positives": 318,
+    "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-source-G01.pt",
+    "sha256": "af67395674cced17c9fb44c78ce3fa15b8706175cc34694b09887ffd78afd097",
+    "seconds": 334.42409540000153
+   },
+   {
+    "case": "G04",
+    "modality": "EO",
+    "validation": "source",
+    "recipe": "swap",
+    "task": "binary",
+    "metrics": {
+     "positives": 310,
+     "negatives": 2058,
+     "ap": 0.9245067319802012,
+     "auc": 0.9913547446628421,
+     "recall_at_precision90": 0.8129032258064516,
+     "threshold90": 0.000494087056722492
+    },
+    "train_modules": 27537,
+    "validation_modules": 2368,
+    "training_positives": 42,
+    "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-source-G04.pt",
+    "sha256": "c07955b5ad3d95c7856716cef68ef56b112bece751048613899097a923de1144",
+    "seconds": 331.349003299998
+   },
+   {
+    "case": "G07",
+    "modality": "EO",
+    "validation": "source",
+    "recipe": "swap",
+    "task": "binary",
+    "metrics": {
+     "positives": 8,
+     "negatives": 293,
+     "ap": 1.0,
+     "auc": 1.0,
+     "recall_at_precision90": 1.0,
+     "threshold90": 0.9950802326202393
+    },
+    "train_modules": 29604,
+    "validation_modules": 301,
+    "training_positives": 344,
+    "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-swap-v1-source-G07.pt",
+    "sha256": "a00c4fee2c27b9db5411c827c911d5198cbb0b2620a1f705e6056a295eed6ec1",
+    "seconds": 332.2811426999979
+   }
+  ]
+ },
+ {
+  "modality": "EO",
+  "tag": "wp9-full-efficientnet-v1",
+  "source_macro": {
+   "ap": 0.6132038435181261,
+   "auc": 0.9034450041007195,
+   "recall_at_precision90": 0.543010752688172
+  },
+  "anonymous70": {
+   "positives": 102,
+   "negatives": 9135,
+   "ap": 0.9627673762869797,
+   "auc": 0.9997944771778443,
+   "recall_at_precision90": 1.0,
+   "threshold90": 0.0012509288499131799
+  },
+  "anonymous_case": {
+   "case": "anonymous70",
+   "modality": "EO",
+   "validation": "anonymous70",
+   "recipe": "efficientnet",
+   "task": "binary",
+   "metrics": {
+    "positives": 102,
+    "negatives": 9135,
+    "ap": 0.9627673762869797,
+    "auc": 0.9997944771778443,
+    "recall_at_precision90": 1.0,
+    "threshold90": 0.0012509288499131799
+   },
+   "train_modules": 20668,
+   "validation_modules": 9237,
+   "training_positives": 250,
+   "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-anonymous70-anonymous70.pt",
+   "sha256": "a9b051f08930e86255319c7b90f921c253787d6e28b59195deb28df0c4740598",
+   "seconds": 329.4295964999983
+  },
+  "source_cases": [
+   {
+    "case": "G01",
+    "modality": "EO",
+    "validation": "source",
+    "recipe": "efficientnet",
+    "task": "binary",
+    "metrics": {
+     "positives": 34,
+     "negatives": 2337,
+     "ap": 0.03528046274054485,
+     "auc": 0.8115419466888167,
+     "recall_at_precision90": 0.0,
+     "threshold90": null
+    },
+    "train_modules": 27534,
+    "validation_modules": 2371,
+    "training_positives": 318,
+    "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-source-G01.pt",
+    "sha256": "f39df314ce1aae73dfb69dac8e27e24bf9f90fc917a149b56ccc9b1dc18951ce",
+    "seconds": 323.3943564000001
+   },
+   {
+    "case": "G04",
+    "modality": "EO",
+    "validation": "source",
+    "recipe": "efficientnet",
+    "task": "binary",
+    "metrics": {
+     "positives": 310,
+     "negatives": 2058,
+     "ap": 0.8043310678138332,
+     "auc": 0.898793065613342,
+     "recall_at_precision90": 0.6290322580645161,
+     "threshold90": 4.149716914980672e-05
+    },
+    "train_modules": 27537,
+    "validation_modules": 2368,
+    "training_positives": 42,
+    "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-source-G04.pt",
+    "sha256": "4d815890b3431af5259c339585876651242893db89d13e1a831322bdcaeb69fa",
+    "seconds": 306.82315480000034
+   },
+   {
+    "case": "G07",
+    "modality": "EO",
+    "validation": "source",
+    "recipe": "efficientnet",
+    "task": "binary",
+    "metrics": {
+     "positives": 8,
+     "negatives": 293,
+     "ap": 1.0,
+     "auc": 0.9999999999999999,
+     "recall_at_precision90": 1.0,
+     "threshold90": 0.9994499087333679
+    },
+    "train_modules": 29604,
+    "validation_modules": 301,
+    "training_positives": 344,
+    "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-full-efficientnet-v1-source-G07.pt",
+    "sha256": "aa0db040fbe07168677de381f57199be17414d35476f5dc4aa4457f88e81c64a",
+    "seconds": 311.54234630000064
+   }
+  ]
+ }
+]

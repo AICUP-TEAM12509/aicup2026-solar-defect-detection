@@ -1,0 +1,65 @@
+{
+  "protocol_version": 1,
+  "experiment_id": "linick-20261117-wp13-recall-no-cap",
+  "task_id": "linick-wp13-ir-blob-recall",
+  "participant_id": "linick",
+  "resource_alias": "linick-cpu",
+  "job_id": "local-unified-exec-61435",
+  "status": "succeeded",
+  "code_commit": "daa1d4d8a6f68f9bb6d8d14f75b9e3f3a4972dc4",
+  "spec_sha256": "98bc254a3bb5882785224c3e6a7f54c9733e0b985007c1f85e0c2b79747a06e7",
+  "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+  "split_sha256": "ed2cfd071a4fc496946b66769a874dd97e6205d424a014c5a2dff8b3f68d0382",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4;count-f1-v1",
+  "hardware": "Windows-10-10.0.26200-SP0 CPU-only",
+  "metrics": {
+    "original_precision": 0.5827586206896552,
+    "original_recall": 0.7612612612612613,
+    "original_f1": 0.66015625,
+    "crossfit_z8_precision": 0.5817555938037866,
+    "crossfit_z8_recall": 0.7612612612612613,
+    "crossfit_z8_f1": 0.6595121951219513,
+    "improved_precision": 0.5817555938037866,
+    "improved_recall": 0.7612612612612613,
+    "improved_f1": 0.6595121951219513,
+    "original_soft_f1": 0.6626809837292247,
+    "revised_soft_f1": 0.660663668570492,
+    "acceptance_passed": 0,
+    "pytest_passed": 281
+  },
+  "duration_seconds": 37.3955810999978,
+  "artifacts": [
+    {
+      "uri": "linick-store:wp13-recall/summary.json",
+      "sha256": "726c289e267e2a8b7778988880be9227a6b5f753c0eaf4c12579cd6bec5a8f56"
+    },
+    {
+      "uri": "linick-store:wp13-recall/policy.json",
+      "sha256": "c78db77c93a0d71a2ef35e2e7156f0b0e72bddb7d3707d12744f7d146de3f440"
+    },
+    {
+      "uri": "linick-store:wp13-recall/training-search.json",
+      "sha256": "46ef8288dd866b669f96d65daecf22a8ffb0cdc4a49b0568f3d8d7dc4aa7722c"
+    },
+    {
+      "uri": "linick-store:wp13-recall/deployment-policy.json",
+      "sha256": "6677b71e5591b5d8b644d68558aceb477f2096b94d0252057250b5d3243a2f5e"
+    },
+    {
+      "uri": "linick-store:wp13-recall/pytest.log",
+      "sha256": "505b0ecc5674867039df3c429a82223d9d5c505b2441cbbb66a296926620c626"
+    },
+    {
+      "uri": "linick-store:wp13-recall/run.log",
+      "sha256": "ef143cef7a8117933299aef6315a153b963507681f5f72d51043bfb1f3cc4000"
+    }
+  ],
+  "limitations": [
+    "Successful CPU measurement, not accepted improvement or leaderboard result.",
+    "No cap; coordinator supersedes original WP13 cap protocol.",
+    "Per-source precision retention and G02 F1 guard are conservative predeclared interpretations.",
+    "OOF producer training provenance incomplete; private artifacts local only.",
+    "Protected pre-existing dirty WP11 dependencies separately hashed; not contained in code_commit.",
+    "Direct local CPU authorization; spec validated, not mock or deployed gateway."
+  ]
+}

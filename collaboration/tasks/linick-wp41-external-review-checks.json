@@ -1,0 +1,58 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp41-external-review-checks",
+ "revision": 2,
+ "title": "Verify external code-review concerns (grey/colour rule, split copies, detector 90% association, small gate)",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-cpu",
+ "updated_at": "2026-11-20T01:00:00+08:00",
+ "hypothesis": "Static review flagged four possible bugs that could limit hotspot recall or add false positives.",
+ "deliverables": [
+  "collaboration/tasks/linick-wp41-external-review-checks.json"
+ ],
+ "validation": {
+  "dataset_version": "9_30 test IR inputs + existing caches (no labels)",
+  "split_sha256": null,
+  "evaluator_version": "counts only"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 4
+ },
+ "experiments": [],
+ "results": {
+  "grey_rules_disagree_on_test_IR": 0,
+  "colour_frames_both_rules": 200,
+  "split_modules": 59,
+  "split_modules_with_anomaly": 0,
+  "unassigned_detector_boxes_colour_conf002": {
+   "masked": [
+    281,
+    6384
+   ],
+   "y11s_fp": [
+    147,
+    3314
+   ]
+  },
+  "small_flag_blocks": {
+   "det_ge_015": [
+    6,
+    1190
+   ],
+   "det_ge_030": [
+    6,
+    558
+   ]
+  }
+ },
+ "handoff": {
+  "summary": "None of the four concerns changes the submission materially: both grey/colour rules agree on all 696 test IR frames (200 colour); none of the 59 split IR modules carried an anomaly, so no hotspot was duplicated; only ~4.4% of detector boxes (mostly low confidence) fall outside every 90% inner polygon; the small-module gate blocks 6 of 1190 det>=.15 modules.",
+  "next_action": "Keep a15 pipeline; LB tests e1/e2/i1.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp41-external-review-checks.json"
+  ]
+ }
+}

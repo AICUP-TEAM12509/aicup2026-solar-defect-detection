@@ -1,0 +1,398 @@
+{
+ "method": "mutual-nearest normalized polygon-layout positions; no labels used in matching",
+ "rows": [
+  {
+   "distance": 0.03,
+   "frames": 1046,
+   "qualified_frames": 158,
+   "crack_gt": 352,
+   "panel_gt": 199,
+   "cooccurring_frames": 197,
+   "matched_panel": 159,
+   "matched_crack": 230,
+   "both": 158,
+   "qualified_panel": 1,
+   "qualified_crack": 1,
+   "qualified_both": 1,
+   "null_expected": 29.364682539682505,
+   "panel_to_crack": 0.9937106918238994,
+   "qualified_panel_coverage": 0.005025125628140704,
+   "qualified_panel_to_crack": 1.0,
+   "crack_to_panel": 0.6869565217391305,
+   "qualified_crack_to_panel": 1.0,
+   "groups": {
+    "G04": {
+     "frames": 305,
+     "panel_gt": 199,
+     "crack_gt": 310,
+     "matched": 159,
+     "both": 158,
+     "qualified_panel": 1,
+     "qualified_both": 1
+    },
+    "G01": {
+     "frames": 288,
+     "panel_gt": 0,
+     "crack_gt": 34,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G02": {
+     "frames": 197,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G07": {
+     "frames": 58,
+     "panel_gt": 0,
+     "crack_gt": 8,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G10": {
+     "frames": 72,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G09": {
+     "frames": 18,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G12": {
+     "frames": 23,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G11": {
+     "frames": 40,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G03": {
+     "frames": 23,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G05": {
+     "frames": 11,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G08": {
+     "frames": 7,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G06": {
+     "frames": 4,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    }
+   }
+  },
+  {
+   "distance": 0.05,
+   "frames": 1046,
+   "qualified_frames": 241,
+   "crack_gt": 352,
+   "panel_gt": 199,
+   "cooccurring_frames": 197,
+   "matched_panel": 162,
+   "matched_crack": 270,
+   "both": 161,
+   "qualified_panel": 10,
+   "qualified_crack": 23,
+   "qualified_both": 10,
+   "null_expected": 29.886904761904724,
+   "panel_to_crack": 0.9938271604938271,
+   "qualified_panel_coverage": 0.05025125628140704,
+   "qualified_panel_to_crack": 1.0,
+   "crack_to_panel": 0.5962962962962963,
+   "qualified_crack_to_panel": 0.43478260869565216,
+   "groups": {
+    "G04": {
+     "frames": 305,
+     "panel_gt": 199,
+     "crack_gt": 310,
+     "matched": 162,
+     "both": 161,
+     "qualified_panel": 10,
+     "qualified_both": 10
+    },
+    "G01": {
+     "frames": 288,
+     "panel_gt": 0,
+     "crack_gt": 34,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G02": {
+     "frames": 197,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G07": {
+     "frames": 58,
+     "panel_gt": 0,
+     "crack_gt": 8,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G10": {
+     "frames": 72,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G09": {
+     "frames": 18,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G12": {
+     "frames": 23,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G11": {
+     "frames": 40,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G03": {
+     "frames": 23,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G05": {
+     "frames": 11,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G08": {
+     "frames": 7,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G06": {
+     "frames": 4,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    }
+   }
+  },
+  {
+   "distance": 0.1,
+   "frames": 1046,
+   "qualified_frames": 571,
+   "crack_gt": 352,
+   "panel_gt": 199,
+   "cooccurring_frames": 197,
+   "matched_panel": 162,
+   "matched_crack": 302,
+   "both": 161,
+   "qualified_panel": 131,
+   "qualified_crack": 251,
+   "qualified_both": 130,
+   "null_expected": 29.886904761904724,
+   "panel_to_crack": 0.9938271604938271,
+   "qualified_panel_coverage": 0.6582914572864321,
+   "qualified_panel_to_crack": 0.9923664122137404,
+   "crack_to_panel": 0.5331125827814569,
+   "qualified_crack_to_panel": 0.5179282868525896,
+   "groups": {
+    "G04": {
+     "frames": 305,
+     "panel_gt": 199,
+     "crack_gt": 310,
+     "matched": 162,
+     "both": 161,
+     "qualified_panel": 131,
+     "qualified_both": 130
+    },
+    "G01": {
+     "frames": 288,
+     "panel_gt": 0,
+     "crack_gt": 34,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G02": {
+     "frames": 197,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G07": {
+     "frames": 58,
+     "panel_gt": 0,
+     "crack_gt": 8,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G10": {
+     "frames": 72,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G09": {
+     "frames": 18,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G12": {
+     "frames": 23,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G11": {
+     "frames": 40,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G03": {
+     "frames": 23,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G05": {
+     "frames": 11,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G08": {
+     "frames": 7,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    },
+    "G06": {
+     "frames": 4,
+     "panel_gt": 0,
+     "crack_gt": 0,
+     "matched": 0,
+     "both": 0,
+     "qualified_panel": 0,
+     "qualified_both": 0
+    }
+   }
+  }
+ ],
+ "high_confidence_association": false,
+ "exploratory_local_signal": true,
+ "note": "Approximate correspondence; repeated frames and a single physical source are not independent identity evidence"
+}

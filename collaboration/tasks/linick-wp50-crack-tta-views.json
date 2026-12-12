@@ -1,0 +1,66 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp50-crack-tta-views",
+  "revision": 1,
+  "title": "More official-baseline crack candidates via multi-scale/TTA detection, low-confidence ones accepted only with a second overlapping view",
+  "status": "running",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-20T20:00:00+08:00",
+  "hypothesis": "The official PRB-FPN crack detector misses cracks at a single scale; extra scales/flip TTA at low confidence recover some, and requiring agreement from an overlapping EO view (WP49 linking) keeps precision.",
+  "deliverables": [
+    "scripts/wp50_crack_tta_views.py",
+    "collaboration/tasks/linick-wp50-crack-tta-views.json"
+  ],
+  "validation": {
+    "dataset_version": "9_30_test_set (no labels; public LB only)",
+    "split_sha256": null,
+    "evaluator_version": "public LB per-class TIoU F1"
+  },
+  "budget": {
+    "max_gpu_hours": 1,
+    "max_runs": 4
+  },
+  "experiments": [],
+  "results": {
+    "raw_crack_boxes_conf_ge_.01": {
+      "1280_plain": 124,
+      "1280_aug": 804,
+      "1600_plain": 168,
+      "960_plain": 228
+    },
+    "base_v1_crack_max_score_pct10_25_50_75": [
+      0.0,
+      0.442,
+      0.816,
+      0.897
+    ],
+    "mean_agg_weak.1_strong.5": {
+      "strong": 0,
+      "views": 4
+    },
+    "t1_max_agg_weak.1_strong.5": {
+      "strong": 3,
+      "views": 17,
+      "crack": 100,
+      "hotspot": 1546
+    },
+    "t2_max_agg_weak.05_strong.3": {
+      "strong": 13,
+      "views": 23,
+      "crack": 116,
+      "hotspot": 1546
+    }
+  },
+  "handoff": {
+    "summary": "Multi-scale/TTA adds few confident cracks (mean over runs: only 4); max over runs with view confirmation gives t1 (+20) and t2 (+36) on top of v1. No offline validation is possible for test cracks.",
+    "next_action": "Upload t1 only after v1 shows crack TIoU improved over o1 (.365); otherwise drop.",
+    "blockers": [
+      "needs user upload",
+      "v1 LB result pending"
+    ],
+    "evidence": [
+      "collaboration/tasks/linick-wp50-crack-tta-views.json"
+    ]
+  }
+}

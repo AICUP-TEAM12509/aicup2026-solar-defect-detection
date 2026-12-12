@@ -1,0 +1,34 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp12-ir-cap-per-image",
+  "revision": 2,
+  "title": "Cap IR hotspot predictions to one per image (second only if blob z >= 20)",
+  "status": "done",
+  "owner": "linick",
+  "resource_alias": null,
+  "updated_at": "2026-11-17T12:30:00Z",
+  "hypothesis": "Training IR images with hotspots have one hotspot (412/428; 16 have two, 15 of them G03). Test cand-wp12-blob8 marks 2-7 hotspots in 137 images, so most extras are false positives; capping raises hotspot F1 without lowering recall much.",
+  "deliverables": [
+    "scripts/wp12_cap_per_image.py with tests",
+    "Candidate cand-wp12-blob8-cap20 (local only, not in Git)"
+  ],
+  "validation": {
+    "dataset_version": null,
+    "split_sha256": null,
+    "evaluator_version": null
+  },
+  "budget": {
+    "max_gpu_hours": 0,
+    "max_runs": 0
+  },
+  "experiments": [],
+  "handoff": {
+    "summary": "Rejected by the public leaderboard. cand-wp12-blob8-cap20 scored 0.6017 (hotspot .153, crack .209, panel .931, text 1.0) vs cand-wp12-d 0.6203 (hotspot .258, crack .184). Crack recovered as expected from dropping eo_speckle; hotspot fell, so the 238 removed predictions were at least as precise as the kept ones: test images often contain several hotspots and the training one-per-image prior does not transfer.",
+    "next_action": "Do not apply the per-image cap. Treat hotspot recall as the bottleneck; build on cand-wp12-blob8 (no cap).",
+    "blockers": [],
+    "evidence": [
+      "scripts/wp12_cap_per_image.py",
+      "tests/test_wp12_cap_per_image.py"
+    ]
+  }
+}

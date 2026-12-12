@@ -1,0 +1,4 @@
+{
+  "backend": "mock",
+  "state_dir": "../../runs/compute-mock"
+}

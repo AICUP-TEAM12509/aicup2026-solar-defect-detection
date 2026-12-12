@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "linick-wp17-crack-audit",
+  "git_commit": "cbb206c2ce58ae9e030d80ccf177873c8873d16b",
+  "task": "cpu-eo-crack-recall-diagnosis",
+  "dataset_version": "pending-manifest-and-cache-hashes",
+  "parameters": {
+    "baseline_threshold": 0.1,
+    "baseline_source": "current cand-wp12-blob8 summary EO threshold .1, no retired eo_speckle; additionally report fixed .5 reference",
+    "geometry": "existing pipeline/oof-best.json, class labels ignored for coverage; confidence p recovered as confidence for crack and 1-confidence for panel",
+    "coverage_iou": 0.5,
+    "short_side": "shortest edge of minimum rotated rectangle, original EO pixels, same definition GT/OOF/test",
+    "small_cut": "median over all training GT cracks only; strict less-than defines small, ties large",
+    "clear_small_recall_gap": 0.1,
+    "branch": "if >30% GT cracks geometrically uncovered choose segmentation; else if large-minus-small pipeline IoU>=.5 hit recall>=.10 choose high-resolution; else stop/report",
+    "strata": "global crack short-side median; crossed with fixed folds, source group and causes conductive/surface/impact; report hard recall, official soft recall and conditional classifier recall",
+    "score_threshold_diagnostics": [0.5,0.3,0.2,0.1,0.05,0.02],
+    "test_statistics": "existing sub03 exact probability/geometry cache only; no test pixels read, no labels or images viewed",
+    "B_gate": "crack soft F1 gain>=.03, panel loss<=.005; one seed positive before3seeds; only training-fold inner threshold selection;4GPUh cap, gpu_guard before any run",
+    "privacy": "Only aggregate counts/distributions in git; no GT coordinates, sample IDs, pixels, reason strings, raw probabilities or weights"
+  },
+  "resources": {"gpus": 0, "timeout_minutes": 60}
+}

@@ -1,0 +1,129 @@
+{
+  "ordinary_tests": {
+    "deselected": 16,
+    "passed": 225,
+    "seconds": 24.79
+  },
+  "private_slow_test": {
+    "seconds": 10.79,
+    "passed": 1
+  },
+  "check_env": "PASS FP32 and FP16 forward/backward",
+  "candidate_smoke": {
+    "empty_images": 1390,
+    "name": "wp9-candidate-smoke-1e6dba3469",
+    "keys": 1392,
+    "checker_exit_code": 0,
+    "sha256": "606c0783529b1f11e43d463ab680aac0995e1b014c6d2018c7d373875d3dd7bb",
+    "objects": {
+      "solar_panel": 183,
+      "crack": 5,
+      "hotspot": 5
+    },
+    "limit_per_modality": 1
+  },
+  "final_models": [
+    {
+      "case": "all",
+      "modality": "EO",
+      "validation": "final",
+      "recipe": "swap",
+      "task": "binary",
+      "metrics": {
+        "positives": 0,
+        "negatives": 0,
+        "ap": null,
+        "auc": null,
+        "recall_at_precision90": null,
+        "threshold90": null
+      },
+      "train_modules": 29905,
+      "validation_modules": 0,
+      "training_positives": 352,
+      "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\EO-wp9-final-swap-v1-final.pt",
+      "sha256": "42a0c3c21f361eb6b5b06c42b61be5cc4c063640c47994fcde8ebe9124501f4f",
+      "seconds": 307.5779398999998
+    },
+    {
+      "case": "all",
+      "modality": "IR",
+      "validation": "final",
+      "recipe": "relative",
+      "task": "binary",
+      "metrics": {
+        "positives": 0,
+        "negatives": 0,
+        "ap": null,
+        "auc": null,
+        "recall_at_precision90": null,
+        "threshold90": null
+      },
+      "train_modules": 26701,
+      "validation_modules": 0,
+      "training_positives": 444,
+      "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-final-relative-v1-final.pt",
+      "sha256": "68ef5df34e713616319dc103b6f787c93584e2e5458d25bbe499fa4fe6096f27",
+      "seconds": 133.47726920000014
+    },
+    {
+      "case": "all",
+      "modality": "IR",
+      "validation": "final",
+      "recipe": "relative",
+      "task": "cause",
+      "metrics": {
+        "names": [
+          "panel_break",
+          "internal",
+          "diode",
+          "cell_crack"
+        ],
+        "accuracy": null,
+        "train_counts": [
+          199,
+          197,
+          31,
+          17
+        ],
+        "validation_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "train_modules": 444,
+      "validation_modules": 0,
+      "training_positives": 444,
+      "checkpoint": "D:\\aicup-solar\\runs\\wp9\\models\\IR-wp9-cause-corrected-relative-v1-final.pt",
+      "sha256": "a575b003d111e7f9fd5ed2cf9b74c6ba0dae54c655b0154feed703b11d51ec43",
+      "seconds": 132.48701920000008
+    }
+  ]
+}

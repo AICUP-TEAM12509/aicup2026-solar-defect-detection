@@ -1,0 +1,44 @@
+{
+ "protocol_version": 1,
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-27T11:30:00+08:00",
+ "task_id": "linick-wp59-neighbour-residual",
+ "revision": 2,
+ "status": "review",
+ "title": "Neighbour-module thermal-pattern residual (GPT round 12 WP59)",
+ "hypothesis": "Test colour hotspots differ from their same-orientation neighbour modules in rank-normalised thermal pattern; a label-free neighbour residual (n_p95 / n_pk) separates true from false hotspots where detectors fail to transfer.",
+ "deliverables": [
+  "scratch wp59_feat.py (feature), wp59_test.py (test features)",
+  "scratch wp59_pools.py / wp59_loo.py / wp59_boot.py / wp59_cmp.py / wp59_conf.py (LB-pool level analysis)",
+  "scratch wp59_pv.py / wp59_pvan.py / wp59_m012.py / wp59_m012b.py (PV-HSD sequence CV)",
+  "scratch wp59_train.py (official training IR)",
+  "submissions r9l.json, r9h.json (built, not uploaded)"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 val (runs/wp25/val.txt, he render) + official training IR GT outlines + 15 LB-measured test pools",
+  "split_sha256": null,
+  "evaluator_version": "wp59_loo.py / wp59_m012b.py"
+ },
+ "budget": {
+  "max_gpu_hours": 0.2,
+  "max_runs": 1
+ },
+ "experiments": [
+  "lb-pool-loo",
+  "external-sequence-cv",
+  "training-ap"
+ ],
+ "handoff": {
+  "summary": "Test: n_p95 best pool splitter (leave-one-pool-out NNLS RMS .111 -> .082; robust to excluding hw pools .119 -> .087) but boundary fits (0/.95) and gdp mismatch (.28 vs .445). PV-HSD: no gain with in-domain detector (AP .913); without detector AP .289 -> .312 (n_p95), .340 (n_pk), .350 (both). Training IR weak (AP .04-.09). Candidate files r9l (s8<.15 & n_p95<1.20, -246) and r9h (s8>=.15 & n_p95<1.05, -206) built, not uploaded per GPT round 13.",
+  "next_action": "Read w5a. WP59 deprioritised; only consider a protected r9l pool test if spare slots remain.",
+  "blockers": [],
+  "evidence": [
+   "submissions/檔名對照.md (11-27 WP59 bullet)"
+  ]
+ },
+ "results": {
+  "verdict": "mild ranking signal; r9l/r9h not prioritised",
+  "summary": "Test: n_p95 best pool splitter (leave-one-pool-out NNLS RMS .111 -> .082; robust to excluding hw pools .119 -> .087) but boundary fits (0/.95) and gdp mismatch (.28 vs .445). PV-HSD: no gain with in-domain detector (AP .913); without detector AP .289 -> .312 (n_p95), .340 (n_pk), .350 (both). Training IR weak (AP .04-.09). Candidate files r9l (s8<.15 & n_p95<1.20, -246) and r9h (s8>=.15 & n_p95<1.05, -206) built, not uploaded per GPT round 13. Follow-up: pool means of n_p95 follow pool precision only roughly (gsR 10% high, gin 38.6% low); high-n_p95 add candidates overlap measured poor pools (137/287). Expected r9l precision ~20-30% (break-even .25)."
+ }
+}

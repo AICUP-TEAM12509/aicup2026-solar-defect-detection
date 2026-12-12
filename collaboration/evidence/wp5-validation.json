@@ -1,0 +1,125 @@
+{
+  "synthetic_only": true,
+  "quality_claim": false,
+  "base_commit": "70814d1",
+  "tested_tree": "WP5 F working tree including final standard-predict provenance fix",
+  "general": {
+    "windows": {
+      "passed": 101,
+      "deselected": 10,
+      "seconds": 15.82
+    },
+    "311": {
+      "passed": 101,
+      "deselected": 10,
+      "seconds": 129.06
+    },
+    "313": {
+      "passed": 101,
+      "deselected": 10,
+      "seconds": 122.16
+    }
+  },
+  "slow": [
+    {
+      "test": "tests.test_cross_validation::test_real_native_oof_tta_and_nested_search",
+      "seconds": 17.546,
+      "run": "before standard-predict fix; unaffected by it"
+    },
+    {
+      "test": "tests.test_training::test_real_vlm_resume_validation_and_batched_greedy",
+      "seconds": 35.268,
+      "run": "before standard-predict fix; unaffected by it"
+    },
+    {
+      "test": "tests.test_consensus::test_real_consensus_generation_and_timing",
+      "seconds": 15.378,
+      "run": "before standard-predict fix; unaffected by it"
+    },
+    {
+      "test": "tests.test_probability_predictor::test_real_probability_vs_standard_channels_and_aspect_ratios",
+      "seconds": 1.743,
+      "run": "before standard-predict fix; unaffected by it"
+    },
+    {
+      "test": "tests.test_ensemble_entry::test_ensemble_cli_text_baseline_export",
+      "seconds": 5.774,
+      "run": "before standard-predict fix; unaffected by it"
+    },
+    {
+      "test": "tests.test_vlm_smoke::test_official_vlm_paired_crop_pipeline",
+      "seconds": 32.273,
+      "run": "before standard-predict fix; unaffected by it"
+    },
+    {
+      "test": "tests.test_segmentation::test_synthetic_segmentation_end_to_end",
+      "seconds": 8.202,
+      "run": "after standard-predict fix"
+    },
+    {
+      "test": "tests.test_native_masks::test_native_mask_actual_training",
+      "seconds": 2.238,
+      "run": "after standard-predict fix"
+    },
+    {
+      "test": "tests.test_mask_geometry::test_actual_native_mosaic_affine_training",
+      "seconds": 2.329,
+      "run": "after standard-predict fix"
+    }
+  ],
+  "initial_slow_attempt": {
+    "passed": 6,
+    "failed": 3,
+    "seconds": 124.11,
+    "error": "IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices",
+    "cause": "standard segmentation predictor overwrote provenance with ndarray image",
+    "fix": "separate provenance name; verify and attach before success ledger; four CPU regression cases"
+  },
+  "retry": {
+    "passed": 12,
+    "seconds": 15.21,
+    "includes": "all three failed GPU cases and nine general cases"
+  },
+  "not_rerun": "unaffected legacy BERTScore slow test",
+  "environment_check": "Windows check_env.py PASS; FP32 and autocast FP16 CUDA forward/backward",
+  "environment_export": "regenerated environment.yml and requirements.lock.txt; no content changes",
+  "vlm": {
+    "report": "D:\\aicup-solar\\runs\\wp4-text-1794788385185337200\\smoke.json",
+    "max_parameter_difference": 0.0,
+    "seconds": 35.24297809973359,
+    "batched_greedy_equal": true,
+    "best_index": {
+      "format": "aicup-checkpoints-v1",
+      "root_adapter_semantics": "last",
+      "status": "complete",
+      "last": {
+        "path": "last",
+        "step": 4,
+        "completed_epochs": 2
+      },
+      "best": {
+        "path": "best",
+        "step": 4,
+        "metric": "loss",
+        "score": 4.201581198593666,
+        "direction": "min"
+      },
+      "validation_selection": {
+        "metric": "loss",
+        "seed": 42,
+        "loss_scope": "all_validation_tokens",
+        "population": 2,
+        "text_count": 2,
+        "text_scope": "all",
+        "preview_count": 2,
+        "text_is_selection_metric": false
+      }
+    }
+  },
+  "consensus": {
+    "report": "D:\\aicup-solar\\runs\\wp4-consensus-1794788422101976100\\smoke.json",
+    "baseline_seconds_per_instance": 0.2503303832684954,
+    "consensus_seconds_per_instance": 0.2796385499338309,
+    "additional_seconds_per_instance": 0.029308166665335533
+  }
+}

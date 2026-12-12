@@ -1,0 +1,66 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp38-edge-peak",
+ "revision": 2,
+ "title": "Hypothesis: colour hotspot predictions peaking in the module long-edge band are false positives",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-20T00:50:00+08:00",
+ "hypothesis": "73% of plain colour-frame modules have their hottest pixel in the long-edge band (short-axis >= .75), and so do 67% of our predicted hotspots; those predictions are likely ordinary edge / junction-box heat, explaining the ~35-40% LB precision.",
+ "deliverables": [
+  "scripts/wp38_edge_peak.py",
+  "submissions/e1.json (git-excluded): a15 minus 875 edge-peak colour hotspots, sha 890664c1",
+  "submissions/e2.json: a05 with the edge filter (dropped 1444, hotspot 1014), sha 358a5452",
+  "submissions/i1.json: e1 + 306 colour modules with interior peak >= 60 index above module median (hotspot 944), sha 10ea46af"
+ ],
+ "validation": {
+  "dataset_version": "9_30 test colour IR frames (inputs only)",
+  "split_sha256": null,
+  "evaluator_version": "public LB (user upload)"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 1
+ },
+ "experiments": [],
+ "results": {
+  "peak_short_axis_hist_bins": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   0.9,
+   1
+  ],
+  "hotspot": [
+   125,
+   55,
+   250,
+   700,
+   175
+  ],
+  "panel": [
+   924,
+   288,
+   2905,
+   7943,
+   2990
+  ],
+  "interior_additions_by_contrast": {
+   "60": 306,
+   "90": 23,
+   "120": 5
+  }
+ },
+ "handoff": {
+  "summary": "Three LB tests of the hotspot definition: e1 (drop edge peaks), e2 (same filter on the lower t.05 threshold), i1 (e1 + interior-peak modules). Compare hotspot TIoU against a15 .4118.",
+  "next_action": "User uploads e1, e2, i1 (a10 only if all three fail).",
+  "blockers": [
+   "needs LB"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp38-edge-peak.json"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "protocol_version": 1,
+  "task_id": "example-task",
+  "revision": 1,
+  "title": "Describe a single experiment hypothesis",
+  "status": "open",
+  "owner": null,
+  "resource_alias": null,
+  "updated_at": "2026-11-16T00:00:00Z",
+  "hypothesis": "Write a falsifiable hypothesis before running training.",
+  "deliverables": ["Aggregate result record and evidence"],
+  "validation": {"dataset_version": null, "split_sha256": null, "evaluator_version": null},
+  "budget": {"max_gpu_hours": 0, "max_runs": 0},
+  "experiments": [],
+  "handoff": {
+    "summary": "Template only; no task has been claimed.",
+    "next_action": "Agree on scope, validation and budget.",
+    "blockers": [],
+    "evidence": []
+  }
+}

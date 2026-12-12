@@ -1,0 +1,110 @@
+[
+  {
+    "function": "repair_polygon",
+    "file": "geometry.py",
+    "old": "shapely.make_valid(value)",
+    "new": "value",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 1.1460998998954892
+  },
+  {
+    "function": "clip_polygon",
+    "file": "geometry.py",
+    "old": "box(0, 0, width, height)",
+    "new": "box(0, 0, height, width)",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 1.3805936998687685
+  },
+  {
+    "function": "polygon_iou",
+    "file": "geometry.py",
+    "old": "a.intersection(b).area / union",
+    "new": "a.union(b).area / union",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 0.923996299970895
+  },
+  {
+    "function": "polygons_to_mask",
+    "file": "geometry.py",
+    "old": "x = np.arange(w) + 0.5",
+    "new": "x = np.arange(w) + 1.5",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 0.9761019996367395
+  },
+  {
+    "function": "placeholder_greedy_iou",
+    "file": "scoring.py",
+    "old": "if iou >= threshold:",
+    "new": "if iou > threshold:",
+    "exit_code": 0,
+    "killed": false,
+    "seconds": 0.848307500127703
+  },
+  {
+    "function": "placeholder_detection_f1",
+    "file": "scoring.py",
+    "old": "2*len(matches)/denominator",
+    "new": "len(matches)/denominator",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 0.8515037000179291
+  },
+  {
+    "function": "weighted_total",
+    "file": "scoring.py",
+    "old": "/(localization_weight+text_weight)",
+    "new": "/1",
+    "exit_code": 0,
+    "killed": false,
+    "seconds": 0.775449600070715
+  },
+  {
+    "function": "grouped_folds",
+    "file": "split.py",
+    "old": "(\"group\", sample.group_id)",
+    "new": "(\"group\", sample.sample_id)",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 0.8570710998028517
+  },
+  {
+    "function": "undo_flip",
+    "file": "seg_ensemble.py",
+    "old": "p = p[:, ::-1]",
+    "new": "p = p[::-1, :]",
+    "exit_code": 0,
+    "killed": false,
+    "seconds": 1.0216993000358343
+  },
+  {
+    "function": "add_rois",
+    "file": "seg_ensemble.py",
+    "old": "bx-x0:bx-x0+second.probability.shape[1]]+=",
+    "new": "bx-x0:bx-x0+second.probability.shape[1]]=",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 0.9379330999217927
+  },
+  {
+    "function": "labeled_causal_loss",
+    "file": "sparse_loss.py",
+    "old": "hidden[:, :-1][active]",
+    "new": "hidden[:, 1:][active]",
+    "exit_code": 1,
+    "killed": true,
+    "seconds": 4.370432700030506
+  },
+  {
+    "function": "validate_predictions",
+    "file": "submission.py",
+    "old": "len(instance.text)>maximum",
+    "new": "len(instance.text)>=maximum",
+    "exit_code": 0,
+    "killed": false,
+    "seconds": 1.446249600034207
+  }
+]

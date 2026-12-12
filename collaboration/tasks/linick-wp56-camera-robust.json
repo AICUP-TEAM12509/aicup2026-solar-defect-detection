@@ -1,0 +1,42 @@
+{
+ "protocol_version": 1,
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-26T19:10:00+08:00",
+ "task_id": "linick-wp56-camera-robust",
+ "revision": 2,
+ "status": "review",
+ "title": "Camera-condition stress test and robust fine-tune of the WP55 detector (GPT round 10): DDE detail enhancement, distance sampling, sub-view AGC",
+ "hypothesis": "Test colour frames may also differ from full-frame HE by camera processing (DJI DDE sharpening/softening, spatial sampling, AGC computed over a different field of view). If WP55 degrades under these, adding them (ranges fixed a priori, none from test) should improve robustness without hurting the original renders.",
+ "deliverables": [
+  "scratch eval56.py: PV-HSD val stress renders he / soft (k -.6) / sharp (k +1) / far (x0.5) / sub (sub-view AGC), old vs agc, top-gated add pool 3-fold",
+  "scratch wp56_build.py: D:/aicup-solar/runs/wp56 train (orig + 2 renders with far p.3 U(.5,.85), sub-view AGC p.5 U(.5,.8), wp55s AGC modes, DDE p.5 k U(-.6,1) s U(1,3)); val reused from runs/wp55s",
+  "D:/aicup-solar/runs/wp56/y11s-cam (outside Git), fine-tuned from wp28 like WP55",
+  "scratch agree56.py / agree_bin.py: agc-vs-cam agreement diagnostic on external val; ed_w5a.json -> submissions/w5a.json (gdl + 41 agreement adds, sha 3374fb27)"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 local copy + runs/wp25 sequence-held-out split",
+  "split_sha256": null,
+  "evaluator_version": "eval55.py / eval56.py report"
+ },
+ "budget": {
+  "max_gpu_hours": 2,
+  "max_runs": 2
+ },
+ "experiments": [
+  "stress-test-agc",
+  "camera-robust-finetune"
+ ],
+ "handoff": {
+  "summary": "cam (val o .547 h .398) fails the pre-registered switch rule: orig AP .906 < agc .912, phe5 .879 < .880, lin .908 < .909, far gated-add precision .69 < .71 (better on sharp .820 vs .773, sub .824 vs .796, he .852 vs .846). Add expert stays agc (w5t). Post-hoc external-only diagnostic: adds both models agree on have higher precision on every render (he .86 vs .74 ... lin .58 vs .56); agc-only adds .14-.45 (~break-even .25). On test only 41/88 w5t adds agree (47% vs ~84% external).",
+  "next_action": "11-27: user uploads gdl, w5t, w5a; read totals. w5t vs w5a isolates the 47 agc-only adds; keep whichever total is higher (and > gdl).",
+  "blockers": [],
+  "evidence": [
+   "submissions/檔名對照.md (w5a row, 11-26 WP56 bullets)"
+  ]
+ },
+ "results": {
+  "verdict": "negative (cam not adopted); agreement subset w5a built as a pool-level test",
+  "summary": "cam (val o .547 h .398) fails the pre-registered switch rule: orig AP .906 < agc .912, phe5 .879 < .880, lin .908 < .909, far gated-add precision .69 < .71 (better on sharp .820 vs .773, sub .824 vs .796, he .852 vs .846). Add expert stays agc (w5t). Post-hoc external-only diagnostic: adds both models agree on have higher precision on every render (he .86 vs .74 ... lin .58 vs .56); agc-only adds .14-.45 (~break-even .25). On test only 41/88 w5t adds agree (47% vs ~84% external)."
+ }
+}

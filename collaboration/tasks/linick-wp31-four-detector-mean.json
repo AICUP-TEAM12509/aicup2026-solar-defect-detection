@@ -1,0 +1,42 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp31-four-detector-mean",
+ "revision": 1,
+ "title": "Masked YOLO26m and four-detector mean for colour-IR hotspot additions",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T02:15:00+08:00",
+ "hypothesis": "Adding full-frame and masked YOLO26m to the two YOLO11s detectors improves same-camera module ranking.",
+ "deliverables": [
+  "YOLO26m trained on WP28 masked PV-HSD with the WP25 recipe",
+  "WP27 module metrics for all 15 mean combinations of four detectors",
+  "Checked candidate; no upload"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 WP27 val600 modules",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp27_pvhsd_module_eval.py after 8d57b0c"
+ },
+ "budget": {
+  "max_gpu_hours": 2,
+  "max_runs": 2
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "Four-detector mean AP .947 vs two-YOLO11s mean .933 (best single y26m .928); added-module precision at matched counts about equal. Candidate cand-wp31-z6-mean4-02-splitir (hotspot 996).",
+  "next_action": "Upload mean02 and mean4-02 as a pair if uploads allow; choose the threshold direction from the LB difference.",
+  "blockers": [
+   "Transfer to competition hotspot labels unverified until LB"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp31-four-detector-mean.json"
+  ]
+ },
+ "results": {
+  "training": "D:/aicup-solar/runs/wp28/y26m-masked, masked val mAP50 .639 (masked y11s .607).",
+  "pvhsd_ap": "y11s .914, m11 .915, y26m .928, m26 .916; pairs .925-.945; y11s+m11 .933; triples .937-.946; all four .947.",
+  "mean4_bands_z<6": "[.1,.15) .16, [.15,.2) .23, [.2,.25) .24, [.25,.3) .44, [.3,.4) .57, >=.4 .94. Test colour firing >=.15: 6.5% vs PV-HSD 6.7%; >=.2: 5.0% vs 6.3%.",
+  "candidate": "Test scores recomputed with fingerprints for y26m and m26; mean-4 = mean(mean(y11s,m11), mean(y26m,m26)) via wp28_mean_scores.py. wp25_det_gate --t .2 (453 newly raised) -> wp23_split_merged (59) -> reassemble .1/.1: submissions/cand-wp31-z6-mean4-02-splitir.json sha256 12184abac560dbc18d5738fda88348a24a8498ecc67269d62cf2fdd44cb6e0e8, solar_panel 64070 / hotspot 996 / crack 57, checker exit 0."
+ }
+}

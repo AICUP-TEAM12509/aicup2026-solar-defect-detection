@@ -1,0 +1,80 @@
+{
+  "protocol_version": 1,
+  "experiment_id": "linick-20261118-wp21-pilot-blocked",
+  "task_id": "linick-wp21-vlm-zero-shot",
+  "participant_id": "linick",
+  "resource_alias": "linick-gpu",
+  "job_id": "local-exec-pilot-7706-full-99928",
+  "status": "failed",
+  "code_commit": "5bfc6cfa756f99d936ee9482f62d68b1a1a8764d",
+  "spec_sha256": "8a760d2c4f8251390c4411e59f872c3e51b0bef526f61661697861fb739a50a6",
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": "3178497552abae940d6921ce228fa81ec7136be709c89bea13be31c9773e4caa",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4",
+  "hardware": "RTX5070Ti16GB Windows WDDM driver596.49; official8B on-load NF4, BF16 vision/head, no CPU offload",
+  "metrics": {
+    "pilot_module_views": 1800,
+    "pilot_seconds_per_module": 0.06989436133324084,
+    "pilot_allocated_peak_mib": 7180.3994140625,
+    "dense_margin_max_error": 0,
+    "pytest_passed": 327
+  },
+  "duration_seconds": 367.2737430999987,
+  "artifacts": [
+    {
+      "uri": "linick-store:wp21/identity.json",
+      "sha256": "d034845d891decf7266340a3822e47c70c96ff6390e3c07a2b752b445b5e51ca"
+    },
+    {
+      "uri": "linick-store:wp21/pilot.json",
+      "sha256": "f67686ddc4356ca4d177a84eed3d60a08fb5c7db8978088a048d0984545338ad"
+    },
+    {
+      "uri": "linick-store:wp21/prepared.json",
+      "sha256": "de057d895b56f538a56f1d3519e6eef3a289d9af5943fa9d8b29e27fddb02b70"
+    },
+    {
+      "uri": "linick-store:wp21/pilot.log",
+      "sha256": "9fcd201db16b95a911589a29b01f5ea5f1e758f7ab06f5876ca24ed8c1c6d6d9"
+    },
+    {
+      "uri": "linick-store:wp21/pytest-final.log",
+      "sha256": "2bb95e76d0cd97e3b843e40db77899681ad6fb3a57be15a2f351827a02a32053"
+    },
+    {
+      "uri": "linick-store:wp21/targeted-test.log",
+      "sha256": "0a5c8f85c2af643a80e4fec5d0098c02178d2e85f3dfc98e969db5d5342ed86f"
+    },
+    {
+      "uri": "linick-store:wp21-b16/pilot.log",
+      "sha256": "72ac19ee65c2ef0ca3e5506220ac33df242bca541640d755cd396f7a77360c2a"
+    },
+    {
+      "uri": "linick-store:wp21-b16/failed-process.json",
+      "sha256": "19c684c4671f163f8124c28f67d822c67c433e2c53b754c919a75a448d710f72"
+    },
+    {
+      "uri": "linick-store:wp21-final/identity.json",
+      "sha256": "9406e821c3d4bb71d674326eb7023532926b47c4fede0f890d473d9e90795390"
+    },
+    {
+      "uri": "linick-store:wp21-final/pilot.json",
+      "sha256": "4c0d9b1efde412ef61e853ce557fb79f07fc552fac97dd10aaa82af1f04c317c"
+    },
+    {
+      "uri": "linick-store:wp21-final/full.log",
+      "sha256": "9deee334f0abb7dbc371d82eb6f3e9c19b3e9e00b7d7962a6b92ea40889ba46c"
+    }
+  ],
+  "limitations": [
+    "Pilot performance only; full AP/F1, palette efficacy, fusion and candidates were not measured.",
+    "Failed batch16 reported CUDA out of memory during extreme external system commit pressure; not a demonstrated8B capacity limit.",
+    "Stale failed Windows CUDA PID prevents safe restart; own full guard-wait process stopped, no other-user process killed or GPU reset.",
+    "Duration conservatively combines successful pilot and215sec failed-pilot lifetime; not measured GPU active-kernel seconds.",
+    "Data-version pixels/labels identifier inherited from assigned task; manifest and module-row identities rehashed this run.",
+    "Split SHA identifies all-GT-module bank rows, not group OOF predicted geometries.",
+    "Direct local serial execution authorized by user, not a deployed compute gateway or distributed lock.",
+    "Pinned dirty WP11 dependency hashes are unchanged; private artifacts remain local and unshared.",
+    "Successful batch4 pilot source commit3dc9bb531d985c7748cd4740cb866bdc15a7f339; subsequent5bfc6cf adds budget/batch metadata, core token scorer unchanged. Original pilot identity artifact preserves exact provenance."
+  ]
+}

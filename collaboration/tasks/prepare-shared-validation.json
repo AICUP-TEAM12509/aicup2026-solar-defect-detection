@@ -1,0 +1,21 @@
+{
+  "protocol_version": 1,
+  "task_id": "prepare-shared-validation",
+  "revision": 1,
+  "title": "Fix the shared validation contract before comparing two compute resources",
+  "status": "open",
+  "owner": null,
+  "resource_alias": null,
+  "updated_at": "2026-11-16T00:00:00Z",
+  "hypothesis": "Both participants can reproduce the same split and evaluator identities before training.",
+  "deliverables": ["Dataset version policy", "Split SHA256", "Evaluator version", "Small non-training verification report"],
+  "validation": {"dataset_version": null, "split_sha256": null, "evaluator_version": null},
+  "budget": {"max_gpu_hours": 0, "max_runs": 0},
+  "experiments": [],
+  "handoff": {
+    "summary": "Both participants may use separate compute resources; shared validation has not been confirmed.",
+    "next_action": "Claim this task through Git and agree on dataset, split and evaluation identities; do not train.",
+    "blockers": ["Participant identities and remote environments are not configured."],
+    "evidence": ["collaboration/STATUS.md", "configs/official_split.yaml", "docs/SCORING.md"]
+  }
+}

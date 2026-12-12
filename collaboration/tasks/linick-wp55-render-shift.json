@@ -1,0 +1,50 @@
+{
+ "protocol_version": 1,
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-26T15:10:00+08:00",
+ "task_id": "linick-wp55-render-shift",
+ "revision": 6,
+ "status": "review",
+ "title": "Reproduce the test colour-IR detector failure on PV-HSD by re-rendering the raw DJI thermal field with narrow display spans (GPT round 6, J)",
+ "hypothesis": "Test colour frames are rendered with a much narrower span than PV-HSD (module pixels p95 .96 vs .78, share >=.97 2.9% vs 0.0%), so most modules saturate and the PV-HSD detectors (AP .93-.95 in domain) lose precision (~39% on test). PV-HSD JPEGs carry the raw 640x512 uint16 field (APP3, 11 segments = 655360 bytes), so the same legally labelled frames can be re-rendered to measure the failure and to train span-robust detectors.",
+ "deliverables": [
+  "scratch rendstat.py (image-only rendering statistics)",
+  "scratch pv_render.py (phase 1: orig / lin / mid / narrow renders of runs/wp25/val.txt, same polygons and detectors)",
+  "scratch wp55_build.py: D:/aicup-solar/runs/wp55 train 10194 (3398 frames x orig + 2 random-span renders, span range fixed: a~U(0,.35) at module p1, module q~U(80,99.9) -> b~U(.90,1)), val 1182 (orig + narrow); 1484 boxes dropped as invisible after render",
+  "scratch wp55_train.py: fine-tune runs/wp28/y11s-masked best.pt, 25 epochs SGD lr .003 -> D:/aicup-solar/runs/wp55/y11s-span (outside Git)",
+  "scratch agcstat.py + wp55s_build.py: SPEC dataset D:/aicup-solar/runs/wp55s (orig + 2 standard-AGC renders of the FULL raw frame before masking: full HE / plateau HE U(2,10) / linear p U(0,1)-U(99,100); no parameter from test images). Only this version may feed a submission; the narrow-span wp55 set is exploratory (its range was chosen after seeing test statistics).",
+  "scratch fix_labels.py: label bug fixed (boxes whose centre falls outside the module mask removed, as scripts/wp28_pvhsd_masked.py): wp55s 70009 -> 24169 boxes, wp55 69002 -> 23171; the y11s-span run on the buggy labels is void",
+  "scratch eval55.py: PV-HSD val under fixed renders (orig / full HE / plateau HE x5 / linear p1-p99), old vs new, add-pool precision with 3-fold sequence calibration, and full-pipeline comparison A (gdc-like: old>=.15 or top&drop>=30) / B (A + new>=tau) / C (new replaces old, rule kept)",
+  "D:/aicup-solar/runs/wp55s/y11s-agc (outside Git): val o P .656 R .504 mAP50 .535 (old .649/.561/.566), val HE P .571 R .408 mAP50 .390 (old .398/.247/.182)",
+  "submissions/w55.json (not in Git): gdl + 162 adds (not gdc hotspot, old 640 <.15, agc 640 >=.15), sha a23861bc, official check passed",
+  "submissions/w5t.json (not in Git): gdl + 88 adds, deployment spec keeps the gdc 98% frame-max gate (gdc colour hotspots 99.9% gated; competition train 97-100% of labelled hotspots pass); sha 7e6b302d, official check passed. w55 (ungated) superseded"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 local copy D:/aicup-solar/external/pvhsd2025 (raw APP3) + runs/wp25/val.txt sequence-held-out split",
+  "split_sha256": null,
+  "evaluator_version": "eval55.py report: module AP, recall at FPR 1/2%, add-pool 3-fold sequence calibration, pipelines A/B/C"
+ },
+ "budget": {
+  "max_gpu_hours": 4,
+  "max_runs": 6
+ },
+ "experiments": [
+  "phase1-render-shift",
+  "phase2-span-finetune",
+  "phase2-agc-spec-finetune",
+  "phase2-agc-spec-finetune-fixed-labels"
+ ],
+ "handoff": {
+  "summary": "External validation passed GPT round-9 criteria (>=50 adds, >=40%, >=3 sequences). w55 built.",
+  "next_action": "User uploads gdl (11-27 slot 1) and w5t (slot 2); keep w5t only if total > gdl. WP56 stress test (scratch eval56.py: DDE soft/sharp, far sampling, sub-view AGC) running with the trained agc model; deletion pool only if external precision < .15 across sequences (GPT round 10).",
+  "blockers": [],
+  "evidence": [
+   "submissions/檔名對照.md (gdl, w55 rows)"
+  ]
+ },
+ "results": {
+  "verdict": "pending-lb",
+  "summary": "PV-HSD val (571 frames, 12740 modules, 182 sequences): module AP under full HE old .727 -> agc .846 (plateau HE .828 -> .880, linear .861 -> .909, orig .914 -> .912). Add pool under HE: 132 adds over 3 folds, precision .64 (84 TP, 36 sequences), tau .15 in every fold; pipeline F1 A .571 -> B .616 -> C .634; orig unchanged (.689). Test: agc scores lower than old overall; B-definition pool 162 modules (54% top, 4% drop>=30). LB test w55 vs gdl decides deployment. Gate check on PV-HSD (3-fold, tau .15 everywhere): gated adds HE 90 @ .74, plateau HE 63 @ .57, linear 54 @ .56; ungated remainder .31-.32 with unstable tau -> deploy gated w5t (88 test adds)."
+ }
+}

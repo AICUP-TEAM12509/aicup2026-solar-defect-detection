@@ -1,0 +1,9 @@
+{
+  "participant_id": "member-a",
+  "resources": {
+    "member-a-gpu": {
+      "compute_config": "configs/compute/member-a.local.json",
+      "data_config": "configs/local/official_paths.local.yaml"
+    }
+  }
+}

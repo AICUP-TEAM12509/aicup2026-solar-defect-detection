@@ -1,0 +1,87 @@
+{
+  "protocol_version": 1,
+  "experiment_id": "linick-20261117-wp14-stage1",
+  "task_id": "linick-wp14-ir-relative-cnn",
+  "participant_id": "linick",
+  "resource_alias": "linick-gpu",
+  "job_id": "local-unified-exec-18907",
+  "status": "succeeded",
+  "code_commit": "f0096ddf1157dc9d8351bf90b1839f589e6bbfd6",
+  "spec_sha256": "a2d69bbea139b87eed4f622b4a9bebd26d7e128ddf046f5144769c8211d5a8a2",
+  "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+  "split_sha256": "cd1497be2f1f7aa2d4e4606fd1cc292f18fbfacfd1e9f14159b67ad67c1885c7",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4;wp14-sufficient-statistics-v1",
+  "hardware": "RTX 5070 Ti 16GB Windows WDDM; AMP",
+  "metrics": {
+    "blob8_recolour_f1": 0.6740897105037639,
+    "baseline_recolour_f1": 0.4549559405398229,
+    "baseline_blob8_recolour_f1": 0.6755132622464993,
+    "relative_palette_recolour_f1": 0.5032749453498152,
+    "relative_palette_blob8_recolour_f1": 0.6755132622464993,
+    "current_wp7_recolour_f1": 0.4307434313396032,
+    "current_wp7_blob8_recolour_f1": 0.6755132622464993,
+    "stage1_pass": 0,
+    "pytest_passed": 292,
+    "gpu_hours": 0.43757423755555164
+  },
+  "duration_seconds": 1575.2672551999858,
+  "artifacts": [
+    {
+      "uri": "linick-store:wp14/identity.json",
+      "sha256": "14006452132ee0083a091eb37bfd4668b843b91a07f82fcb3492a9274c60bed8"
+    },
+    {
+      "uri": "linick-store:wp14/prepare-identity.json",
+      "sha256": "81c3f05c45221d1d7aa0fbc630af2fa1ff2b625312f650248075b9c7f0be904a"
+    },
+    {
+      "uri": "linick-store:wp14/prepare-summary.json",
+      "sha256": "c96bc79a0fe6b73d817a68e076070e49ecd312be937092bfa6045d7b3dada179"
+    },
+    {
+      "uri": "linick-store:wp14/stage1-summary.json",
+      "sha256": "7c7eb1160c96d8c56ba6647d56569cd6727d9b2ea34bc6344163caa4efd6d06e"
+    },
+    {
+      "uri": "linick-store:wp14/gpu-budget.json",
+      "sha256": "054f2659a1a1a58b0d3ee7344b1f5f4022386d150c1fdabfb59ac4a9e4b244e9"
+    },
+    {
+      "uri": "linick-store:wp14/pytest-final.log",
+      "sha256": "15db7050e9ad8e3052fbefb2e26ebb536d28763b6248cc6250328144c93f4cae"
+    },
+    {
+      "uri": "linick-store:wp14/pytest-fixture-failure.log",
+      "sha256": "f38603d1a41b18dc387e2f52c08ca9f890019286ef709301a844511a6611d74f"
+    },
+    {
+      "uri": "linick-store:wp14/stage1.log",
+      "sha256": "fe8dd140c8fcadbb54aca134f2d561350474e4f48d886efc8d066b2277eefbfc"
+    },
+    {
+      "uri": "linick-store:wp14/current-control.log",
+      "sha256": "be84c12df10a779fd4dfb90a04a43bfd2a854f9a968371a76374c9b64da2bc29"
+    },
+    {
+      "uri": "linick-store:wp14/bank-verification.log",
+      "sha256": "d715faade3c44d09e91411cc876e49824d3210736fb75bf46933d9f5701102a3"
+    },
+    {
+      "uri": "linick-store:wp14/blob-controls.log",
+      "sha256": "312c6ebda0abd35f2a376860c409d8e898f6f2a8dba401065e79366c9becdf0f"
+    },
+    {
+      "uri": "linick-store:wp14/decision-overlap.json",
+      "sha256": "42c5ea7f63360bde5f5b325c488d9122881c39cc11b582f57d1f2f590890ebd3"
+    }
+  ],
+  "limitations": [
+    "Stage1 single base seed only; no sample SD or formal 2SD acceptance.",
+    "Existing fixed OOF geometry shared; producer provenance and fully nested splitter isolation unavailable.",
+    "Frozen pre-existing dirty WP11 dependency hashes, unchanged; not in experiment commit.",
+    "Private artifacts local only; direct serial GPU authorization, not deployed compute gateway.",
+    "First-stage failure explicitly stops stage2 and candidate generation.",
+    "Additional literal-control inference helper SHA-bound and published at closeout; not part of primary training commit.",
+    "Post-run I/O guards tested separately, not retroactively claimed as measured training code."
+  ]
+}

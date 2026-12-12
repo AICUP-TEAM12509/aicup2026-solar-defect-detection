@@ -1,0 +1,17 @@
+{
+  "shape": [
+    3000,
+    4000
+  ],
+  "detections": 50,
+  "bbox": [
+    256,
+    256
+  ],
+  "border": 2,
+  "dense_raw_bytes": 2400000000,
+  "roi_raw_bytes": 13520000,
+  "dense_compressed_bytes": 14588129,
+  "roi_compressed_bytes": 11779654,
+  "note": "Compressed ratio is synthetic-data dependent; ROI supports may grow when fusing shifted boxes"
+}

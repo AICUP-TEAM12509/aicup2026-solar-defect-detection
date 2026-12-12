@@ -1,0 +1,39 @@
+{
+  "queried_at": "2026-11-15T22:14:55.295976+00:00",
+  "python": "3.13.18",
+  "executable": "/mnt/d/aicup-solar/venvs/colab-wp3-20261116/bin/python",
+  "prefix": "/mnt/d/aicup-solar/venvs/colab-wp3-20261116",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "colab_release_tag": null,
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.50.2",
+    "numpy": "2.4.6"
+  },
+  "nvidia_smi": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5070 Ti, 596.49, 16303 MiB",
+    "stderr": ""
+  },
+  "nvcc": null,
+  "torch_cuda_runtime": "13.0",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_architectures": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "bf16_supported": true,
+  "bf16_native_supported": true
+}

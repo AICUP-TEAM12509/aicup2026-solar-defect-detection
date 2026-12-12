@@ -1,0 +1,9 @@
+name: official_group_merged_v1
+seed: 42
+default_fold: 0
+folds:
+  - [G04, G05, G06, G08, G09]
+  - [G01, G11, G12]
+  - [G02, G03, G07, G10]
+required_validation_labels: [solar_panel, crack, hotspot]
+# EO/IR of a frame share the same group. No group is ever subdivided across folds.

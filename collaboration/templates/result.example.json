@@ -1,0 +1,19 @@
+{
+  "protocol_version": 1,
+  "experiment_id": "member-a-example-smoke",
+  "task_id": "example-task",
+  "participant_id": "member-a",
+  "resource_alias": "member-a-gpu",
+  "job_id": null,
+  "status": "mock",
+  "code_commit": null,
+  "spec_sha256": null,
+  "dataset_version": null,
+  "split_sha256": null,
+  "evaluator_version": null,
+  "hardware": "Not executed",
+  "metrics": null,
+  "duration_seconds": null,
+  "artifacts": [],
+  "limitations": ["Template only; not measured experiment evidence."]
+}

@@ -1,0 +1,6 @@
+# Shared Python tooling configuration; this repository is not packaged yet.
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = '-m "not slow" --capture=sys'
+markers = ["slow: downloads and executes a real pretrained model (explicit opt-in)"]

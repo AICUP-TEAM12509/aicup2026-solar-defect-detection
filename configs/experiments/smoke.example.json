@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "remote-interface-smoke",
+  "git_commit": "0000000000000000000000000000000000000000",
+  "task": "environment-check",
+  "dataset_version": "not-used",
+  "parameters": {},
+  "resources": {"gpus": 0, "timeout_minutes": 5}
+}

@@ -1,0 +1,41 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp23-split-merged",
+ "revision": 2,
+ "title": "Split merged IR module quads (two touching modules left as one quad by the splitter)",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-cpu",
+ "updated_at": "2026-11-18T17:20:00+08:00",
+ "hypothesis": "Predicted quads with ~2x the local module area cover two GT modules; cutting them in half raises solar_panel soft F1.",
+ "deliverables": [
+  "src/aicup_solar/merge_split.py",
+  "scripts/wp23_split_merged.py",
+  "tests/test_merge_split.py",
+  "cand-wp23-gate-z6-splitir (outside Git), official check passed"
+ ],
+ "validation": {
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": "8120ff5a1013e1e3103bee0ab213da3589473119e91b3c85d7ba2ede0bf27e7d",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 4
+ },
+ "experiments": [],
+ "results": {
+  "oof_solar_panel_f1": "Training OOF (pipeline/oof-best.json), official soft F1, geometry only: EO .9401 -> .9446, IR .9287 -> .9372 with lo 1.8 / hi 2.6, 6-neighbour median, frames with >=12 modules. Global-median-only variant .9457/.9362.",
+  "test_check": "Visual check of split frames: IR cuts fall on visible module gaps; EO close-ups with rows of cut-off border modules get whole modules split, so EO is excluded.",
+  "candidate": "cand-wp23-gate-z6-splitir = cand-wp22-gate-z6 plus 59 IR splits; hotspot/crack predictions and all EO predictions identical (verified). Expected gain about +.001 total (panel only).",
+  "followups_negative": "EO seam gate (cut line vs parallel lines contrast) separates good/bad splits on training OOF (median 3.57 vs .79; F1 .9456 at >=1.5) but on test EO the white cell grid lines pass the gate and most accepted cuts split single modules -> EO stays excluded. Merging two adjacent half-size IR quads lowers OOF F1 (.9372 -> .9363-.9369) -> not used. Size-dependent buffer: shrinking hurts, +.25 px on large modules +.0005 -> not used."
+ },
+ "handoff": {
+  "summary": "IR-only merged-quad splitting; small, training-validated solar_panel gain on top of WP22 gates.",
+  "next_action": "Upload cand-wp23-gate-z6-splitir instead of cand-wp22-gate-z6 (same anomalies, slightly better panels).",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp23-split-merged.json"
+  ]
+ }
+}

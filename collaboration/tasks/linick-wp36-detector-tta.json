@@ -1,0 +1,45 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp36-detector-tta",
+ "revision": 1,
+ "title": "Test-time augmentation for the PV-HSD hotspot detectors",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T22:30:00+08:00",
+ "hypothesis": "Ultralytics TTA (flips + scales) raises module-level hotspot AP of the two-detector mean used in a15.",
+ "deliverables": [
+  "scripts/wp27_pvhsd_module_eval.py: detector NAME ending in +tta enables augment=True",
+  "PV-HSD val600 module AP with and without TTA"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 WP25 sequence-held-out val600",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp27_pvhsd_module_eval.py"
+ },
+ "budget": {
+  "max_gpu_hours": 1,
+  "max_runs": 1
+ },
+ "experiments": [],
+ "results": {
+  "ap": {
+   "y11s": 0.914,
+   "y11s_masked": 0.915,
+   "y11s_tta": 0.918,
+   "y11s_masked_tta": 0.915,
+   "mean": 0.933,
+   "mean_tta": 0.936,
+   "mean_plain_plus_tta": 0.941,
+   "four_detector_mean_wp31": 0.947
+  }
+ },
+ "handoff": {
+  "summary": "Neutral. TTA adds .003 per detector; mean of plain+TTA .941 is below the existing four-detector mean .947 (b15). PV-HSD proxy is saturated and over-states test precision, so no TTA candidate was built.",
+  "next_action": "Keep the LB threshold plan: a10, a05, then b15.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp36-detector-tta.json"
+  ]
+ }
+}

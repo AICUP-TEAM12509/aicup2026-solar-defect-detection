@@ -1,0 +1,55 @@
+{
+  "protocol_version": 1,
+  "experiment_id": "linick-20261117-wp13-ir-blob-recall",
+  "task_id": "linick-wp13-ir-blob-recall",
+  "participant_id": "linick",
+  "resource_alias": "linick-cpu",
+  "job_id": "local-unified-exec-37893",
+  "status": "succeeded",
+  "code_commit": "05b07bfdf4d28bfdf426e9ac0d4db513df3558d5",
+  "spec_sha256": "1bc00f61b80326ae570da712c6ad061725e030b07049d1b8280a80967cfacc7b",
+  "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+  "split_sha256": "ed2cfd071a4fc496946b66769a874dd97e6205d424a014c5a2dff8b3f68d0382",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4;count-f1-v1",
+  "hardware": "Windows-10-10.0.26200-SP0 CPU-only",
+  "metrics": {
+    "reference_count_f1": 0.7566909975669099,
+    "logo_count_f1": 0.5769230769230769,
+    "original_soft_f1": 0.6626809837292247,
+    "cap_soft_f1": 0.7368065681376916,
+    "logo_soft_f1": 0.5366546793121464,
+    "acceptance_passed": 0,
+    "pytest_passed": 278,
+    "pytest_deselected": 18
+  },
+  "duration_seconds": 53.15847319999739,
+  "artifacts": [
+    {
+      "uri": "linick-store:wp13/summary.json",
+      "sha256": "070d47bd5e1eacb9712bbc765a3c8de19aadfec4454c616e3a9c42c5b3b1a27b"
+    },
+    {
+      "uri": "linick-store:wp13/miss-diagnosis-enriched.json",
+      "sha256": "70acbd878b81870ba14aa6dae863141865d7b592324ad9d8566dddecb012d262"
+    },
+    {
+      "uri": "linick-store:wp13/policy.json",
+      "sha256": "8b1850e357a1c900552b0fc7664527f35d6d880d1c48631e21bcbe53476f8882"
+    },
+    {
+      "uri": "linick-store:wp13/training-search.json",
+      "sha256": "57177bf64c46f4f83f2866f56ee9097be1a753fe06d6e090a12bd38986d162dc"
+    },
+    {
+      "uri": "linick-store:wp13/pytest.log",
+      "sha256": "417223ad87f3d1fe54d5380e48ef5df08e33ca90c3e564a005b8c90e31da137a"
+    }
+  ],
+  "limitations": [
+    "Successful CPU measurement, not an accepted model improvement or public score.",
+    "Local execution explicitly authorized by coordinator; compute spec validated, no deployed gateway or mock job used.",
+    "Existing OOF training commit/weight provenance unavailable; geometry artifact hashed and scored, not independently retrained.",
+    "Existing protected WP11 working-tree dependencies hashed, not modified; source commit alone does not contain those unrelated edits.",
+    "Private artifacts remain local, not yet exchanged with teammate."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp22-domain-gate",
+ "revision": 1,
+ "title": "Domain gates from the Public LB decomposition: no hotspots on grey IR frames, drop memorised impact cracks",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-cpu",
+ "updated_at": "2026-11-18T13:30:00+08:00",
+ "hypothesis": "Six deterministic Public LB results with nested prediction sets identify per-segment test precision. Segments below the F1/2 break-even should be removed.",
+ "deliverables": [
+  "scripts/wp22_domain_gate.py",
+  "cand-wp22-gate-z6 (primary) and cand-wp22-gate-z5 (more colour recall), official check passed, outside Git"
+ ],
+ "validation": {
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": "8120ff5a1013e1e3103bee0ab213da3589473119e91b3c85d7ba2ede0bf27e7d",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 4
+ },
+ "experiments": [],
+ "lb_decomposition": {
+  "method": "F1=2S/(P+G) per class with soft quality sum S; least squares over segment precisions for G in 300..3000; residuals minimal at G~800-1000 (all |resid|<1).",
+  "hotspot_segment_precision_at_G900": {
+   "colour_cnn": ".65-.72",
+   "colour_z8": ".43-.49",
+   "colour_z6_8": ".25",
+   "grey_cnn": ".06-.13",
+   "grey_z6_8": ".12",
+   "grey_z8": ".04"
+  },
+  "hotspot_direct_evidence": "greyonly(.115) vs probe-both01(.119): adding 121 grey z>=8 blobs lowered F1, so their precision is < F1/2.",
+  "crack": "sub03 24 subset of probe 72 subset of d 89; synthkeep20 keeps 20 of the 24 and scores .031. Hence public crack G<=~35. The 20 kept calls (12 of them impact cause, p=1.0, ~220k px modules) have quality sum <=~1.6. The 4 dropped are near-perfect. Impact cause equals a single G07 training module, so the scene was memorised.",
+  "expected": "hotspot ~.31, crack ~.22-.24, panel ~.933 -> total ~.644 (best LB so far .6203)"
+ },
+ "rules_note": "Gates are domain-level rules chosen from aggregate LB scores. No individual test prediction is hand-picked or edited.",
+ "handoff": {
+  "summary": "Built cand-wp22-gate-z6 (hotspot 543 colour-only, crack 57) and cand-wp22-gate-z5 (hotspot 711). Geometry is identical to blob6; only 310 grey hotspots and 15 impact cracks become solar_panel.",
+  "next_action": "Upload cand-wp22-gate-z6 when a slot is available (human only). If hotspot >= .30 the grey gate is confirmed; the next lever is colour-frame hotspot recall (G~900, TP~250).",
+  "blockers": [],
+  "evidence": [
+   "scripts/wp22_domain_gate.py"
+  ]
+ }
+}

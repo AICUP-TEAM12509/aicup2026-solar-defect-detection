@@ -1,0 +1,213 @@
+{
+ "files": {
+  "wp10-cache-control-c9b9f812": {
+   "sha256": "52418094a8b7659a393b9b952f82b052f34d27e195159037ba03ecb06cfab388",
+   "objects": {
+    "solar_panel": 64923,
+    "crack": 24,
+    "hotspot": 117
+   },
+   "checker_exit_code": 0
+  }
+ },
+ "scene_counts": {
+  "sub03": {
+   "EO/all": {
+    "images": 696,
+    "objects": {
+     "solar_panel": 36996,
+     "crack": 24
+    },
+    "images_with_anomaly": 24
+   },
+   "EO/gray/50plus": {
+    "images": 10,
+    "objects": {
+     "solar_panel": 1414,
+     "crack": 1
+    },
+    "images_with_anomaly": 1
+   },
+   "EO/color/50plus": {
+    "images": 258,
+    "objects": {
+     "solar_panel": 29263,
+     "crack": 4
+    },
+    "images_with_anomaly": 4
+   },
+   "EO/color/under10": {
+    "images": 183,
+    "objects": {
+     "solar_panel": 1261,
+     "crack": 14
+    },
+    "images_with_anomaly": 14
+   },
+   "EO/color/10to49": {
+    "images": 245,
+    "objects": {
+     "solar_panel": 5058,
+     "crack": 5
+    },
+    "images_with_anomaly": 5
+   },
+   "IR/all": {
+    "images": 696,
+    "objects": {
+     "solar_panel": 27927,
+     "hotspot": 117
+    },
+    "images_with_anomaly": 110
+   },
+   "IR/pseudocolor/50plus": {
+    "images": 178,
+    "objects": {
+     "solar_panel": 15500,
+     "hotspot": 41
+    },
+    "images_with_anomaly": 36
+   },
+   "IR/gray/under10": {
+    "images": 224,
+    "objects": {
+     "solar_panel": 1201,
+     "hotspot": 13
+    },
+    "images_with_anomaly": 13
+   },
+   "IR/gray/10to49": {
+    "images": 199,
+    "objects": {
+     "solar_panel": 4255,
+     "hotspot": 40
+    },
+    "images_with_anomaly": 40
+   },
+   "IR/gray/50plus": {
+    "images": 73,
+    "objects": {
+     "solar_panel": 6159,
+     "hotspot": 20
+    },
+    "images_with_anomaly": 18
+   },
+   "IR/pseudocolor/10to49": {
+    "images": 22,
+    "objects": {
+     "solar_panel": 812,
+     "hotspot": 3
+    },
+    "images_with_anomaly": 3
+   }
+  },
+  "wp10-cache-control-c9b9f812": {
+   "EO/all": {
+    "images": 696,
+    "objects": {
+     "solar_panel": 36996,
+     "crack": 24
+    },
+    "images_with_anomaly": 24
+   },
+   "EO/gray/50plus": {
+    "images": 10,
+    "objects": {
+     "solar_panel": 1414,
+     "crack": 1
+    },
+    "images_with_anomaly": 1
+   },
+   "EO/color/50plus": {
+    "images": 258,
+    "objects": {
+     "solar_panel": 29263,
+     "crack": 4
+    },
+    "images_with_anomaly": 4
+   },
+   "EO/color/under10": {
+    "images": 183,
+    "objects": {
+     "solar_panel": 1261,
+     "crack": 14
+    },
+    "images_with_anomaly": 14
+   },
+   "EO/color/10to49": {
+    "images": 245,
+    "objects": {
+     "solar_panel": 5058,
+     "crack": 5
+    },
+    "images_with_anomaly": 5
+   },
+   "IR/all": {
+    "images": 696,
+    "objects": {
+     "solar_panel": 27927,
+     "hotspot": 117
+    },
+    "images_with_anomaly": 110
+   },
+   "IR/pseudocolor/50plus": {
+    "images": 178,
+    "objects": {
+     "solar_panel": 15500,
+     "hotspot": 41
+    },
+    "images_with_anomaly": 36
+   },
+   "IR/gray/under10": {
+    "images": 224,
+    "objects": {
+     "solar_panel": 1201,
+     "hotspot": 13
+    },
+    "images_with_anomaly": 13
+   },
+   "IR/gray/10to49": {
+    "images": 199,
+    "objects": {
+     "solar_panel": 4255,
+     "hotspot": 40
+    },
+    "images_with_anomaly": 40
+   },
+   "IR/gray/50plus": {
+    "images": 73,
+    "objects": {
+     "solar_panel": 6159,
+     "hotspot": 20
+    },
+    "images_with_anomaly": 18
+   },
+   "IR/pseudocolor/10to49": {
+    "images": 22,
+    "objects": {
+     "solar_panel": 812,
+     "hotspot": 3
+    },
+    "images_with_anomaly": 3
+   }
+  }
+ },
+ "geometry_equal": {
+  "sub03": true,
+  "wp10-cache-control-c9b9f812": true
+ },
+ "test_ir_palette_audit": {
+  "images": 696,
+  "color_images": 200,
+  "palettes": {
+   "unknown-luminance": 181,
+   "gray": 496,
+   "hot": 5,
+   "inferno": 14
+  },
+  "known_nonmonotonic": 0,
+  "unknown": 181,
+  "unsupported_fraction": 0.2600574712643678
+ },
+ "note": "Automatic inference-only audit after parameters fixed; approximate LUT identity, no test labels or per-image edits"
+}

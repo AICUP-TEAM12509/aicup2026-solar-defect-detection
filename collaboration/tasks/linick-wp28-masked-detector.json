@@ -1,0 +1,45 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp28-masked-detector",
+ "revision": 2,
+ "title": "Retrain the PV-HSD hotspot detector on test-like masked frames",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T00:30:00+08:00",
+ "hypothesis": "Test colour frames are black outside the modules but the WP25 detector saw full frames; training on masked PV-HSD (same splitter/filter as WP27) narrows the domain gap.",
+ "deliverables": [
+  "scripts/wp28_pvhsd_masked.py: masked copy of PV-HSD, boxes in blacked-out area dropped",
+  "YOLO11s retrained with the unchanged WP25 recipe and sequence split",
+  "WP27 module-level comparison vs WP25 y11s on the same 600 val frames",
+  "scripts/wp28_mean_scores.py and a checked candidate; no upload"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 masked by WP28 (derived, D:/aicup-solar/external/pvhsd2025_masked)",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp27_pvhsd_module_eval.py module-level labels"
+ },
+ "budget": {
+  "max_gpu_hours": 2,
+  "max_runs": 2
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "Masked detector alone ties the WP25 one on PV-HSD modules (AP .915 vs .914) but the mean of both ranks better (AP .933) and its firing rate on test colour frames (5.8% at >=.2) matches PV-HSD (6.2%), whereas the full-frame detector under-fires on test (3.0% vs 5.7% at >=.3). New first upload: cand-wp28-z6-mean02-splitir.",
+  "next_action": "Upload cand-wp28-z6-mean02-splitir; cand-wp25-z6-det02-splitir is the single-detector control. Use the two LB hotspot values to estimate test precision of detector additions.",
+  "blockers": [
+   "Transfer of PV-HSD precision to competition hotspot labels unverified until LB"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp28-masked-detector.json",
+   "scripts/wp28_pvhsd_masked.py",
+   "scripts/wp28_mean_scores.py"
+  ]
+ },
+ "results": {
+  "masked_data": "4025 frames, 3824 written, 201 skipped (<2 kept modules or 2 of non-640x512 aspect; larger 5:4 frames resized to 640x512 first, which fixed a splitter OOM), 7872 of 23720 boxes inside kept modules. Same sequence hash split: YOLO val (masked) mAP50 .607.",
+  "pvhsd_modules": "Same 600 val frames, 12585 modules: AP full-frame y11s .914, masked .915, mean .933, max .930, min .908. Added z<6 precision at matched count 421: .874 / .853 / .872. Mean-score bands (z<6): [.1,.15) .14, [.15,.2) .26, [.2,.25) .34, [.25,.3) .37, [.3,.4) .57, >=.4 .94.",
+  "test_firing": "Colour non-small modules with score>=.3: full-frame 3.0%, masked 5.0%, PV-HSD 5.4-5.7%. Mean>=.2: test 5.8% vs PV-HSD 6.2%. WP25 test scores recomputed with fingerprints (max diff 0.0 vs stored).",
+  "candidate": "mean>=.2: wp25_det_gate --det test-det-scores-mean.json --t .2 (568 newly raised) -> wp23_split_merged (59) -> reassemble .1/.1. submissions/cand-wp28-z6-mean02-splitir.json sha256 eb550c338e03250ac5710d26e0dc036396fa6273bdac6c297e6712aed7f093c7, solar_panel 63955 / hotspot 1111 / crack 57, official checker exit 0. 24 random new-only additions viewed for artefacts (no black-edge boxes; mix of visible white spots and uniformly warm modules). Not uploaded."
+ }
+}

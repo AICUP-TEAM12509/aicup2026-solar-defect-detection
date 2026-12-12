@@ -1,0 +1,19 @@
+{
+  "protocol_version": 1,
+  "protocol": "collaboration/PROTOCOL.md",
+  "project_status": "collaboration/STATUS.md",
+  "rules": "docs/COMPETITION.md",
+  "submission": "docs/SUBMISSION.md",
+  "compute_contract": "docs/COMPUTE.md",
+  "tasks": "collaboration/tasks",
+  "results": "collaboration/results",
+  "templates": "collaboration/templates",
+  "local_profile_example": "configs/local/participant.example.json",
+  "validate_command": "python -I scripts/collaboration.py validate",
+  "workspace_readme": "collaboration/README.md",
+  "reports": "collaboration/reports",
+  "report_catalog": "collaboration/reports/catalog.json",
+  "evidence": "collaboration/evidence",
+  "historical_orders": "collaboration/archive/orders",
+  "path_migrations": "collaboration/archive/path-migrations.json"
+}

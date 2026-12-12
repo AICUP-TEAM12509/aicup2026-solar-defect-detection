@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp13-recall-no-cap",
+ "git_commit": "daa1d4d8a6f68f9bb6d8d14f75b9e3f3a4972dc4",
+ "task": "cpu-ir-blob-validation",
+ "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+ "parameters": {
+  "split": "leave-one-training-group-out-all-12",
+  "image_cap": false,
+  "reference_threshold": 8,
+  "families": {
+   "edge": [
+    0,
+    1
+   ],
+   "broad": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+   ],
+   "trim": [
+    1,
+    2
+   ]
+  },
+  "thresholds": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12
+  ],
+  "precision_retention": 0.95,
+  "normal_group_fp_factor": 1.2,
+  "selection": "maximize training recall, then F1, then precision; global and positive-source precision >=95% fixed uncapped z8 baseline; normal-source FP <=1.2 baseline; G02 F1 nondecrease; all choices exclude held group",
+  "fallback": "training-only upper-quartile fit for every selected policy and selection reference; historical fixed baseline reported separately, never selected or fitted using held group",
+  "recolour": [
+   "INFERNO",
+   "MAGMA",
+   "HOT"
+  ],
+  "jpeg_quality": 90,
+  "acceptance": {
+   "minimum_f1_gain": 0.02,
+   "recall_must_increase": true,
+   "max_recolour_f1_drop": 0.05
+  },
+  "interpretation": "Coordinator supersedes cap and positive-group FP ceiling with recall-first precision guard; 5% relative precision loss is the conservative operational meaning of no material regression. No test-image tuning."
+ },
+ "resources": {
+  "gpus": 0,
+  "timeout_minutes": 120
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp29-audit-pvhsd",
+ "git_commit": "8d57b0ca0ceb689b91e034ebf971e4c4f193ca1b",
+ "task": "audit-existing-masked-full-detector-mean",
+ "dataset_version": "PV-HSD2025-sequence-held600;competition-test-colour200-automatic-descriptive-audit-only",
+ "parameters": {
+  "models": "existing WP25 full YOLO11s and WP28 masked YOLO11s, no training or threshold change",
+  "splitter": "existing IR-fold-1, shared preprocessing/filter/rasterization; normalize accepted5:4 RGB to640x512",
+  "labels": "normalized YOLO class0 centers in each kept module scaled.9; masked training retains centers in raster union as before, explicitly distinct definitions",
+  "inference": "one process, guarded GPU, FP32 YOLO conf.02 imgsz640; Ultralytics weights cwd; seed0 torchthreads4",
+  "mean": "elementwise mean of corresponding per-module maxima, original mean>=.2 operating point",
+  "boundaries": "per-detector winning center and stronger-contributor representative; pixel distance and distance/minimum-rectangle-short-side; q5,25,50,75,95 and fixed edge fractions1px,2px,.05,.10,.20; no tuning",
+  "strata": "non-small fired modules; z<6 added; PV true/false-positive strata only; no test labels",
+  "overlays": "3 positive plus2 negative kept PV val frames by filenameSHA; if insufficient fill remaining first unselected hash frames; programmatic center/label proof and private overlays",
+  "acceptance": "replay bit-identical eb550c33, manifests/sequence isolation, label and coordinate consistency; no claims that matching firing rates prove precision"
+ },
+ "resources": {
+  "gpus": 1,
+  "timeout_minutes": 60
+ }
+}

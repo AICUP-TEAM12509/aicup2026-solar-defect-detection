@@ -1,0 +1,37 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp17-eo-crack-recall",
+  "revision": 2,
+  "title": "EO crack geometry coverage and size/source recall diagnosis",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-cpu",
+  "updated_at": "2026-11-17T16:20:00+00:00",
+  "hypothesis": "Separate geometry failures from classification failures before selecting the prescribed crack-recall branch.",
+  "deliverables": [
+    "CPU OOF crack metrics, coverage ceiling and stratified recall",
+    "Aggregate test/train geometry and score distributions without viewing images",
+    "Conditional one-branch experiment or stop report, candidate only after gate"
+  ],
+  "validation": {
+    "dataset_version": null,
+    "split_sha256": null,
+    "evaluator_version": null
+  },
+  "budget": {
+    "max_gpu_hours": 4,
+    "max_runs": 1
+  },
+  "experiments": [],
+  "handoff": {
+    "summary": "Codex ran out of credits after writing crack_audit.py; Claude added scripts/wp17_crack_audit.py and ran A (CPU, OOF geometry pipeline/oof-best.json). Geometry covers 352/352 GT cracks (all best IoU>=.9), so segmentation is not the bottleneck; the classifier is: hard recall .037@.5, .074@.1, .145@.02; median covered probability 1.3e-4. Small-vs-large gap <.10 at the main threshold .1 (.069 vs .078) -> pre-declared branch: stop_and_report. Structural finding: crack causes are each confined to one group (G04 310 conductive, G01 34 surface, G07 8 impact); leave-group-out recall is .058 / .000 / 1.000. OOF crack F1 therefore measures cross-type transfer from ~40 positives, not test behaviour, and cannot gate crack changes reliably.",
+    "next_action": "Coordinator decision needed: crack improvements need a validation signal other than group OOF (e.g., within-G04 stratified CV plus leaderboard probes), or more diverse crack examples (external EO crack data / synthetic cracks). No B branch run, no GPU used, no candidate.",
+    "blockers": [],
+    "evidence": [
+      "configs/experiments/linick-wp17-crack-audit.json",
+      "src/aicup_solar/crack_audit.py",
+      "scripts/wp17_crack_audit.py",
+      "tests/test_crack_audit.py"
+    ]
+  }
+}

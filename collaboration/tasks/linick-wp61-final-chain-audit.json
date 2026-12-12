@@ -1,0 +1,26 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp61-final-chain-audit",
+ "revision": 1,
+ "title": "Audit the deterministic gdl build chain and WP59 neighbour/NNLS validation",
+ "status": "claimed",
+ "owner": "linick",
+ "resource_alias": "linick-cpu",
+ "updated_at": "2026-11-28T00:00:00+08:00",
+ "hypothesis": "The archived final gdl chain reproduces the recorded SHA with aligned module identities, finite image features and preserved text; remaining implementation or validation-protocol risks can be quantified without altering submissions.",
+ "deliverables": [
+  "Private whole-archive copy and final_build gdl_re --eo gcl --ir gsw --add gdp --dry replay",
+  "Scoped line-by-line audit of named builders, their exec prefixes, rel/drop and WP59 features/leave-one-pool NNLS",
+  "docs/WP61_AUDIT.md with severity, exact source lines, reproductions and affected counts",
+  "No changes to submissions, production build scripts or protected WP11 files; only new audit files committed"
+ ],
+ "validation": {"dataset_version": "scratch_833bfa02_20261127 and frozen gdl submission inputs","split_sha256": null,"evaluator_version": "byte SHA256, module identity/text invariants and numerical synthetic audit"},
+ "budget": {"max_gpu_hours": 0,"max_runs": 0},
+ "experiments": [],
+ "handoff": {
+  "summary": "Claimed the explicit WP61 audit; current checkout and collaboration rules read. No credential/token files will be read. Existing WP11 changes and old untracked helpers are protected.",
+  "next_action": "Copy archive to private wp61 work, inspect dry builder for side effects then reproduce; audit only requested chain and necessary exec prefixes.",
+  "blockers": [],
+  "evidence": []
+ }
+}

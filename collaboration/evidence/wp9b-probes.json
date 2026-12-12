@@ -1,0 +1,41 @@
+{
+ "probe-ir02": {
+  "sha256": "a67ee66f0d2e5f60a43b9c2136450bed9775d231acce9dd7ee6df57bba0bd0e9",
+  "objects": {
+   "solar_panel": 64897,
+   "crack": 24,
+   "hotspot": 143
+  },
+  "thresholds": {
+   "EO": 0.5,
+   "IR": 0.2
+  },
+  "checker_exit": 0
+ },
+ "probe-eo02": {
+  "sha256": "4ecec61afe27d5abd15063d134c98eb2d93df88416f22844df28d2c439bfbfb3",
+  "objects": {
+   "solar_panel": 64900,
+   "crack": 47,
+   "hotspot": 117
+  },
+  "thresholds": {
+   "EO": 0.2,
+   "IR": 0.5
+  },
+  "checker_exit": 0
+ },
+ "probe-both01": {
+  "sha256": "2ccd91e44b6d1f42a584034ddd307be2a90fea7bb0d5594bc9f0e0241b305154",
+  "objects": {
+   "solar_panel": 64823,
+   "crack": 72,
+   "hotspot": 169
+  },
+  "thresholds": {
+   "EO": 0.1,
+   "IR": 0.1
+  },
+  "checker_exit": 0
+ }
+}

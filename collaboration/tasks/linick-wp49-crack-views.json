@@ -1,0 +1,75 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp49-crack-views",
+  "revision": 1,
+  "title": "Propagate cracks across overlapping EO views and map EO cracks to paired grey IR modules as hotspots",
+  "status": "running",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-20T14:30:00+08:00",
+  "hypothesis": "Crack labels are consistent across overlapping EO views, and the EO/IR rig is fixed, so accurate (official-baseline) cracks can be propagated to other views and to the paired IR frame.",
+  "deliverables": [
+    "scripts/wp49_crack_views.py",
+    "collaboration/tasks/linick-wp49-crack-views.json"
+  ],
+  "validation": {
+    "dataset_version": "9_16_train_set GT labels",
+    "split_sha256": null,
+    "evaluator_version": "label agreement at projected centroid"
+  },
+  "budget": {
+    "max_gpu_hours": 0,
+    "max_runs": 3
+  },
+  "experiments": [],
+  "results": {
+    "train_view_propagation": {
+      "frame_links": 2613,
+      "lands_on_crack": 2627,
+      "lands_on_panel": 20,
+      "none": 1,
+      "precision": 0.992
+    },
+    "train_rig_eo_crack_to_ir": {
+      "hotspot": 212,
+      "solar_panel": 132,
+      "none": 8,
+      "precision": 0.616
+    },
+    "rig_affine_fit": {
+      "pairs": 119,
+      "median_resid_px": 3.4,
+      "resid_over_module_size_median": 0.01
+    },
+    "test_rig_check": {
+      "grey_eo_module_centroids_on_ir_module": 0.8,
+      "train_same": 0.73
+    },
+    "test_apply": {
+      "v1_from_c1": {
+        "view_added_crack": 29,
+        "ir_added_hotspot": 33,
+        "crack": 80,
+        "hotspot": 1546
+      },
+      "v2_from_c2": {
+        "view_added_crack": 74,
+        "ir_added_hotspot": 47
+      },
+      "v3_from_c3": {
+        "view_added_crack": 47,
+        "ir_added_hotspot": 43
+      }
+    }
+  },
+  "handoff": {
+    "summary": "Projection of training GT cracks into linked EO views lands on GT cracks 99.2% of the time; EO crack -> paired IR module (fixed rig affine) is a hotspot 62% of the time (G04). Applied to c1/c2/c3 as v1/v2/v3.",
+    "next_action": "Upload v1 and v2 (drop-vs-keep own cracks, both with views), then v3.",
+    "blockers": [
+      "needs user upload"
+    ],
+    "evidence": [
+      "collaboration/tasks/linick-wp49-crack-views.json"
+    ]
+  }
+}

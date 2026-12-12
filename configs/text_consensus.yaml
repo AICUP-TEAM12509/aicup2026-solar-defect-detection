@@ -1,0 +1,67 @@
+mode: vlm
+output: D:/aicup-solar/runs/wp4-text-train
+ledger: D:/aicup-solar/runs/wp3-ledger.jsonl
+vlm:
+  size: 4B
+  weights_root: D:/aicup-solar/weights
+  side: 224
+  inputs:
+  - name: rgb
+    channels:
+    - 0
+    - 1
+    - 2
+    scaling:
+      method: identity_uint8
+  - name: ir
+    channels:
+    - 0
+    scaling:
+      method: fixed_range
+      range:
+      - 0
+      - 65535
+  crop_expansion: 0.1
+  prompt: Describe the visible region. These are synthetic wiring-test images.
+  seed: 42
+  lora_r: 4
+  lora_alpha: 8
+  learning_rate: 0.0001
+  gradient_accumulation: 2
+  generation:
+    max_new_tokens: 48
+    do_sample: false
+    num_beams: 1
+  epochs: 3
+  warmup_ratio: 0.1
+  lr_schedule: cosine
+  max_grad_norm: 1.0
+  lora_target_modules:
+  - q_proj
+  - v_proj
+  lora_dropout: 0.05
+  save_every: 10
+  validate_every: 10
+  selection_metric: loss
+  validation_examples: 4
+  validation_scorer:
+    kind: placeholder_exact
+  inference_batch_size: 2
+  crop_jitter:
+    translation: 0.1
+    scale: 0.1
+  validation_generation:
+    max_new_tokens: 48
+    do_sample: false
+  consensus:
+    enabled: true
+    count: 3
+    mode: sample
+    generation:
+      temperature: 0.7
+      top_p: 0.9
+    scorer:
+      kind: placeholder_exact
+    include_representative: false
+    representatives_path: D:/aicup-solar/runs/wp3-text-baseline/representatives.json
+    missing_representative: error

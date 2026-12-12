@@ -1,0 +1,40 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp37-warm-module",
+ "revision": 1,
+ "title": "Hypothesis: competition hotspot = whole module warmer than neighbours (colour IR test frames)",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T23:30:00+08:00",
+ "hypothesis": "The test hotspot GT (~800-1000, mostly colour frames) is whole warm modules rather than PV-HSD-style spots; scoring modules by mean temperature index relative to neighbours finds many of them.",
+ "deliverables": [
+  "scripts/wp37_warm_module.py"
+ ],
+ "validation": {
+  "dataset_version": "9_30 test colour IR frames (200), inputs only, no labels",
+  "split_sha256": null,
+  "evaluator_version": "count of outlier modules only"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 2
+ },
+ "experiments": [],
+ "results": {
+  "frame_relative_z_max": "about 1-2 per frame (large in-frame temperature gradients)",
+  "neighbour_relative": {
+   "z_ge3_added": 41,
+   "z_ge5_added": 3
+  },
+  "existing_colour_hotspot_median_z": -0.31
+ },
+ "handoff": {
+  "summary": "Negative without upload: under neighbour-relative mean temperature only 41 of ~16k colour modules are outliers at z>=3, far fewer than the ~800-1000 inferred GT hotspots, so whole-warm-module cannot be the main hotspot definition. Our current colour hotspots are not warmer modules either (median z -0.31). No candidate built.",
+  "next_action": "Look for a different large-jump hypothesis; do not spend an upload on h3.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp37-warm-module.json"
+  ]
+ }
+}

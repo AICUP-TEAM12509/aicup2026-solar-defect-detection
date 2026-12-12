@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp15-palette-audit",
+ "git_commit": "f5f2b57e1ac9063b3441b16c6c813dae778ee2ee",
+ "task": "cpu-palette-statistics",
+ "dataset_version": "train-test-ir-pixels-sha256:0e8e36494a420373cbd80ccc12b9272d418dd5705e6f721cc289eeeeb5bd14ce",
+ "parameters": {
+  "phase_order": [
+   "A",
+   "B",
+   "conditional-C",
+   "conditional-D"
+  ],
+  "fit": "WP11 MST diameter and all-foreground pixel projection; max384 RGB bins, quantization8; copy into separate module, never modify WP11",
+  "colour_frame": "same WP12 foreground maxRGB>10; >10% foreground has channel spread>10",
+  "monotonic_abs_curve_rho": 0.95,
+  "pixel_abs_rho_diagnostic": 0.95,
+  "geometry_quality": "true full foreground path-bin mass>=.9 and RGB projection RMSE<=8; report old conditional coverage too",
+  "classification": "monotonic if both absolute curve and pixel Spearman>=.95; low geometric quality flagged separately, never treat fit failures as proof of monotonicity",
+  "cluster": "32 equally spaced arc RGB points; reversal-invariant RGB RMSE; average-linkage clustering k2..8, maximize precomputed-distance silhouette; descriptive only, never selects restoration parameters",
+  "direction_calibration_images_per_group": 2,
+  "direction_validation_images_per_group": 2,
+  "direction_image_selection": "first four deterministic evenly spaced distinct training IR frames per group, sorted sample_id; alternate calibration/validation; never use labels or test curves",
+  "jpeg_qualities": [
+   60,
+   75,
+   85,
+   95
+  ],
+  "direction_palettes": "all22 OpenCV COLORMAP_*",
+  "tail_fractions": [
+   0.05,
+   0.1,
+   0.2
+  ],
+  "tail_choice": "calibration macro direction accuracy across palettes then nearest .1; direction ground truth sign of original gray vs restored arc Spearman; tie bright endpoint; report validation correct/available/failed and rank recovery",
+  "C_threshold": 8,
+  "C_proxy": "foreground midrank of oriented arc; failed geometry uses original luminance",
+  "C_gates": "nonmonotonic palette mean F1 gain>.05; every monotonic palette and gray F1 drop<=.02; no cap",
+  "A_exit": "if test curves reliably monotonic skip C/D; if geometry prevents deciding, report uncertainty rather than guessing",
+  "test_restriction": "numeric aggregate descriptors only; no plotting, thumbnails, image export or human inspection; no model parameter chosen using test data"
+ },
+ "resources": {
+  "gpus": 0,
+  "timeout_minutes": 240
+ }
+}

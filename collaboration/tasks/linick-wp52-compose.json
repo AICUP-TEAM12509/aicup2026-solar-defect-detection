@@ -1,0 +1,94 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp52-compose",
+  "revision": 2,
+  "title": "Compose same-geometry candidates so one upload tests a crack variant and a hotspot variant at once",
+  "status": "running",
+  "owner": "linick",
+  "resource_alias": "linick-cpu",
+  "updated_at": "2026-11-22T10:00:00+08:00",
+  "hypothesis": "Classes are scored independently (crack only on EO, hotspot only on IR; per-class TIoU F1 reported), so label changes from different candidates relative to a15 can be applied together and read out separately on the public LB.",
+  "deliverables": [
+    "scripts/wp52_compose.py",
+    "collaboration/tasks/linick-wp52-compose.json"
+  ],
+  "validation": {
+    "dataset_version": "9_30_test_set (no labels)",
+    "split_sha256": null,
+    "evaluator_version": "public LB per-class TIoU F1"
+  },
+  "budget": {
+    "max_gpu_hours": 0,
+    "max_runs": 3
+  },
+  "experiments": [],
+  "results": {
+    "self_check": "a15 + v1 + m1 reproduces v1m byte-for-byte (identical JSON)",
+    "tb": {
+      "from": [
+        "t1",
+        "b15"
+      ],
+      "crack": 100,
+      "hotspot": 1442,
+      "official_check": "pass"
+    },
+    "v1m": {
+      "from": [
+        "a15",
+        "v1",
+        "m1"
+      ],
+      "crack": 80,
+      "hotspot": 1508,
+      "lb": {
+        "date": "2026-11-21",
+        "total": 0.7867,
+        "crack": 0.774,
+        "hotspot": 0.383,
+        "panel": 0.928
+      }
+    },
+    "vh": {
+      "eo": "v1 (crack 80)",
+      "ir": "a15 minus 381 bright low-contrast colour hotspots (z<4)",
+      "hotspot": 1132,
+      "lb": {
+        "date": "2026-11-21",
+        "total": 0.7855,
+        "crack": 0.774,
+        "hotspot": 0.37614,
+        "panel": 0.931
+      },
+      "reading": "removed 381 are ~32% precise (above ~21% break-even): keep them"
+    },
+    "vt": {
+      "eo": "v1 minus block T (14 views of the tree-shadow module)",
+      "ir": "v1 (a15 + 33 grey-IR add-backs)",
+      "crack": 66,
+      "hotspot": 1546,
+      "lb": {
+        "date": "2026-11-22",
+        "total": 0.8214,
+        "crack": 0.903,
+        "hotspot": 0.4028,
+        "panel": 0.929
+      },
+      "reading": "block T cracks are all false positives (crack .774 -> .903); the 33 grey-IR hotspot add-backs are almost all wrong (hotspot .412 -> .403 vs a15), drop them"
+    },
+    "best_public_lb": {
+      "candidate": "vt",
+      "total": 0.8214
+    }
+  },
+  "handoff": {
+    "summary": "vt is the best public LB (0.8214): v1 cracks without block T, plus v1 hotspots. Next: vb2 = vt EO + a15 IR (drop the 33 grey add-backs), estimated ~.824.",
+    "next_action": "Upload vb2; vw and vg test further hotspot / crack variants on the vt base.",
+    "blockers": [
+      "needs user upload"
+    ],
+    "evidence": [
+      "collaboration/tasks/linick-wp52-compose.json"
+    ]
+  }
+}

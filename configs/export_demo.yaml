@@ -1,0 +1,10 @@
+# OUR INTERNAL FORMAT ONLY, not a competition submission schema or limit.
+exporter: internal-json-demo
+ledger: D:/aicup-solar/runs/wp4-ledger.jsonl
+preflight:
+  max_text_length: 512 # Unicode codepoints; illustrative local policy
+  require_text: true
+  require_confidence: true
+  coordinate_tolerance: 0
+  roundtrip_geometry_tolerance: 0
+  roundtrip_score_tolerance: 0

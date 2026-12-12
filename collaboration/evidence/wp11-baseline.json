@@ -1,0 +1,498 @@
+{
+ "EO": {
+  "seeds": [
+   42,
+   142,
+   242
+  ],
+  "sources": {
+   "G01": {
+    "mean": [
+     0.03326879126655152,
+     0.0,
+     0.7931779472593486
+    ],
+    "std": [
+     0.006354275841836827,
+     0.0,
+     0.0399691092868115
+    ],
+    "seed_values": [
+     [
+      0.030371634791835623,
+      0.0,
+      0.7771715875053486
+     ],
+     [
+      0.04055532160588067,
+      0.0,
+      0.838669485766065
+     ],
+     [
+      0.028879417401938275,
+      0.0,
+      0.7636927685066324
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "G04": {
+    "mean": [
+     0.39268297510382294,
+     0.17419354838709677,
+     0.6571028872378445
+    ],
+    "std": [
+     0.32024874439117806,
+     0.25309735801203914,
+     0.23484006567617147
+    ],
+    "seed_values": [
+     [
+      0.2757779718396875,
+      0.05806451612903226,
+      0.6029601241418225
+     ],
+     [
+      0.147311229114037,
+      0.0,
+      0.4540628232859964
+     ],
+     [
+      0.7549597243577444,
+      0.4645161290322581,
+      0.9142857142857144
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "G07": {
+    "mean": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "std": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "seed_values": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "macro": {
+    "mean": [
+     0.47531725545679154,
+     0.3913978494623656,
+     0.8167602781657309
+    ],
+    "std": [
+     0.10517723160151714,
+     0.08436578600401307,
+     0.0673253528049948
+    ],
+    "seed_values": [
+     [
+      0.43538320221050775,
+      0.3526881720430108,
+      0.7933772372157236
+     ],
+     [
+      0.39595551690663927,
+      0.3333333333333333,
+      0.7642441030173538
+     ],
+     [
+      0.5946130472532275,
+      0.48817204301075273,
+      0.8926594942641156
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   }
+  },
+  "artifacts": [
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s42-v1-source-G01.pt",
+    "sha256": "53f9aa704f0f89d2e684fe83df115583246bfe3e5dc2dea9543a85ff40168ae9"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s42-v1-source-G04.pt",
+    "sha256": "c1b24a3fe9d482956aa682a2d5f9cce304631ddc43e289b092d5785518539cf8"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s42-v1-source-G07.pt",
+    "sha256": "c857475d5a475f56411310bcabd29e7d4cbe09d78d50b4b6f5f201fb80134946"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s142-v1-source-G01.pt",
+    "sha256": "cb826624eb3e923bb626a30c10e6b0a881c959c3515af06b28ece20a0fdfddf9"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s142-v1-source-G04.pt",
+    "sha256": "617b1aaf86f8b7be267316768d6c7b874fd0951a1a0176d05948b7ad44e87fcc"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s142-v1-source-G07.pt",
+    "sha256": "a5ade9a4b0b82de5ab2587ed4f43c609fb52095c25a26d9b7683e9e9813bd632"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s242-v1-source-G01.pt",
+    "sha256": "11a888feb4df3a1d1b85f3af27184b9ea3fffe9fc6df4f2257ab09c14cd82f4f"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s242-v1-source-G04.pt",
+    "sha256": "f188171dc59958449a0d3439011db1d2831e1618668bab1d53dfa34100bf0617"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s242-v1-source-G07.pt",
+    "sha256": "8328165647ed0a6205e9407ebf2f05c52dad7a5809133a1427ed4e742f4990e4"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s42-v1-source-G01.predictions.npz",
+    "sha256": "a3f1f82560bb960e208e3d50fffdb1882420d6d218c6ec3e7fee2943444e3a59"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s42-v1-source-G04.predictions.npz",
+    "sha256": "087cfbe94780959b01daf94a9ef90a9b21ada1f22ec5d9f1d5679704c48463cb"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s42-v1-source-G07.predictions.npz",
+    "sha256": "dd778db7badaf758480f7c198aafe10ed6d97afefec4e55965cb22d56e7b9c1f"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s142-v1-source-G01.predictions.npz",
+    "sha256": "011981977ac8099450ae98e16cfd5338d96c06851e7c07d60df105bb38e2e85a"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s142-v1-source-G04.predictions.npz",
+    "sha256": "22fcadd63c4962eba715db11e10391754ef5ca6f1202022e4c8f59099b072222"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s142-v1-source-G07.predictions.npz",
+    "sha256": "f07b0fc3be0e89a7b8f8ce46891e9ded1c26efd709c9093292ce09b10b5c06bf"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s242-v1-source-G01.predictions.npz",
+    "sha256": "56d99b5c8061ff55fc4168f3b173610b5162967c7da9be894476e8e17b1f0e3f"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s242-v1-source-G04.predictions.npz",
+    "sha256": "bef285396b50444b31d2e3a84e3b5995773aac113ff298e2c93e3e83bcf5367c"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\EO-wp11-baseline-s242-v1-source-G07.predictions.npz",
+    "sha256": "c5a0882243fdde559c83c1c4b283826fbcb1134f01d0ab881216aa46edb930a1"
+   }
+  ]
+ },
+ "IR": {
+  "seeds": [
+   42,
+   142,
+   242
+  ],
+  "sources": {
+   "G01": {
+    "mean": [
+     0.994047619047619,
+     0.9523809523809524,
+     0.9999769622411132
+    ],
+    "std": [
+     0.01030982623552906,
+     0.08247860988423228,
+     3.990256888444217e-05
+    ],
+    "seed_values": [
+     [
+      0.982142857142857,
+      0.8571428571428571,
+      0.9999308867233396
+     ],
+     [
+      0.9999999999999998,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "G02": {
+    "mean": [
+     0.9874442659425449,
+     0.9736842105263158,
+     0.9996167842563085
+    ],
+    "std": [
+     0.011321141535969161,
+     0.022941573387056182,
+     0.0003344177857270197
+    ],
+    "seed_values": [
+     [
+      0.9772527298817099,
+      0.9578947368421052,
+      0.9993626316796905
+     ],
+     [
+      0.9996300050743119,
+      1.0,
+      0.9999956344635594
+     ],
+     [
+      0.985450062871613,
+      0.9631578947368421,
+      0.9994920866256755
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "G03": {
+    "mean": [
+     0.25863762674379287,
+     0.0,
+     0.8124764195434824
+    ],
+    "std": [
+     0.04175756117471624,
+     0.0,
+     0.054287863721535545
+    ],
+    "seed_values": [
+     [
+      0.2167567874989294,
+      0.0,
+      0.7569326542161857
+     ],
+     [
+      0.2588852845068305,
+      0.0,
+      0.8150820599886813
+     ],
+     [
+      0.30027080822561875,
+      0.0,
+      0.8654145444255801
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "G04": {
+    "mean": [
+     0.3738967068096537,
+     0.004629629629629629,
+     0.8877564403727195
+    ],
+    "std": [
+     0.19276839908755966,
+     0.0,
+     0.10873046491456131
+    ],
+    "seed_values": [
+     [
+      0.49153331587381965,
+      0.004629629629629629,
+      0.9588863440607627
+     ],
+     [
+      0.47872704065471744,
+      0.004629629629629629,
+      0.9417890141727351
+     ],
+     [
+      0.1514297639004241,
+      0.004629629629629629,
+      0.7625939628846605
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   },
+   "macro": {
+    "mean": [
+     0.6535065546359026,
+     0.4826736981342244,
+     0.9249566516034058
+    ],
+    "std": [
+     0.03926931099587241,
+     0.024475339598835813,
+     0.01650595005774249
+    ],
+    "seed_values": [
+     [
+      0.666921422599329,
+      0.45491680590364797,
+      0.9287781291699946
+     ],
+     [
+      0.6843105825589649,
+      0.5011574074074074,
+      0.9392166771562439
+     ],
+     [
+      0.6092876587494139,
+      0.49194688109161794,
+      0.906875148483979
+     ]
+    ],
+    "columns": [
+     "ap",
+     "recall_at_precision90",
+     "auc"
+    ]
+   }
+  },
+  "artifacts": [
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G01.pt",
+    "sha256": "653baaf9686be30adac14535b6ff7006bca0afa54525c59472cd6e3455f0f503"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G02.pt",
+    "sha256": "da80aa9b03556855ff5dcaf3c152fd333ec72ea110eca2376b00143228888b75"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G03.pt",
+    "sha256": "a3bd1b02f4f31e6d7aa2f85ea80098d5cec24be01e4af8d44165f03c81dd777d"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G04.pt",
+    "sha256": "6df2cd97f613d1c137b6da6c25d229f31062dbde77cecb75b89086aec8932ec2"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G01.pt",
+    "sha256": "e094fe8656d0a77c38d73610d4fa74b7a0fbdb3e37c4f52fa181b195f8fada15"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G02.pt",
+    "sha256": "7095beec3e9d8021e16676a2c104e545befd5619e8e55a38f3a0861eea3f07e1"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G03.pt",
+    "sha256": "a656a5b2bbc79dab321325f834bc4ea552db5c5722d04d4a9489ab77fea8f420"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G04.pt",
+    "sha256": "b77bfb3726b8252f3eaef74970d6656c555c517e754a2584f3189964f48d0f16"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G01.pt",
+    "sha256": "aa0e62b45c7b75ce618d7bf8f373f6db89e0d85b02523270cc2afc9c82ce57e6"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G02.pt",
+    "sha256": "e06f5153e55c752814f211970c44d6ddcc4a520367077da45cd60ec1b68c7934"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G03.pt",
+    "sha256": "d471311eb0e1179cd9f4272b43f8a2fcfae40d381134147373e6e947ba86dc8b"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G04.pt",
+    "sha256": "393ef492afc555e08e1ea7e8f4dd1450d16d922837184c0afd236332fb7e6625"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G01.predictions.npz",
+    "sha256": "a8df3f4af7cd2f6d7d20558a9a28557342f3717836772ea01eb9482c80e4a647"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G02.predictions.npz",
+    "sha256": "e4e3e77e21f7627055581ba6517f2258ab865264eb51ca413cd9116369b41fb5"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G03.predictions.npz",
+    "sha256": "7d8944fc9a74aac28355193f8dc4543174a01f9508ecc061a7dfc6a57c79d1c6"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s42-v1-source-G04.predictions.npz",
+    "sha256": "745c5ac34450c5260455584e57d4ac9de192a69e790d5be9bf2cc9879ad67621"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G01.predictions.npz",
+    "sha256": "7c0b0c1ffdf78e1a4cff4305351ed2322bf8f666548c6d36d106259813524206"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G02.predictions.npz",
+    "sha256": "da948e1ba31c7457a1e10eb7d708d25a78afabc75e10f69c4d302d569fa58c20"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G03.predictions.npz",
+    "sha256": "a1c16546b81b0f14e557f23372b039b597d9af2aedfc1118dad5622b3afb8b58"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s142-v1-source-G04.predictions.npz",
+    "sha256": "f13edef736a2cf1553e3733bcd603e735798375356c62b66a9eba4a9885feb9b"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G01.predictions.npz",
+    "sha256": "e3bb9378a3755864db03999df4caf63e18b18091a1a4e30be08096099664a3e6"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G02.predictions.npz",
+    "sha256": "64fbc08db5a1bc5c2269f64963bb236393cafd1379c77aca04beb8a22f74201e"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G03.predictions.npz",
+    "sha256": "c5ced6e8217bde4ac4a4fe4b9df4f6004fab650c5e345e5bf3588e1d4081de4a"
+   },
+   {
+    "path": "D:\\aicup-solar\\runs\\wp11\\models\\IR-wp11-baseline-s242-v1-source-G04.predictions.npz",
+    "sha256": "90c81000253cf3fefaf030d9b6b9d7fad12d71991e5ea434e2373e6a9b2955ca"
+   }
+  ]
+ }
+}

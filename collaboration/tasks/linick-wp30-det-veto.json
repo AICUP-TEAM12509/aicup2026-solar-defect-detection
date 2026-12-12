@@ -1,0 +1,38 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp30-det-veto",
+ "revision": 1,
+ "title": "Veto blob-only colour-IR hotspots that both PV-HSD detectors ignore",
+ "status": "review",
+ "owner": "linick",
+ "resource_alias": "linick-cpu",
+ "updated_at": "2026-11-19T01:10:00+08:00",
+ "hypothesis": "On same-camera PV-HSD modules, blob z>=6 with mean detector score <.05 is almost never a labelled hot spot, so removing such blob-only calls on test colour frames raises hotspot precision.",
+ "deliverables": [
+  "PV-HSD conditional precision of blob z bins by mean detector score",
+  "scripts/wp30_det_veto.py and a checked candidate; no upload"
+ ],
+ "validation": {
+  "dataset_version": "WP28 D:/aicup-solar/runs/wp28/pvhsd-val-modules.npz",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp27_pvhsd_module_eval.py module-level labels"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 1
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "PV-HSD: blob z>=6 & mean det<.05 precision ~0 (1/503); z>=6 & mean>=.2 .88-.98. On test only 49 colour modules qualify (blob-raised, CNN<.1, mean<.05), so the candidate differs from mean02 by 49 hotspots; low expected impact. Kept as a backup, not a primary upload.",
+  "next_action": "Only upload if mean02 vs det02 LB results show detector-silent blob calls matter; PV-HSD labels only spot-type hot spots, while competition hotspots may include whole warm modules (LB decomposition gave colour z>=8 precision ~.45).",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp30-det-veto.json",
+   "scripts/wp30_det_veto.py"
+  ]
+ },
+ "results": {
+  "pvhsd_conditional": "z[6,8): mean<.05 n149 P.01, [.05,.2) n9 P.11, >=.2 n83 P.93; z[8,10): n107 P0, n5 P0, n59 P.88; z>=10: n247 P0, n7 P.14, n116 P.98.",
+  "candidate": "wp30_det_veto on wp28 cache-gate-z6-mean02 (49 vetoed) -> wp23_split_merged (59) -> reassemble .1/.1: cand-wp30-mean02-veto05-splitir sha256 5426f39e033d5a271209a2563b5e943348fe204c9a13e9ebaf47de6e4cab851c, solar_panel 64004 / hotspot 1062 / crack 57, checker exit 0."
+ }
+}

@@ -1,0 +1,3626 @@
+{
+  "2B-1280-train.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 1280,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.567237399984151,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 802816,
+    "microsteps": [
+      {
+        "loss": 2.0818803310394287,
+        "seconds": 2.9815273000858724,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 1572.0309954881668
+      },
+      {
+        "loss": 2.0818803310394287,
+        "seconds": 2.590671599842608,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 3144.054446697235
+      },
+      {
+        "loss": 1.7599064111709595,
+        "seconds": 2.5419846000149846,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 1613.0914283394814
+      },
+      {
+        "loss": 1.7599064111709595,
+        "seconds": 2.5449208999052644,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 3226.1773430109024
+      }
+    ],
+    "training_seconds": 11.010348500218242,
+    "training_peak": {
+      "allocated_mib": 9893.2978515625,
+      "reserved_mib": 10534.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "2B-1536-train.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 1536,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.6098166997544467,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 802816,
+    "microsteps": [
+      {
+        "loss": 1.881872296333313,
+        "seconds": 4.893819299992174,
+        "input_tokens": 4633,
+        "grid": [
+          [
+            1,
+            96,
+            96
+          ],
+          [
+            1,
+            96,
+            96
+          ]
+        ],
+        "gradient_l1": 1480.0402690172195
+      },
+      {
+        "loss": 1.881872296333313,
+        "seconds": 4.5003077001310885,
+        "input_tokens": 4633,
+        "grid": [
+          [
+            1,
+            96,
+            96
+          ],
+          [
+            1,
+            96,
+            96
+          ]
+        ],
+        "gradient_l1": 2959.5015766620636
+      },
+      {
+        "loss": 1.5863138437271118,
+        "seconds": 4.75804950017482,
+        "input_tokens": 4633,
+        "grid": [
+          [
+            1,
+            96,
+            96
+          ],
+          [
+            1,
+            96,
+            96
+          ]
+        ],
+        "gradient_l1": 1517.243840456009
+      },
+      {
+        "loss": 1.5863138437271118,
+        "seconds": 5.9149138000793755,
+        "input_tokens": 4633,
+        "grid": [
+          [
+            1,
+            96,
+            96
+          ],
+          [
+            1,
+            96,
+            96
+          ]
+        ],
+        "gradient_l1": 3034.684961915016
+      }
+    ],
+    "training_seconds": 20.452019900083542,
+    "training_peak": {
+      "allocated_mib": 12703.40625,
+      "reserved_mib": 13730.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "2B-1600-train.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 1600,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.5982890999875963,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 802816,
+    "microsteps": [
+      {
+        "loss": 1.7024927139282227,
+        "seconds": 5.493889799807221,
+        "input_tokens": 5025,
+        "grid": [
+          [
+            1,
+            100,
+            100
+          ],
+          [
+            1,
+            100,
+            100
+          ]
+        ],
+        "gradient_l1": 1419.735308766365
+      },
+      {
+        "loss": 1.7024927139282227,
+        "seconds": 5.09567439975217,
+        "input_tokens": 5025,
+        "grid": [
+          [
+            1,
+            100,
+            100
+          ],
+          [
+            1,
+            100,
+            100
+          ]
+        ],
+        "gradient_l1": 2839.3866708278656
+      },
+      {
+        "loss": 1.431012511253357,
+        "seconds": 5.058019599877298,
+        "input_tokens": 5025,
+        "grid": [
+          [
+            1,
+            100,
+            100
+          ],
+          [
+            1,
+            100,
+            100
+          ]
+        ],
+        "gradient_l1": 1450.9938465356827
+      },
+      {
+        "loss": 1.431012511253357,
+        "seconds": 5.068229100201279,
+        "input_tokens": 5025,
+        "grid": [
+          [
+            1,
+            100,
+            100
+          ],
+          [
+            1,
+            100,
+            100
+          ]
+        ],
+        "gradient_l1": 2901.7680064439774
+      }
+    ],
+    "training_seconds": 21.10082340007648,
+    "training_peak": {
+      "allocated_mib": 13485.673828125,
+      "reserved_mib": 14458.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "2B-1632-train.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 1632,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.7505498002283275,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 802816,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.96 GiB. GPU 0 has a total capacity of 15.92 GiB of which 2.59 GiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 10.60 GiB is allocated by PyTorch, and 658.04 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 10890.8349609375,
+      "reserved_mib": 12002.0
+    }
+  },
+  "2B-1664-train.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 1664,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.5724434996955097,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 802816,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.08 GiB. GPU 0 has a total capacity of 15.92 GiB of which 2.46 GiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 10.88 GiB is allocated by PyTorch, and 518.92 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 11187.57080078125,
+      "reserved_mib": 12306.0
+    }
+  },
+  "2B-1792-train.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 1792,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.5876650996506214,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 802816,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.56 GiB. GPU 0 has a total capacity of 15.92 GiB of which 841.90 MiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 12.08 GiB is allocated by PyTorch, and 1.00 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 12419.96923828125,
+      "reserved_mib": 13796.0
+    }
+  },
+  "2B-224-full.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 224,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.769708199892193,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 2134.52197265625,
+          "reserved_mib": 2168.0
+        },
+        "input_tokens": 69,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.10285790008492768,
+        "call_seconds": [
+          0.5212910999543965,
+          0.10151300020515919,
+          0.10420279996469617
+        ],
+        "cold_seconds": 0.5212910999543965
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 2145.1806640625,
+          "reserved_mib": 2176.0
+        },
+        "input_tokens": 120,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.10143290017731488,
+        "call_seconds": [
+          0.10829720040783286,
+          0.10159340035170317,
+          0.10127240000292659
+        ],
+        "cold_seconds": 0.10829720040783286
+      }
+    ],
+    "trainable_parameters": 802816,
+    "microsteps": [
+      {
+        "loss": 3.65759015083313,
+        "seconds": 0.4057675995863974,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 1681.7887308597565
+      },
+      {
+        "loss": 3.65759015083313,
+        "seconds": 0.34460350032895803,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 3363.577461719513
+      },
+      {
+        "loss": 3.335434913635254,
+        "seconds": 0.28670259984210134,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 1858.8723810911179
+      },
+      {
+        "loss": 3.335434913635254,
+        "seconds": 0.29756460012868047,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 3717.7447621822357
+      }
+    ],
+    "training_seconds": 1.629367500077933,
+    "training_peak": {
+      "allocated_mib": 4027.88232421875,
+      "reserved_mib": 4182.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "2B-448-full.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 448,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.6389954001642764,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 2166.609375,
+          "reserved_mib": 2196.0
+        },
+        "input_tokens": 216,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.10658484976738691,
+        "call_seconds": [
+          0.5348911001347005,
+          0.1110998997464776,
+          0.10206979978829622
+        ],
+        "cold_seconds": 0.5348911001347005
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 2208.3662109375,
+          "reserved_mib": 2254.0
+        },
+        "input_tokens": 414,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.11396429990418255,
+        "call_seconds": [
+          0.12519179983064532,
+          0.1140918000601232,
+          0.1138367997482419
+        ],
+        "cold_seconds": 0.12519179983064532
+      }
+    ],
+    "trainable_parameters": 802816,
+    "microsteps": [
+      {
+        "loss": 3.131122589111328,
+        "seconds": 0.43541799997910857,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 1689.0282566547394
+      },
+      {
+        "loss": 3.131122589111328,
+        "seconds": 0.40710979979485273,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 3378.0565133094788
+      },
+      {
+        "loss": 2.796269416809082,
+        "seconds": 0.377942499704659,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 1813.7971534729004
+      },
+      {
+        "loss": 2.796269416809082,
+        "seconds": 0.3673519999720156,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 3627.594306945801
+      }
+    ],
+    "training_seconds": 1.877190800383687,
+    "training_peak": {
+      "allocated_mib": 4280.322265625,
+      "reserved_mib": 4626.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "2B-896-full.json": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "side": 896,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.5914791002869606,
+    "load_peak": {
+      "allocated_mib": 2063.6728515625,
+      "reserved_mib": 2122.0
+    },
+    "linear4bit_count": 196,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "model.visual",
+        "lm_head"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 2291.63623046875,
+          "reserved_mib": 2332.0
+        },
+        "input_tokens": 804,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.15753625007346272,
+        "call_seconds": [
+          0.5666598002426326,
+          0.15691900020465255,
+          0.1581534999422729
+        ],
+        "cold_seconds": 0.5666598002426326
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 2460.4833984375,
+          "reserved_mib": 2520.0
+        },
+        "input_tokens": 1590,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.26004519988782704,
+        "call_seconds": [
+          0.26965059991925955,
+          0.26134209986776114,
+          0.25874829990789294
+        ],
+        "cold_seconds": 0.26965059991925955
+      }
+    ],
+    "trainable_parameters": 802816,
+    "microsteps": [
+      {
+        "loss": 2.8797428607940674,
+        "seconds": 1.0676925000734627,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 1696.8871071338654
+      },
+      {
+        "loss": 2.8797428607940674,
+        "seconds": 1.045996000058949,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 3393.767185688019
+      },
+      {
+        "loss": 2.5348832607269287,
+        "seconds": 0.9994319002144039,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 1803.994907259941
+      },
+      {
+        "loss": 2.5348832607269287,
+        "seconds": 1.0113810999318957,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 3607.9421759843826
+      }
+    ],
+    "training_seconds": 4.447262800298631,
+    "training_peak": {
+      "allocated_mib": 6630.5791015625,
+      "reserved_mib": 6986.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "2B-boundary.json": {
+    "size": "2B",
+    "largest_pass_side": 1600,
+    "smallest_fail_side": 1632,
+    "interpretation": "32px search under reported physical allocator budget; not a universal 16GB limit",
+    "configurations": [
+      {
+        "side": 224,
+        "mode": "full",
+        "status": "pass",
+        "reused": true
+      },
+      {
+        "side": 448,
+        "mode": "full",
+        "status": "pass",
+        "reused": true
+      },
+      {
+        "side": 896,
+        "mode": "full",
+        "status": "pass",
+        "reused": true
+      },
+      {
+        "side": 1280,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 1792,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 1536,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 1664,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 1600,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 1632,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      }
+    ]
+  },
+  "4B-NF4-1280-train.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 1280,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.70460099959746,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1474560,
+    "microsteps": [
+      {
+        "loss": 3.8441884517669678,
+        "seconds": 4.811554700136185,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 1651.1782970428467
+      },
+      {
+        "loss": 3.8441884517669678,
+        "seconds": 4.396789799910039,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 3302.106146812439
+      },
+      {
+        "loss": 3.5038108825683594,
+        "seconds": 4.334678300190717,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 1738.6779653429985
+      },
+      {
+        "loss": 3.5038108825683594,
+        "seconds": 4.342799600213766,
+        "input_tokens": 3225,
+        "grid": [
+          [
+            1,
+            80,
+            80
+          ],
+          [
+            1,
+            80,
+            80
+          ]
+        ],
+        "gradient_l1": 3476.922185778618
+      }
+    ],
+    "training_seconds": 18.08389599993825,
+    "training_peak": {
+      "allocated_mib": 11765.845703125,
+      "reserved_mib": 13058.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "4B-NF4-1344-train.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 1344,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.7045025997795165,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1474560,
+    "microsteps": [
+      {
+        "loss": 4.464738845825195,
+        "seconds": 5.484388299752027,
+        "input_tokens": 3553,
+        "grid": [
+          [
+            1,
+            84,
+            84
+          ],
+          [
+            1,
+            84,
+            84
+          ]
+        ],
+        "gradient_l1": 1672.95547580719
+      },
+      {
+        "loss": 4.464738845825195,
+        "seconds": 5.051157400012016,
+        "input_tokens": 3553,
+        "grid": [
+          [
+            1,
+            84,
+            84
+          ],
+          [
+            1,
+            84,
+            84
+          ]
+        ],
+        "gradient_l1": 3345.9641494750977
+      },
+      {
+        "loss": 4.12592887878418,
+        "seconds": 4.992393400054425,
+        "input_tokens": 3553,
+        "grid": [
+          [
+            1,
+            84,
+            84
+          ],
+          [
+            1,
+            84,
+            84
+          ]
+        ],
+        "gradient_l1": 1762.066060245037
+      },
+      {
+        "loss": 4.12592887878418,
+        "seconds": 5.010107000358403,
+        "input_tokens": 3553,
+        "grid": [
+          [
+            1,
+            84,
+            84
+          ],
+          [
+            1,
+            84,
+            84
+          ]
+        ],
+        "gradient_l1": 3524.2162232398987
+      }
+    ],
+    "training_seconds": 20.73724119970575,
+    "training_peak": {
+      "allocated_mib": 12467.1220703125,
+      "reserved_mib": 13870.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "4B-NF4-1376-train.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 1376,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.682616699952632,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1474560,
+    "microsteps": [
+      {
+        "loss": 4.786524772644043,
+        "seconds": 5.830653099808842,
+        "input_tokens": 3723,
+        "grid": [
+          [
+            1,
+            86,
+            86
+          ],
+          [
+            1,
+            86,
+            86
+          ]
+        ],
+        "gradient_l1": 1652.4478974342346
+      },
+      {
+        "loss": 4.786524772644043,
+        "seconds": 5.431180600076914,
+        "input_tokens": 3723,
+        "grid": [
+          [
+            1,
+            86,
+            86
+          ],
+          [
+            1,
+            86,
+            86
+          ]
+        ],
+        "gradient_l1": 3304.753671646118
+      },
+      {
+        "loss": 4.4459710121154785,
+        "seconds": 7.010785299818963,
+        "input_tokens": 3723,
+        "grid": [
+          [
+            1,
+            86,
+            86
+          ],
+          [
+            1,
+            86,
+            86
+          ]
+        ],
+        "gradient_l1": 1773.4945719838142
+      },
+      {
+        "loss": 4.4459710121154785,
+        "seconds": 9.207471900153905,
+        "input_tokens": 3723,
+        "grid": [
+          [
+            1,
+            86,
+            86
+          ],
+          [
+            1,
+            86,
+            86
+          ]
+        ],
+        "gradient_l1": 3547.1931537389755
+      }
+    ],
+    "training_seconds": 27.69086299976334,
+    "training_peak": {
+      "allocated_mib": 12827.62255859375,
+      "reserved_mib": 14378.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "4B-NF4-1408-train.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 1408,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.688758799806237,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1474560,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.21 GiB. GPU 0 has a total capacity of 15.92 GiB of which 1.67 GiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 10.67 GiB is allocated by PyTorch, and 1.50 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 10960.16748046875,
+      "reserved_mib": 12464.0
+    }
+  },
+  "4B-NF4-1536-train.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 1536,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.7755264001898468,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1474560,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.62 GiB. GPU 0 has a total capacity of 15.92 GiB of which 673.16 MiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 11.78 GiB is allocated by PyTorch, and 1.52 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 12113.0615234375,
+      "reserved_mib": 13916.0
+    }
+  },
+  "4B-NF4-1792-train.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 1792,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.776962900068611,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1474560,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 149, in main\n    loss = model(**batch, labels=labels, use_cache=False).loss\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\peft\\peft_model.py\", line 2120, in forward\n    return self.base_model(\n           ^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\peft\\tuners\\tuners_utils.py\", line 359, in forward\n    return self.model(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\transformers\\utils\\generic.py\", line 943, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\transformers\\models\\qwen3_vl\\modeling_qwen3_vl.py\", line 1359, in forward\n    loss = self.loss_function(\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\transformers\\loss\\loss_utils.py\", line 72, in ForCausalLMLoss\n    loss = fixed_cross_entropy(logits, shift_labels, num_items_in_batch, ignore_index, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\transformers\\loss\\loss_utils.py\", line 42, in fixed_cross_entropy\n    loss = nn.functional.cross_entropy(source, target, ignore_index=ignore_index, reduction=reduction)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\nn\\functional.py\", line 3561, in cross_entropy\n    return torch._C._nn.cross_entropy_loss(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.56 GiB. GPU 0 has a total capacity of 15.92 GiB of which 1.88 GiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 10.81 GiB is allocated by PyTorch, and 1.25 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 11097.45849609375,
+      "reserved_mib": 13568.0
+    }
+  },
+  "4B-NF4-224-full.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 224,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.6366773997433484,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 3422.59619140625,
+          "reserved_mib": 3456.0
+        },
+        "input_tokens": 69,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.12363829999230802,
+        "call_seconds": [
+          0.6770035000517964,
+          0.12386729987338185,
+          0.12340930011123419
+        ],
+        "cold_seconds": 0.6770035000517964
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 3435.0947265625,
+          "reserved_mib": 3478.0
+        },
+        "input_tokens": 120,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.12600850011222064,
+        "call_seconds": [
+          0.1294887000694871,
+          0.12820280017331243,
+          0.12381420005112886
+        ],
+        "cold_seconds": 0.1294887000694871
+      }
+    ],
+    "trainable_parameters": 1474560,
+    "microsteps": [
+      {
+        "loss": 4.72266149520874,
+        "seconds": 0.4675905001349747,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 1147.2011058330536
+      },
+      {
+        "loss": 4.72266149520874,
+        "seconds": 0.44589690025895834,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 2294.402211666107
+      },
+      {
+        "loss": 4.541859149932861,
+        "seconds": 0.3606004002504051,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 1073.7111257016659
+      },
+      {
+        "loss": 4.541859149932861,
+        "seconds": 0.3795818998478353,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 2147.4222514033318
+      }
+    ],
+    "training_seconds": 1.7929159002378583,
+    "training_peak": {
+      "allocated_mib": 5599.70654296875,
+      "reserved_mib": 5694.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "4B-NF4-224-missing-template.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 224,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.9907459998503327,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [],
+    "status": "error",
+    "stage": "inference_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 104, in main\n    batch = processor.apply_chat_template(messages(count), tokenize=True, add_generation_prompt=True,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\transformers\\processing_utils.py\", line 2359, in apply_chat_template\n    chat_template = self._resolve_chat_template(chat_template)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\transformers\\processing_utils.py\", line 2166, in _resolve_chat_template\n    raise ValueError(\"Cannot use apply_chat_template because this processor does not have a chat template.\")\nValueError: Cannot use apply_chat_template because this processor does not have a chat template.\n"
+  },
+  "4B-NF4-448-full.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 448,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.610856399871409,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 3462.875,
+          "reserved_mib": 3510.0
+        },
+        "input_tokens": 216,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.12773294979706407,
+        "call_seconds": [
+          0.6062998999841511,
+          0.12641869997605681,
+          0.12904719961807132
+        ],
+        "cold_seconds": 0.6062998999841511
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 3517.1904296875,
+          "reserved_mib": 3576.0
+        },
+        "input_tokens": 414,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.1559555500280112,
+        "call_seconds": [
+          0.16434379993006587,
+          0.15441190032288432,
+          0.15749919973313808
+        ],
+        "cold_seconds": 0.16434379993006587
+      }
+    ],
+    "trainable_parameters": 1474560,
+    "microsteps": [
+      {
+        "loss": 5.001501560211182,
+        "seconds": 0.5312720001675189,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 1368.3642272949219
+      },
+      {
+        "loss": 5.001501560211182,
+        "seconds": 0.5054055000655353,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 2736.7284545898438
+      },
+      {
+        "loss": 4.737875461578369,
+        "seconds": 0.4419625997543335,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 1218.7481419444084
+      },
+      {
+        "loss": 4.737875461578369,
+        "seconds": 0.4351882003247738,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 2437.496283888817
+      }
+    ],
+    "training_seconds": 2.061836099717766,
+    "training_peak": {
+      "allocated_mib": 5770.11376953125,
+      "reserved_mib": 5954.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "4B-NF4-896-full.json": {
+    "model": "unsloth/Qwen3-VL-4B-Instruct-bnb-4bit",
+    "revision": "79cd853d0bc98bb0d67f865123eb49ef8985c2ec",
+    "side": 896,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model.safetensors": "b57d1194942317e2909d90b152a9fa7b1054c2d9780a66a074c0476b5c78a0e4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 2.8583160997368395,
+    "load_peak": {
+      "allocated_mib": 3322.4931640625,
+      "reserved_mib": 3326.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 3640.47607421875,
+          "reserved_mib": 3700.0
+        },
+        "input_tokens": 804,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.23481519985944033,
+        "call_seconds": [
+          0.7199189998209476,
+          0.23285999987274408,
+          0.23677039984613657
+        ],
+        "cold_seconds": 0.7199189998209476
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 3836.5673828125,
+          "reserved_mib": 4000.0
+        },
+        "input_tokens": 1590,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "Square",
+        "seconds": 0.3897754498757422,
+        "call_seconds": [
+          0.4042399995960295,
+          0.38861219957470894,
+          0.39093870017677546
+        ],
+        "cold_seconds": 0.4042399995960295
+      }
+    ],
+    "trainable_parameters": 1474560,
+    "microsteps": [
+      {
+        "loss": 4.568580150604248,
+        "seconds": 1.726116199977696,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 1521.274097442627
+      },
+      {
+        "loss": 4.568580150604248,
+        "seconds": 1.7164443000219762,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 3042.4696006774902
+      },
+      {
+        "loss": 4.263113498687744,
+        "seconds": 3.257356300018728,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 1492.8479205965996
+      },
+      {
+        "loss": 4.263113498687744,
+        "seconds": 2.2084069000557065,
+        "input_tokens": 1593,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "gradient_l1": 2985.827574968338
+      }
+    ],
+    "training_seconds": 9.070039100013673,
+    "training_peak": {
+      "allocated_mib": 8282.205078125,
+      "reserved_mib": 8776.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "4B-NF4-boundary.json": {
+    "size": "4B-NF4",
+    "largest_pass_side": 1376,
+    "smallest_fail_side": 1408,
+    "interpretation": "32px search under reported physical allocator budget; not a universal 16GB limit",
+    "configurations": [
+      {
+        "side": 224,
+        "mode": "full",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 448,
+        "mode": "full",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 896,
+        "mode": "full",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 1280,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 1792,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 1536,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 1408,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 1344,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 1376,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      }
+    ]
+  },
+  "8B-NF4-224-full.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 224,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 4.71840799972415,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 6949.04443359375,
+          "reserved_mib": 6958.0
+        },
+        "input_tokens": 69,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.1255341002251953,
+        "call_seconds": [
+          0.6914961999282241,
+          0.12491490039974451,
+          0.12615330005064607
+        ],
+        "cold_seconds": 0.6914961999282241
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 7059.3681640625,
+          "reserved_mib": 7108.0
+        },
+        "input_tokens": 120,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.13521034992299974,
+        "call_seconds": [
+          0.14370909985154867,
+          0.13540360005572438,
+          0.1350170997902751
+        ],
+        "cold_seconds": 0.14370909985154867
+      }
+    ],
+    "trainable_parameters": 1916928,
+    "microsteps": [
+      {
+        "loss": 3.7640931606292725,
+        "seconds": 0.4797865003347397,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 832.7963171005249
+      },
+      {
+        "loss": 3.7640931606292725,
+        "seconds": 0.4619160001166165,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 1665.5926342010498
+      },
+      {
+        "loss": 3.5984461307525635,
+        "seconds": 0.4158653998747468,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 965.6803401112556
+      },
+      {
+        "loss": 3.5984461307525635,
+        "seconds": 0.3866729000583291,
+        "input_tokens": 123,
+        "grid": [
+          [
+            1,
+            14,
+            14
+          ],
+          [
+            1,
+            14,
+            14
+          ]
+        ],
+        "gradient_l1": 1931.3606802225113
+      }
+    ],
+    "training_seconds": 1.9085551998578012,
+    "training_peak": {
+      "allocated_mib": 11565.91455078125,
+      "reserved_mib": 13086.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "8B-NF4-448-full.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 448,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 4.293716699816287,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 7093.337890625,
+          "reserved_mib": 7160.0
+        },
+        "input_tokens": 216,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.16202190006151795,
+        "call_seconds": [
+          0.6166779003106058,
+          0.16088519990444183,
+          0.16315860021859407
+        ],
+        "cold_seconds": 0.6166779003106058
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 7156.2626953125,
+          "reserved_mib": 7230.0
+        },
+        "input_tokens": 414,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.21595664997585118,
+        "call_seconds": [
+          0.22112430026754737,
+          0.21479449979960918,
+          0.21711880015209317
+        ],
+        "cold_seconds": 0.22112430026754737
+      }
+    ],
+    "trainable_parameters": 1916928,
+    "microsteps": [
+      {
+        "loss": 3.7467689514160156,
+        "seconds": 0.6888298997655511,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 909.0563054084778
+      },
+      {
+        "loss": 3.7467689514160156,
+        "seconds": 0.6685854000970721,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 1818.1126108169556
+      },
+      {
+        "loss": 3.5622034072875977,
+        "seconds": 0.6144830998964608,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 1045.764974474907
+      },
+      {
+        "loss": 3.5622034072875977,
+        "seconds": 0.6191328000277281,
+        "input_tokens": 417,
+        "grid": [
+          [
+            1,
+            28,
+            28
+          ],
+          [
+            1,
+            28,
+            28
+          ]
+        ],
+        "gradient_l1": 2091.529948949814
+      }
+    ],
+    "training_seconds": 2.7774628000333905,
+    "training_peak": {
+      "allocated_mib": 11567.53955078125,
+      "reserved_mib": 13056.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "8B-NF4-672-train.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 672,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 5.748128199949861,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1916928,
+    "microsteps": [
+      {
+        "loss": 3.136162519454956,
+        "seconds": 1.8209349000826478,
+        "input_tokens": 907,
+        "grid": [
+          [
+            1,
+            42,
+            42
+          ],
+          [
+            1,
+            42,
+            42
+          ]
+        ],
+        "gradient_l1": 978.283843755722
+      },
+      {
+        "loss": 3.136162519454956,
+        "seconds": 1.3303382997401059,
+        "input_tokens": 907,
+        "grid": [
+          [
+            1,
+            42,
+            42
+          ],
+          [
+            1,
+            42,
+            42
+          ]
+        ],
+        "gradient_l1": 1956.567687511444
+      },
+      {
+        "loss": 2.9411609172821045,
+        "seconds": 1.2731892000883818,
+        "input_tokens": 907,
+        "grid": [
+          [
+            1,
+            42,
+            42
+          ],
+          [
+            1,
+            42,
+            42
+          ]
+        ],
+        "gradient_l1": 1060.0010205507278
+      },
+      {
+        "loss": 2.9411609172821045,
+        "seconds": 1.2750185998156667,
+        "input_tokens": 907,
+        "grid": [
+          [
+            1,
+            42,
+            42
+          ],
+          [
+            1,
+            42,
+            42
+          ]
+        ],
+        "gradient_l1": 2120.0020411014557
+      }
+    ],
+    "training_seconds": 9.261207300238311,
+    "training_peak": {
+      "allocated_mib": 12544.541015625,
+      "reserved_mib": 13090.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "8B-NF4-768-train.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 768,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 4.302463399711996,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1916928,
+    "microsteps": [
+      {
+        "loss": 2.919293165206909,
+        "seconds": 2.179501300211996,
+        "input_tokens": 1177,
+        "grid": [
+          [
+            1,
+            48,
+            48
+          ],
+          [
+            1,
+            48,
+            48
+          ]
+        ],
+        "gradient_l1": 917.5028758049011
+      },
+      {
+        "loss": 2.919293165206909,
+        "seconds": 1.7512350003235042,
+        "input_tokens": 1177,
+        "grid": [
+          [
+            1,
+            48,
+            48
+          ],
+          [
+            1,
+            48,
+            48
+          ]
+        ],
+        "gradient_l1": 1835.0057516098022
+      },
+      {
+        "loss": 2.7455930709838867,
+        "seconds": 1.7024825001135468,
+        "input_tokens": 1177,
+        "grid": [
+          [
+            1,
+            48,
+            48
+          ],
+          [
+            1,
+            48,
+            48
+          ]
+        ],
+        "gradient_l1": 1060.4758479595184
+      },
+      {
+        "loss": 2.7455930709838867,
+        "seconds": 1.6975917001254857,
+        "input_tokens": 1177,
+        "grid": [
+          [
+            1,
+            48,
+            48
+          ],
+          [
+            1,
+            48,
+            48
+          ]
+        ],
+        "gradient_l1": 2120.9510159492493
+      }
+    ],
+    "training_seconds": 7.524048899766058,
+    "training_peak": {
+      "allocated_mib": 13177.98486328125,
+      "reserved_mib": 13730.0
+    },
+    "adapter_changed": true,
+    "status": "pass"
+  },
+  "8B-NF4-800-train.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 800,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 4.376429999712855,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1916928,
+    "microsteps": [
+      {
+        "loss": 3.278209686279297,
+        "seconds": 2.3028651997447014,
+        "input_tokens": 1275,
+        "grid": [
+          [
+            1,
+            50,
+            50
+          ],
+          [
+            1,
+            50,
+            50
+          ]
+        ],
+        "gradient_l1": 894.654842376709
+      },
+      {
+        "loss": 3.278209686279297,
+        "seconds": 1.910095600411296,
+        "input_tokens": 1275,
+        "grid": [
+          [
+            1,
+            50,
+            50
+          ],
+          [
+            1,
+            50,
+            50
+          ]
+        ],
+        "gradient_l1": 1789.309684753418
+      }
+    ],
+    "status": "oom",
+    "stage": "training_microstep_3",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 740.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 459.66 MiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 12.37 GiB is allocated by PyTorch, and 1.09 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 13396.46630859375,
+      "reserved_mib": 14524.0
+    }
+  },
+  "8B-NF4-832-train.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 832,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": true,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 4.525112399831414,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "trainable_parameters": 1916928,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 800.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 397.07 MiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 12.53 GiB is allocated by PyTorch, and 993.78 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 12849.74609375,
+      "reserved_mib": 13824.0
+    }
+  },
+  "8B-NF4-896-full.json": {
+    "model": "unsloth/Qwen3-VL-8B-Instruct-bnb-4bit",
+    "revision": "10d842936325905934ea24e64325d774693f166e",
+    "side": 896,
+    "batch": 1,
+    "accumulation": 2,
+    "optimizer_steps": 2,
+    "train_images": 2,
+    "checkpoint": "non-reentrant",
+    "lora_r": 4,
+    "quantization": "NF4/double quant/BF16 compute",
+    "seed": 0,
+    "train_only": false,
+    "versions": {
+      "torch": "2.15.0+cu132",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "4b1b6eb8c99b0ae3f6c793f4c8d5113c5246c98ca65f5d54d50dc6465efc3a70",
+      "model-00002-of-00002.safetensors": "1ff0a1be4f302b91aec0695fbf225398b14c5b2e9d50e6bedd8c2bf015ec8d00"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "total_gpu_mib": 16302.5625,
+    "free_gpu_mib_before": 15037.0,
+    "allocator_budget_mib": 14525.0,
+    "load_seconds": 4.334923999849707,
+    "load_peak": {
+      "allocated_mib": 6891.6396484375,
+      "reserved_mib": 6894.0
+    },
+    "linear4bit_count": 252,
+    "vision_linear4bit_count": 0,
+    "quantization_config": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": [
+        "embed_tokens",
+        "embedding",
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection",
+        "router",
+        "visual",
+        "vision_tower",
+        "model.visual"
+      ],
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    },
+    "inference": [
+      {
+        "images": 1,
+        "peak": {
+          "allocated_mib": 7283.34521484375,
+          "reserved_mib": 7336.0
+        },
+        "input_tokens": 804,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.33087099995464087,
+        "call_seconds": [
+          0.7603982998989522,
+          0.336281799711287,
+          0.3254602001979947
+        ],
+        "cold_seconds": 0.7603982998989522
+      },
+      {
+        "images": 2,
+        "peak": {
+          "allocated_mib": 7525.8056640625,
+          "reserved_mib": 7662.0
+        },
+        "input_tokens": 1590,
+        "grid": [
+          [
+            1,
+            56,
+            56
+          ],
+          [
+            1,
+            56,
+            56
+          ]
+        ],
+        "generated_tokens": 2,
+        "answer": "square",
+        "seconds": 0.5813447500113398,
+        "call_seconds": [
+          0.584652699995786,
+          0.5846271999180317,
+          0.5780623001046479
+        ],
+        "cold_seconds": 0.584652699995786
+      }
+    ],
+    "trainable_parameters": 1916928,
+    "microsteps": [],
+    "status": "oom",
+    "stage": "training_microstep_1",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\李尼克\\Desktop\\testapp\\aicup-solar\\scripts\\benchmark_vlm.py\", line 151, in main\n    (loss/2).backward()\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"C:\\Anaconda\\envs\\aicup-solar\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1113, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 924.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 267.02 MiB is free. Process 15904 has 17179869184.00 GiB memory in use. Process 16572 has 17179869184.00 GiB memory in use. Process 24512 has 17179869184.00 GiB memory in use. Process 39192 has 17179869184.00 GiB memory in use. Process 17072 has 17179869184.00 GiB memory in use. Process 18556 has 17179869184.00 GiB memory in use. Process 14944 has 17179869184.00 GiB memory in use. Process 35624 has 17179869184.00 GiB memory in use. Process 4836 has 17179869184.00 GiB memory in use. Process 66604 has 17179869184.00 GiB memory in use. Process 26424 has 17179869184.00 GiB memory in use. Process 37372 has 17179869184.00 GiB memory in use. Process 18228 has 17179869184.00 GiB memory in use. Process 18236 has 17179869184.00 GiB memory in use. Process 54332 has 17179869184.00 GiB memory in use. Process 37200 has 17179869184.00 GiB memory in use. Process 60908 has 17179869184.00 GiB memory in use. Process 66488 has 17179869184.00 GiB memory in use. Process 38140 has 17179869184.00 GiB memory in use. Process 72568 has 17179869184.00 GiB memory in use. Process 2356 has 17179869184.00 GiB memory in use. Process 30152 has 17179869184.00 GiB memory in use. Process 10300 has 17179869184.00 GiB memory in use. Process 66904 has 17179869184.00 GiB memory in use. Process 64840 has 17179869184.00 GiB memory in use. Process 60564 has 17179869184.00 GiB memory in use. Process 51728 has 17179869184.00 GiB memory in use. Process 27596 has 17179869184.00 GiB memory in use. Process 40904 has 17179869184.00 GiB memory in use. Process 64348 has 17179869184.00 GiB memory in use. Process 33292 has 17179869184.00 GiB memory in use. Process 59396 has 17179869184.00 GiB memory in use. Process 64160 has 17179869184.00 GiB memory in use. Process 43636 has 17179869184.00 GiB memory in use. Process 46028 has 17179869184.00 GiB memory in use. Process 31452 has 17179869184.00 GiB memory in use. Process 29112 has 17179869184.00 GiB memory in use. Process 4180 has 17179869184.00 GiB memory in use. Process 576 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 14.18 GiB allowed; Of the allocated memory 12.91 GiB is allocated by PyTorch, and 744.28 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "failure_peak": {
+      "allocated_mib": 13242.62451171875,
+      "reserved_mib": 13964.0
+    }
+  },
+  "8B-NF4-boundary.json": {
+    "size": "8B-NF4",
+    "largest_pass_side": 768,
+    "smallest_fail_side": 800,
+    "interpretation": "32px search under reported physical allocator budget; not a universal 16GB limit",
+    "configurations": [
+      {
+        "side": 224,
+        "mode": "full",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 448,
+        "mode": "full",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 896,
+        "mode": "full",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 672,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 768,
+        "mode": "train",
+        "status": "pass",
+        "stage": null
+      },
+      {
+        "side": 832,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_1"
+      },
+      {
+        "side": 800,
+        "mode": "train",
+        "status": "oom",
+        "stage": "training_microstep_3"
+      }
+    ]
+  }
+}

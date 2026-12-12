@@ -1,0 +1,342 @@
+{
+  "counts": {
+    "EO": {
+      "images": 1046,
+      "objects": {
+        "crack": 352,
+        "solar_panel": 29553
+      },
+      "anomaly_images": 258
+    },
+    "IR": {
+      "images": 1046,
+      "objects": {
+        "solar_panel": 26257,
+        "hotspot": 444
+      },
+      "anomaly_images": 428
+    },
+    "test": {
+      "images": 1392,
+      "modalities": {
+        "EO": 696,
+        "IR": 696
+      }
+    }
+  },
+  "groups": {
+    "G01": {
+      "EO": {
+        "images": 288,
+        "objects": {
+          "solar_panel": 2337,
+          "crack": 34
+        }
+      },
+      "IR": {
+        "images": 288,
+        "objects": {
+          "solar_panel": 2067,
+          "hotspot": 7
+        }
+      }
+    },
+    "G02": {
+      "EO": {
+        "images": 197,
+        "objects": {
+          "solar_panel": 18248
+        }
+      },
+      "IR": {
+        "images": 197,
+        "objects": {
+          "solar_panel": 15673,
+          "hotspot": 190
+        }
+      }
+    },
+    "G03": {
+      "EO": {
+        "images": 23,
+        "objects": {
+          "solar_panel": 639
+        }
+      },
+      "IR": {
+        "images": 23,
+        "objects": {
+          "solar_panel": 456,
+          "hotspot": 31
+        }
+      }
+    },
+    "G04": {
+      "EO": {
+        "images": 305,
+        "objects": {
+          "crack": 310,
+          "solar_panel": 2058
+        }
+      },
+      "IR": {
+        "images": 305,
+        "objects": {
+          "solar_panel": 2365,
+          "hotspot": 216
+        }
+      }
+    },
+    "G05": {
+      "EO": {
+        "images": 11,
+        "objects": {
+          "solar_panel": 333
+        }
+      },
+      "IR": {
+        "images": 11,
+        "objects": {
+          "solar_panel": 376
+        }
+      }
+    },
+    "G06": {
+      "EO": {
+        "images": 4,
+        "objects": {
+          "solar_panel": 504
+        }
+      },
+      "IR": {
+        "images": 4,
+        "objects": {
+          "solar_panel": 349
+        }
+      }
+    },
+    "G07": {
+      "EO": {
+        "images": 58,
+        "objects": {
+          "solar_panel": 293,
+          "crack": 8
+        }
+      },
+      "IR": {
+        "images": 58,
+        "objects": {
+          "solar_panel": 274
+        }
+      }
+    },
+    "G08": {
+      "EO": {
+        "images": 7,
+        "objects": {
+          "solar_panel": 606
+        }
+      },
+      "IR": {
+        "images": 7,
+        "objects": {
+          "solar_panel": 460
+        }
+      }
+    },
+    "G09": {
+      "EO": {
+        "images": 18,
+        "objects": {
+          "solar_panel": 1620
+        }
+      },
+      "IR": {
+        "images": 18,
+        "objects": {
+          "solar_panel": 1564
+        }
+      }
+    },
+    "G10": {
+      "EO": {
+        "images": 72,
+        "objects": {
+          "solar_panel": 548
+        }
+      },
+      "IR": {
+        "images": 72,
+        "objects": {
+          "solar_panel": 500
+        }
+      }
+    },
+    "G11": {
+      "EO": {
+        "images": 40,
+        "objects": {
+          "solar_panel": 849
+        }
+      },
+      "IR": {
+        "images": 40,
+        "objects": {
+          "solar_panel": 655
+        }
+      }
+    },
+    "G12": {
+      "EO": {
+        "images": 23,
+        "objects": {
+          "solar_panel": 1518
+        }
+      },
+      "IR": {
+        "images": 23,
+        "objects": {
+          "solar_panel": 1518
+        }
+      }
+    }
+  },
+  "mask_iou": {
+    "EO": {
+      "0": {
+        "mean": 0.9704207120866649,
+        "min": 0.8459244214014645,
+        "p05": 0.9111401826888537
+      },
+      "2": {
+        "mean": 0.9899129501987528,
+        "min": 0.9415304418847664,
+        "p05": 0.9677243076262142
+      },
+      "5": {
+        "mean": 0.9951832945787151,
+        "min": 0.9740511302377428,
+        "p05": 0.9846840154250107
+      },
+      "10": {
+        "mean": 0.9955306757014123,
+        "min": 0.9752816669311427,
+        "p05": 0.9856977351851417
+      },
+      "20": {
+        "mean": 0.9955293250213039,
+        "min": 0.9752816669311427,
+        "p05": 0.9857015947986609
+      }
+    },
+    "IR": {
+      "0": {
+        "mean": 0.9674723481104969,
+        "min": 0.8349314411736504,
+        "p05": 0.9001798169918869
+      },
+      "2": {
+        "mean": 0.989781317395117,
+        "min": 0.9565676992370622,
+        "p05": 0.9731329552450759
+      },
+      "5": {
+        "mean": 0.993718279607953,
+        "min": 0.9716279775451373,
+        "p05": 0.9880485716794707
+      },
+      "10": {
+        "mean": 0.9933317162147847,
+        "min": 0.9589123780233678,
+        "p05": 0.9868184688869936
+      },
+      "20": {
+        "mean": 0.9919240352468083,
+        "min": 0.9266439599710657,
+        "p05": 0.9828529998843318
+      }
+    }
+  },
+  "color": {
+    "train_EO": {
+      "images": 1046,
+      "colorful_images": 1046,
+      "rule": "channel range >10 on >10% foreground"
+    },
+    "test_EO": {
+      "images": 696,
+      "colorful_images": 686,
+      "rule": "channel range >10 on >10% foreground"
+    },
+    "train_IR": {
+      "images": 1046,
+      "colorful_images": 0,
+      "rule": "channel range >10 on >10% foreground"
+    },
+    "test_IR": {
+      "images": 696,
+      "colorful_images": 200,
+      "rule": "channel range >10 on >10% foreground"
+    }
+  },
+  "point_counts": {
+    "EO": {
+      "4": 29647,
+      "5": 224,
+      "3": 18,
+      "6": 15,
+      "7": 1
+    },
+    "IR": {
+      "4": 26492,
+      "5": 187,
+      "6": 13,
+      "3": 6,
+      "7": 1,
+      "8": 2
+    }
+  },
+  "reason_stats": {
+    "EO": {
+      "unique": 49,
+      "length_min": 16,
+      "length_max": 26
+    },
+    "IR": {
+      "unique": 80,
+      "length_min": 24,
+      "length_max": 39
+    }
+  },
+  "instances_per_image": {
+    "EO": {
+      "min": 2.0,
+      "median": 10.0,
+      "max": 128.0
+    },
+    "IR": {
+      "min": 2.0,
+      "median": 9.0,
+      "max": 98.0
+    }
+  },
+  "dimensions": {
+    "EO": [
+      [
+        1080,
+        1920
+      ]
+    ],
+    "IR": [
+      [
+        512,
+        640
+      ]
+    ]
+  },
+  "seconds": 56.76663410011679,
+  "repaired_multipart": {
+    "EO": 0,
+    "IR": 1
+  }
+}

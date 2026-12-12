@@ -1,0 +1,70 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp48-baseline-union",
+  "revision": 2,
+  "title": "Add official tutorial baseline (PRB-FPN) hotspot/crack detections onto a15 module geometry",
+  "status": "running",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-20T12:00:00+08:00",
+  "hypothesis": "The official baseline detector, trained on competition labels, finds anomalies our PV-HSD-based detectors miss (400 of its 612 hotspots and 30 of 52 cracks fall on modules a15 calls solar_panel; our detector scores them ~0).",
+  "deliverables": [
+    "scripts/wp48_baseline_union.py",
+    "collaboration/tasks/linick-wp48-baseline-union.json"
+  ],
+  "validation": {
+    "dataset_version": "9_30_test_set (no labels; public LB per-class scores are the readout)",
+    "split_sha256": null,
+    "evaluator_version": "public LB"
+  },
+  "budget": {
+    "max_gpu_hours": 0.2,
+    "max_runs": 2
+  },
+  "experiments": [],
+  "results": {
+    "baseline_test_dets_conf25": {
+      "hotspot": 612,
+      "crack": 52
+    },
+    "overlap_with_a15": {
+      "hotspot_same": 204,
+      "hotspot_on_a15_panel": 400,
+      "crack_same": 21,
+      "crack_on_a15_panel": 30
+    },
+    "files": {
+      "o1": "a15 + baseline >=.25 (+400 hot, +30 crack)",
+      "o2": "a15 + baseline >=.10 (+543 hot, +38 crack)",
+      "c1": "a15 + baseline crack >=.25, a15 cracks not confirmed by baseline -> panel (51 cracks)",
+      "c2": "a15 + baseline crack >=.25 (102 cracks)",
+      "c3": "c1 at .10 (59 cracks)"
+    },
+    "official_baseline_LB": 0.6523,
+    "LB": {
+      "o1": {
+        "total": 0.6849624,
+        "crack": 0.36493,
+        "hotspot": 0.36121,
+        "solar_panel": 0.92368,
+        "text": 1.0
+      },
+      "a15": {
+        "total": 0.661382,
+        "crack": 0.209,
+        "hotspot": 0.412,
+        "solar_panel": 0.928
+      }
+    }
+  },
+  "handoff": {
+    "summary": "o1 LB .6850 (+.024 over a15): baseline cracks lift crack TIoU .209->.365, baseline hotspots cut hotspot .412->.361. Crack-only variants c1/c2/c3 prepared (--drop-unconfirmed added).",
+    "next_action": "Upload c1 and c2 (attribution of dropping unconfirmed a15 cracks), then c3.",
+    "blockers": [
+      "needs user upload"
+    ],
+    "evidence": [
+      "collaboration/tasks/linick-wp48-baseline-union.json"
+    ]
+  }
+}

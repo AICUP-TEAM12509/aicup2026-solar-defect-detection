@@ -1,0 +1,76 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp29-audit-pvhsd",
+  "revision": 3,
+  "title": "Audit same-camera PV-HSD module validation, masked detector and mean-score candidate",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-19T02:10:00+08:00",
+  "hypothesis": "The masked/full-detector mean candidate is reproducible without split leakage, coordinate/resize or module-order errors; relative boundary-distance statistics can quantify, but not label, possible mask-edge false positives.",
+  "deliverables": [
+    "Reproduce mean02 candidate SHA and official checker on new filenames",
+    "Verify actual full/masked training lists and weights train_args against WP27 held-out600; sequence and image separation",
+    "Five fixed PV-HSD validation overlays and programmatic normalized-box/module label checks",
+    "Audit all native image sizes and resize policy; unify confirmed divergent paths and quantify impact",
+    "Harden mean-score shape, geometry and finite-value checks; preserve colour/small/EO/grey exclusions",
+    "Fixed mean>=.2 boundary-distance distributions on test colour modules and PV-HSD, including PV positive/negative strata",
+    "Regression tests, audit report, result record and review handoff; no upload"
+  ],
+  "validation": {
+    "dataset_version": null,
+    "split_sha256": null,
+    "evaluator_version": "PV-HSD-hotspot-centre-in-inner90-module;official-format-check-for-candidate"
+  },
+  "budget": {
+    "max_gpu_hours": 1,
+    "max_runs": 4
+  },
+  "experiments": [],
+  "audit": {
+    "reproduction": {
+      "status": "completed",
+      "note": "Codex reproduced cand-wp28-z6-mean02-splitir from WP22 cache: sha eb550c33 identical, 1111 hotspot / 57 crack, checker pass."
+    },
+    "leakage": {
+      "status": "completed",
+      "note": "Masked val 571 frames cover the same 182 held-out sequences as WP27 val600; WP27 frames never in a training list. They did select best.pt; Claude re-evaluated last.pt: AP y11s best .914 / last .915, masked best .915 / last .912 -> selection bias negligible."
+    },
+    "labels": {
+      "status": "partial",
+      "note": "Programmatic conversion unified; the five overlay images were not produced (Codex out of credits 14:42)."
+    },
+    "resize": {
+      "status": "completed",
+      "note": "All 600 WP27 val frames are 640x512; the two 4000x3000 frames are train-only and excluded by the mask builder. WP27/WP28 now share one size/label conversion (Codex 8d57b0c); WP27 rerun reproduces every number."
+    },
+    "mean_and_exclusions": {
+      "status": "completed",
+      "note": "mean_score_records validates det/count length, finiteness and geometry fingerprints (no silent zip truncation); tests/test_detector_fusion.py 17 pass. Gate still colour-only, non-small."
+    },
+    "boundary_artifacts": {
+      "status": "not_done",
+      "note": "Box-to-edge distance statistics not run (detector boxes are not stored by wp25_det_scores). Substitute evidence: 24 random new-only test additions viewed, no box on black mask edges."
+    },
+    "regressions": {
+      "status": "completed",
+      "note": "tests/test_detector_fusion.py 17 pass"
+    }
+  },
+  "execution_contract": {
+    "candidate": "Exact existing mean of two per-module maxima, threshold.2, unchanged WP22 cache then IR split then reassemble .1/.1. Preserve representative sentences and existing defaults.",
+    "boundaries": "Fixed descriptive analysis only, not parameter tuning. For each fired mean>=.2 module use each constituent detector's highest-confidence center in inner90, report both individually and the stronger contributor as one-module representative. Distances in pixels and divided by minimum-rectangle short side; quantiles5/25/50/75/95, fractions<=1px,<=2px and relative<=.05/.10/.20.",
+    "slices": "All non-small fired modules and z<6 added modules, PV-HSD labels only for positive/negative strata. No test labels or manual image-dependent decisions.",
+    "compute": "One GPU inference process only, require_idle before load, wait for Ollama without killing. Ultralytics cwd is local weights directory. No retraining planned; CPU-only replay first.",
+    "coordination": "Explicit coordinator local assignment, no push, no deployed-gateway or distributed-lock claim. WP26 already closed by coordinator e2e26c2; its remaining untracked helper is preserved."
+  },
+  "handoff": {
+    "summary": "mean02 candidate reproduced bit-exact; split separation, sizes and mean-record hardening verified; checkpoint-selection bias negligible. Overlays and boundary-distance statistics not done.",
+    "next_action": "None blocking upload; optional boundary statistics if credits return.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/tasks/linick-wp29-audit-pvhsd.json",
+      "configs/experiments/linick-wp29-audit-pvhsd.json"
+    ]
+  }
+}

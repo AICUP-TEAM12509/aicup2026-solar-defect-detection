@@ -1,0 +1,6 @@
+# Copy to official_paths.local.yaml; local overrides are ignored by Git.
+train_base: F:/AICUP/資料集/9_16_train_set
+test_base: F:/AICUP/資料集/9_30_test_set
+supplement: F:/AICUP/資料集/SolarDefectDataset_supplement
+kit: F:/AICUP/資料集/author-kit_1012
+output: F:/AICUP/experiments/official

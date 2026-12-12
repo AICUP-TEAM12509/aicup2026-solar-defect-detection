@@ -1,0 +1,6 @@
+modules 12740 pos 716 sequences 182
+[he   ] AP old 0.727 agc 0.846 | R@FPR1% old 0.624 agc 0.797 | top-gated adds taus [0.15, 0.15, 0.15] n 90 prec 0.74 | fixed .15: n 90 prec 0.74 | F1 A 0.517 -> B 0.566 | top share pos 0.77
+[soft ] AP old 0.718 agc 0.813 | R@FPR1% old 0.634 agc 0.711 | top-gated adds taus [0.15, 0.15, 0.15] n 78 prec 0.77 | fixed .15: n 78 prec 0.77 | F1 A 0.501 -> B 0.555 | top share pos 0.65
+[sharp] AP old 0.589 agc 0.773 | R@FPR1% old 0.501 agc 0.677 | top-gated adds taus [0.15, 0.15, 0.15] n 84 prec 0.80 | fixed .15: n 84 prec 0.80 | F1 A 0.481 -> B 0.526 | top share pos 0.90
+[far  ] AP old 0.731 agc 0.849 | R@FPR1% old 0.654 agc 0.768 | top-gated adds taus [0.15, 0.15, 0.15] n 85 prec 0.71 | fixed .15: n 85 prec 0.71 | F1 A 0.519 -> B 0.561 | top share pos 0.75
+[sub  ] AP old 0.590 agc 0.796 | R@FPR1% old 0.507 agc 0.711 | top-gated adds taus [0.15, 0.15, 0.15] n 105 prec 0.78 | fixed .15: n 105 prec 0.78 | F1 A 0.444 -> B 0.500 | top share pos 0.81

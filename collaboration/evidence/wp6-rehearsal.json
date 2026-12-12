@@ -1,0 +1,610 @@
+{
+  "synthetic_only": true,
+  "root": "D:\\aicup-solar\\runs\\wp6-rehearsal-300",
+  "parameters": {
+    "root": "D:\\aicup-solar\\runs\\wp6-rehearsal-300",
+    "data_root": "D:/aicup-solar",
+    "count": 300,
+    "size": [
+      768,
+      1024
+    ],
+    "ir_size": [
+      384,
+      512
+    ],
+    "instances": 10,
+    "stage": null
+  },
+  "resources": [
+    {
+      "stage": "generate",
+      "seconds": 78.36377379996702,
+      "peak_process_tree_rss_mib": 584.1015625,
+      "sampled_device_used_mib": 1274,
+      "cumulative_disk_bytes": 1302236575,
+      "exit_code": 0
+    },
+    {
+      "stage": "split",
+      "seconds": 3.0226207999512553,
+      "peak_process_tree_rss_mib": 564.53125,
+      "sampled_device_used_mib": 1244,
+      "cumulative_disk_bytes": 1304491868,
+      "exit_code": 0
+    },
+    {
+      "stage": "train",
+      "seconds": 324.3635678999126,
+      "peak_process_tree_rss_mib": 7710.4296875,
+      "sampled_device_used_mib": 3860,
+      "cumulative_disk_bytes": 2731201443,
+      "exit_code": 0
+    },
+    {
+      "stage": "oof",
+      "seconds": 211.75999840022996,
+      "peak_process_tree_rss_mib": 5160.9765625,
+      "sampled_device_used_mib": 2262,
+      "cumulative_disk_bytes": 4998110251,
+      "exit_code": 0
+    },
+    {
+      "stage": "search",
+      "seconds": 415.1889635999687,
+      "peak_process_tree_rss_mib": 3365.8671875,
+      "sampled_device_used_mib": 1673,
+      "cumulative_disk_bytes": 4997844701,
+      "exit_code": 0
+    },
+    {
+      "stage": "baseline",
+      "seconds": 4.279027400072664,
+      "peak_process_tree_rss_mib": 604.9765625,
+      "sampled_device_used_mib": 1665,
+      "cumulative_disk_bytes": 4999987187,
+      "exit_code": 0
+    },
+    {
+      "stage": "vlm",
+      "seconds": 33.61147640040144,
+      "peak_process_tree_rss_mib": 3232.140625,
+      "sampled_device_used_mib": 6277,
+      "cumulative_disk_bytes": 5088052199,
+      "exit_code": 0
+    },
+    {
+      "stage": "export",
+      "seconds": 16.573068200144917,
+      "peak_process_tree_rss_mib": 2310.68359375,
+      "sampled_device_used_mib": 2225,
+      "cumulative_disk_bytes": 5090381770,
+      "exit_code": 0
+    }
+  ],
+  "total_seconds": 1087.1624965006486,
+  "sample_count": 300,
+  "instance_count": 3000,
+  "class_counts": {
+    "synthetic_spot": 2399,
+    "synthetic_ring": 443,
+    "synthetic_pair": 158
+  },
+  "split_counts": {
+    "tuning": 200,
+    "heldout": 100,
+    "heldout-predictions": 100,
+    "text-predictions": 100
+  },
+  "prediction_instances": 1514,
+  "descriptor_json_bytes": 2254054,
+  "embedded_pair_base64_bytes_estimate": 1572864000,
+  "compressed_probability_cache_bytes": 2259350852,
+  "search": {
+    "grid": [
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.4,
+          "min_area": 1,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.030682938559025517
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.4,
+          "min_area": 1,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.03071627189235885
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.4,
+          "min_area": 32,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.03082737455780934
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.4,
+          "min_area": 32,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.030863606441867312
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.5,
+          "min_area": 1,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.008413398692810457
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.5,
+          "min_area": 1,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.008413398692810457
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.5,
+          "min_area": 32,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.008413398692810457
+      },
+      {
+        "parameters": {
+          "conf": 0.001,
+          "mask_threshold": 0.5,
+          "min_area": 32,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.008413398692810457
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.4,
+          "min_area": 1,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.4,
+          "min_area": 1,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.4,
+          "min_area": 32,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.4,
+          "min_area": 32,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.5,
+          "min_area": 1,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.5,
+          "min_area": 1,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.5,
+          "min_area": 32,
+          "simplify_tolerance": 0
+        },
+        "tuning_score": 0.0
+      },
+      {
+        "parameters": {
+          "conf": 0.05,
+          "mask_threshold": 0.5,
+          "min_area": 32,
+          "simplify_tolerance": 2
+        },
+        "tuning_score": 0.0
+      }
+    ],
+    "selected": {
+      "conf": 0.001,
+      "mask_threshold": 0.4,
+      "min_area": 32,
+      "simplify_tolerance": 2
+    },
+    "heldout_score": 0.05973167311046267,
+    "tuning_ids": [
+      "synthetic-000000",
+      "synthetic-000001",
+      "synthetic-000002",
+      "synthetic-000003",
+      "synthetic-000004",
+      "synthetic-000005",
+      "synthetic-000006",
+      "synthetic-000007",
+      "synthetic-000008",
+      "synthetic-000009",
+      "synthetic-000010",
+      "synthetic-000011",
+      "synthetic-000012",
+      "synthetic-000013",
+      "synthetic-000014",
+      "synthetic-000015",
+      "synthetic-000016",
+      "synthetic-000017",
+      "synthetic-000020",
+      "synthetic-000021",
+      "synthetic-000022",
+      "synthetic-000023",
+      "synthetic-000024",
+      "synthetic-000025",
+      "synthetic-000026",
+      "synthetic-000027",
+      "synthetic-000028",
+      "synthetic-000029",
+      "synthetic-000036",
+      "synthetic-000037",
+      "synthetic-000040",
+      "synthetic-000041",
+      "synthetic-000042",
+      "synthetic-000043",
+      "synthetic-000044",
+      "synthetic-000045",
+      "synthetic-000046",
+      "synthetic-000047",
+      "synthetic-000052",
+      "synthetic-000053",
+      "synthetic-000054",
+      "synthetic-000055",
+      "synthetic-000058",
+      "synthetic-000059",
+      "synthetic-000064",
+      "synthetic-000065",
+      "synthetic-000066",
+      "synthetic-000067",
+      "synthetic-000068",
+      "synthetic-000069",
+      "synthetic-000070",
+      "synthetic-000071",
+      "synthetic-000074",
+      "synthetic-000075",
+      "synthetic-000076",
+      "synthetic-000077",
+      "synthetic-000078",
+      "synthetic-000079",
+      "synthetic-000082",
+      "synthetic-000083",
+      "synthetic-000084",
+      "synthetic-000085",
+      "synthetic-000086",
+      "synthetic-000087",
+      "synthetic-000088",
+      "synthetic-000089",
+      "synthetic-000090",
+      "synthetic-000091",
+      "synthetic-000098",
+      "synthetic-000099",
+      "synthetic-000100",
+      "synthetic-000101",
+      "synthetic-000104",
+      "synthetic-000105",
+      "synthetic-000108",
+      "synthetic-000109",
+      "synthetic-000110",
+      "synthetic-000111",
+      "synthetic-000112",
+      "synthetic-000113",
+      "synthetic-000116",
+      "synthetic-000117",
+      "synthetic-000118",
+      "synthetic-000119",
+      "synthetic-000120",
+      "synthetic-000121",
+      "synthetic-000122",
+      "synthetic-000123",
+      "synthetic-000126",
+      "synthetic-000127",
+      "synthetic-000128",
+      "synthetic-000129",
+      "synthetic-000130",
+      "synthetic-000131",
+      "synthetic-000134",
+      "synthetic-000135",
+      "synthetic-000140",
+      "synthetic-000141",
+      "synthetic-000142",
+      "synthetic-000143",
+      "synthetic-000146",
+      "synthetic-000147",
+      "synthetic-000148",
+      "synthetic-000149",
+      "synthetic-000150",
+      "synthetic-000151",
+      "synthetic-000152",
+      "synthetic-000153",
+      "synthetic-000156",
+      "synthetic-000157",
+      "synthetic-000158",
+      "synthetic-000159",
+      "synthetic-000160",
+      "synthetic-000161",
+      "synthetic-000162",
+      "synthetic-000163",
+      "synthetic-000176",
+      "synthetic-000177",
+      "synthetic-000178",
+      "synthetic-000179",
+      "synthetic-000180",
+      "synthetic-000181",
+      "synthetic-000182",
+      "synthetic-000183",
+      "synthetic-000184",
+      "synthetic-000185",
+      "synthetic-000186",
+      "synthetic-000187",
+      "synthetic-000194",
+      "synthetic-000195",
+      "synthetic-000196",
+      "synthetic-000197",
+      "synthetic-000200",
+      "synthetic-000201",
+      "synthetic-000202",
+      "synthetic-000203",
+      "synthetic-000204",
+      "synthetic-000205",
+      "synthetic-000206",
+      "synthetic-000207",
+      "synthetic-000212",
+      "synthetic-000213",
+      "synthetic-000216",
+      "synthetic-000217",
+      "synthetic-000220",
+      "synthetic-000221",
+      "synthetic-000224",
+      "synthetic-000225",
+      "synthetic-000226",
+      "synthetic-000227",
+      "synthetic-000228",
+      "synthetic-000229",
+      "synthetic-000230",
+      "synthetic-000231",
+      "synthetic-000232",
+      "synthetic-000233",
+      "synthetic-000234",
+      "synthetic-000235",
+      "synthetic-000236",
+      "synthetic-000237",
+      "synthetic-000238",
+      "synthetic-000239",
+      "synthetic-000240",
+      "synthetic-000241",
+      "synthetic-000244",
+      "synthetic-000245",
+      "synthetic-000254",
+      "synthetic-000255",
+      "synthetic-000256",
+      "synthetic-000257",
+      "synthetic-000258",
+      "synthetic-000259",
+      "synthetic-000260",
+      "synthetic-000261",
+      "synthetic-000262",
+      "synthetic-000263",
+      "synthetic-000264",
+      "synthetic-000265",
+      "synthetic-000266",
+      "synthetic-000267",
+      "synthetic-000268",
+      "synthetic-000269",
+      "synthetic-000274",
+      "synthetic-000275",
+      "synthetic-000276",
+      "synthetic-000277",
+      "synthetic-000278",
+      "synthetic-000279",
+      "synthetic-000280",
+      "synthetic-000281",
+      "synthetic-000282",
+      "synthetic-000283",
+      "synthetic-000290",
+      "synthetic-000291",
+      "synthetic-000294",
+      "synthetic-000295",
+      "synthetic-000296",
+      "synthetic-000297",
+      "synthetic-000298",
+      "synthetic-000299"
+    ],
+    "report_ids": [
+      "synthetic-000018",
+      "synthetic-000019",
+      "synthetic-000030",
+      "synthetic-000031",
+      "synthetic-000032",
+      "synthetic-000033",
+      "synthetic-000034",
+      "synthetic-000035",
+      "synthetic-000038",
+      "synthetic-000039",
+      "synthetic-000048",
+      "synthetic-000049",
+      "synthetic-000050",
+      "synthetic-000051",
+      "synthetic-000056",
+      "synthetic-000057",
+      "synthetic-000060",
+      "synthetic-000061",
+      "synthetic-000062",
+      "synthetic-000063",
+      "synthetic-000072",
+      "synthetic-000073",
+      "synthetic-000080",
+      "synthetic-000081",
+      "synthetic-000092",
+      "synthetic-000093",
+      "synthetic-000094",
+      "synthetic-000095",
+      "synthetic-000096",
+      "synthetic-000097",
+      "synthetic-000102",
+      "synthetic-000103",
+      "synthetic-000106",
+      "synthetic-000107",
+      "synthetic-000114",
+      "synthetic-000115",
+      "synthetic-000124",
+      "synthetic-000125",
+      "synthetic-000132",
+      "synthetic-000133",
+      "synthetic-000136",
+      "synthetic-000137",
+      "synthetic-000138",
+      "synthetic-000139",
+      "synthetic-000144",
+      "synthetic-000145",
+      "synthetic-000154",
+      "synthetic-000155",
+      "synthetic-000164",
+      "synthetic-000165",
+      "synthetic-000166",
+      "synthetic-000167",
+      "synthetic-000168",
+      "synthetic-000169",
+      "synthetic-000170",
+      "synthetic-000171",
+      "synthetic-000172",
+      "synthetic-000173",
+      "synthetic-000174",
+      "synthetic-000175",
+      "synthetic-000188",
+      "synthetic-000189",
+      "synthetic-000190",
+      "synthetic-000191",
+      "synthetic-000192",
+      "synthetic-000193",
+      "synthetic-000198",
+      "synthetic-000199",
+      "synthetic-000208",
+      "synthetic-000209",
+      "synthetic-000210",
+      "synthetic-000211",
+      "synthetic-000214",
+      "synthetic-000215",
+      "synthetic-000218",
+      "synthetic-000219",
+      "synthetic-000222",
+      "synthetic-000223",
+      "synthetic-000242",
+      "synthetic-000243",
+      "synthetic-000246",
+      "synthetic-000247",
+      "synthetic-000248",
+      "synthetic-000249",
+      "synthetic-000250",
+      "synthetic-000251",
+      "synthetic-000252",
+      "synthetic-000253",
+      "synthetic-000270",
+      "synthetic-000271",
+      "synthetic-000272",
+      "synthetic-000273",
+      "synthetic-000284",
+      "synthetic-000285",
+      "synthetic-000286",
+      "synthetic-000287",
+      "synthetic-000288",
+      "synthetic-000289",
+      "synthetic-000292",
+      "synthetic-000293"
+    ]
+  },
+  "training": [
+    {
+      "weights": "D:\\aicup-solar\\runs\\wp6-rehearsal-300\\training-0\\train\\weights\\best.pt",
+      "seconds": 98.0575636997819,
+      "amp_enabled": true,
+      "ema_updates": 1,
+      "native_mosaic_end": 0.5
+    },
+    {
+      "weights": "D:\\aicup-solar\\runs\\wp6-rehearsal-300\\training-1\\train\\weights\\best.pt",
+      "seconds": 92.18648870009929,
+      "amp_enabled": true,
+      "ema_updates": 1,
+      "native_mosaic_end": 0.5
+    },
+    {
+      "weights": "D:\\aicup-solar\\runs\\wp6-rehearsal-300\\training-outer\\train\\weights\\best.pt",
+      "seconds": 129.14093790017068,
+      "amp_enabled": true,
+      "ema_updates": 3,
+      "native_mosaic_end": 0.5
+    }
+  ],
+  "vlm_train": {
+    "load_seconds": 2.8301888001151383,
+    "training_seconds": 3.233659700024873,
+    "peak_allocated_mib": 3525.44384765625,
+    "peak_reserved_mib": 4164.0,
+    "optimizer_steps": 2,
+    "eligible_instances": 4
+  },
+  "general": {
+    "windows": {
+      "passed": 124,
+      "deselected": 13,
+      "seconds": 18.89
+    },
+    "311": {
+      "passed": 124,
+      "deselected": 13,
+      "seconds": 134.88
+    },
+    "313": {
+      "passed": 124,
+      "deselected": 13,
+      "seconds": 131.73
+    }
+  }
+}

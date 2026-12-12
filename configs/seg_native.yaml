@@ -1,0 +1,39 @@
+# Synthetic wiring only. Class IDs are learned from training data, not official.
+inputs:
+  - name: rgb
+    channels: [0, 1, 2]
+    scaling: {method: identity_uint8}
+  - name: ir
+    channels: [0]
+    scaling: {method: fixed_range, range: [0, 65535]}
+topology_policy: native_masks # Exact native-grid masks; custom trainer reads NPZ.
+model: D:/aicup-solar/yolo11n-seg.pt
+output: D:/aicup-solar/runs/wp4-native
+ledger: D:/aicup-solar/runs/wp3-ledger.jsonl
+split: {n_splits: 3, seed: 42, fold: 0}
+training:
+  epochs: 1
+  imgsz: 128
+  batch: 2
+  workers: 0
+  device: 0
+  seed: 42
+  deterministic: true
+  amp: true
+  plots: false
+  hsv_h: 0
+  hsv_s: 0
+  hsv_v: 0
+  mosaic: 0
+  fliplr: 0
+  flipud: 0
+  scale: 0
+  translate: 0
+prediction:
+  imgsz: 128
+  device: 0
+  conf: 0.001
+  iou: 0.7
+  max_det: 5
+  simplify_tolerance: 0
+  min_area: 1

@@ -1,0 +1,43 @@
+{
+  "queried_at": "2026-11-15T22:14:51.552172+00:00",
+  "python": "3.11.18",
+  "executable": "C:\\Anaconda\\envs\\aicup-solar\\python.exe",
+  "prefix": "C:\\Anaconda\\envs\\aicup-solar",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "colab_release_tag": null,
+  "packages": {
+    "torch": "2.15.0+cu132",
+    "torchvision": "0.29.2+cu132",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.50.2",
+    "numpy": "2.4.6"
+  },
+  "nvidia_smi": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5070 Ti, 596.49, 16303 MiB",
+    "stderr": ""
+  },
+  "nvcc": {
+    "returncode": 0,
+    "stdout": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Jan_15_19:38:46_Pacific_Standard_Time_2025\nCuda compilation tools, release 12.8, V12.8.61\nBuild cuda_12.8.r12.8/compiler.35404655_0",
+    "stderr": ""
+  },
+  "torch_cuda_runtime": "13.2",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_architectures": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "bf16_supported": true,
+  "bf16_native_supported": true
+}

@@ -1,0 +1,52 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp51-crack-yolo",
+  "revision": 1,
+  "title": "Second whole-image crack detector (YOLO11m, all training EO) to ensemble with the official PRB-FPN",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-20T23:30:00+08:00",
+  "hypothesis": "A detector of a different family trained on all training EO frames adds confident crack modules the official PRB-FPN misses on test.",
+  "deliverables": [
+    "scripts/wp51_crack_yolo.py",
+    "collaboration/tasks/linick-wp51-crack-yolo.json"
+  ],
+  "validation": {
+    "dataset_version": "9_16_train_set EO (all 1046 frames, 352 crack boxes); val = G01/G07 frames, also in train (fit check only)",
+    "split_sha256": null,
+    "evaluator_version": "ultralytics mAP50 (fit check); test agreement with official detector"
+  },
+  "budget": {
+    "max_gpu_hours": 2,
+    "max_runs": 2
+  },
+  "experiments": [],
+  "results": {
+    "y11m_1280_80ep_mosaic": {
+      "fit_mAP50_G01_G07": 0.541,
+      "recall": 0.643,
+      "note": "recall stuck at .19 until mosaic closed"
+    },
+    "y11m_1280_ft60_no_mosaic": {
+      "fit_mAP50_G01_G07_last": 0.676,
+      "range_last30": "0.41-0.73"
+    },
+    "test_agreement_ft": {
+      "yolo_ge_.25": 17,
+      "of_which_official_ge_.25": 16,
+      "yolo_ge_.1": 51,
+      "of_which_in_v1": 18,
+      "official_ge_.25": 52,
+      "official_ge_.25_with_yolo_ge_.25": 16
+    }
+  },
+  "handoff": {
+    "summary": "Negative: YOLO11m does not even fit the rare G01/G07 crack frames it was trained on (mAP50 .54-.68), and on test its confident detections (>=.25, 17) are the same modules the official detector already finds (16). It adds no confident new cracks, so no candidate was built. It independently confirms 16 official cracks.",
+    "next_action": "Stop this direction; rely on official detector + views (v1/t1) pending LB.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/tasks/linick-wp51-crack-yolo.json"
+    ]
+  }
+}

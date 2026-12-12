@@ -1,0 +1,48 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp42-edge-add",
+  "revision": 2,
+  "title": "WP38 e1 LB result and WP42 edge-peak add-back candidates",
+  "status": "running",
+  "owner": "linick",
+  "resource_alias": "linick-cpu",
+  "updated_at": "2026-11-21T12:00:00+08:00",
+  "hypothesis": "e1 (drop 875 colour edge-peak hotspots from a15) scored 0.6195, hotspot .412->.231, so edge-peak predictions are more precise than interior ones; adding the extra a05 hotspots only when their peak is in the edge band should beat a15.",
+  "deliverables": [
+    "scripts/wp42_edge_add.py",
+    "collaboration/tasks/linick-wp42-edge-add.json",
+    "scripts/wp43_panel_dup.py"
+  ],
+  "validation": {
+    "dataset_version": "9_30 test IR inputs (no labels); public LB",
+    "split_sha256": null,
+    "evaluator_version": "public LB"
+  },
+  "budget": {
+    "max_gpu_hours": 0,
+    "max_runs": 2
+  },
+  "experiments": [],
+  "results": {
+    "e1_public_lb": {
+      "total": 0.6195,
+      "hotspot": 0.23132,
+      "a15_hotspot": 0.41183
+    },
+    "x1_added_edge": 569,
+    "x2_added_interior": 376,
+    "x1_public_lb": {
+      "total": 0.6613,
+      "hotspot": 0.41506,
+      "solar_panel": 0.92451
+    }
+  },
+  "handoff": {
+    "summary": "Edge-filter hypothesis rejected by LB; e2/i1 dropped. x1 = a15 + 569 edge-peak extras from a05; x2 = control with 376 interior extras. Only additions, reasons unchanged, so the text rule cannot newly fail. x1 LB 0.6613: hotspot +.003 but panel -.0035 because relabelled modules lose their panel prediction. WP43 keeps a solar_panel copy of every anomaly module (classes scored separately): d1 = x1 + copies, d2 = a05 + copies.",
+    "next_action": "User uploads d1 (then d2); panel should return to >=.93 with hotspot unchanged.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/tasks/linick-wp42-edge-add.json"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp18-g04-crack-cv",
+  "revision": 1,
+  "title": "Within-G04 crack CV, near-duplicate-safe split, and cause-balanced EO sampling",
+  "status": "review",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-17T22:55:00+08:00",
+  "hypothesis": "WP17 showed group OOF cannot measure crack (each cause lives in one group). A within-G04 CV may give a usable signal; sqrt-balancing positives across source groups may help non-G04 crack types on test.",
+  "deliverables": [
+    "scripts/wp18_g04_crack_cv.py (image and phash-cluster splits, optional sqrt group balance, final model)",
+    "scripts/wp18_crack_candidate.py (replace EO probabilities in a cache, rank-mapped so crack counts stay identical)",
+    "Aggregates only; caches/models on D:"
+  ],
+  "validation": {"dataset_version": null, "split_sha256": null, "evaluator_version": null},
+  "budget": {"max_gpu_hours": 2, "max_runs": 12},
+  "experiments": [],
+  "handoff": {
+    "summary": "Image-level G04 folds leak: 60% of G04 EO frames have a <=4-bit phash twin in another fold (1% across groups). Clustering frames at <=8 bits (64 components, largest 61 images) and assigning components to folds balances cracks 95/106/109. Even so the production recipe gets AP .997 / recall 1.0 on held-out G04 (96x160 and 192x320 alike), so G04 conductive cracks are easy and in-domain CV is saturated: it cannot rank crack changes either. sqrt group balancing (positive shares .88/.10/.02 -> .67/.22/.11) keeps G04 AP .997 (gate >=.99 passed). On test (cache-blob6, same 72 cracks via rank mapping) the balanced model keeps 35/72 of the current top-72, but a retrained unbalanced control keeps only 31/72: beyond the top ~20 (stable across all three models, matching the ~90% leaderboard precision) the crack ranking is seed noise. The balanced candidate is therefore not worth an upload slot. About 0.75 GPU h used.",
+    "next_action": "Crack gains need examples of non-G04 crack types (synthetic cracks or external EO crack data) or a different signal; a seed ensemble could at most stabilise ranks 25-72. Candidate cache D:/aicup-solar/runs/wp18/cache-blob6-crackbal.json kept but not reassembled or recommended.",
+    "blockers": [],
+    "evidence": ["scripts/wp18_g04_crack_cv.py", "scripts/wp18_crack_candidate.py", "tests/test_wp18_g04_crack_cv.py"]
+  }
+}

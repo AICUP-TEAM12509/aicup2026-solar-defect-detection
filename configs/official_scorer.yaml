@@ -1,0 +1,13 @@
+model: D:/aicup-solar/weights/bert-base-chinese
+model_id: bert-base-chinese
+revision: 8f23c25b06e129b6c986331a13d8d025a92cf0ea
+num_layers: 8
+lang: zh
+idf: false
+rescale_with_baseline: true
+baseline: bert_score/rescale_baseline/zh/bert-base-chinese.tsv
+bert_score_version: 0.3.13
+transformers_version: 5.23.0
+torch_version: 2.15.0+cu132
+proxy_clusters: [3, 4, 5, 6, 7, 8]
+default_proxy_clusters: 5

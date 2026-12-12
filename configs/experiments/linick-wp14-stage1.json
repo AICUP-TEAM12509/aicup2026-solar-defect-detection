@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp14-stage1",
+ "git_commit": "f0096ddf1157dc9d8351bf90b1839f589e6bbfd6",
+ "task": "ir-relative-cnn-stage1",
+ "dataset_version": "train-manifest-ir-pixels-sha256:d7aa3c32fa5cef6a530ea2b030d508e230f6150ee245147fe17e579c669b5a90",
+ "parameters": {
+  "stage1_seed": 42,
+  "stage2_seeds": [
+   42,
+   142,
+   242
+  ],
+  "inner_seed": 42,
+  "variants": [
+   "baseline",
+   "relative_palette"
+  ],
+  "outer_split": "configs/official_split.yaml",
+  "inner_split": "two remaining fixed group folds; each inner model trains only one of the two folds, predicts the other; all normal groups included; three singleton-fold models reused across outer folds",
+  "epochs": 12,
+  "iters": 300,
+  "batch": 64,
+  "lr": 0.0005,
+  "workers": 4,
+  "size": [
+   96,
+   160
+  ],
+  "margin": 0.25,
+  "arch": "resnet34",
+  "palette_probability": 0.5,
+  "palettes": [
+   "INFERNO",
+   "MAGMA",
+   "HOT",
+   "JET",
+   "GRAY"
+  ],
+  "jpeg_quality_range": [
+   60,
+   95
+  ],
+  "augmentation_scope": "one deterministic full-image recolour/JPEG draw per image per epoch; p=.5, uniform palette and integer quality; recompute all RGB crops and relative maps after encoding; reused offline by all models; standard shared flips and perspective on 5 channels; no post-map gamma/brightness",
+  "relative_channels": "repeat-suppressed top-hat / image peak MAD /8 and canonical symmetric peer-median brightness residual / peer MAD /8; clipped [0,4] and [-4,4], floor3; canonical48x32 embedded within margin crop, context0; new weights0 mean0 std1",
+  "validation_modes": [
+   "gray",
+   "INFERNO",
+   "MAGMA",
+   "HOT"
+  ],
+  "validation_jpeg_quality": 90,
+  "thresholds": [
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   0.95,
+   0.99
+  ],
+  "threshold_objective": "inner official hotspot soft F1 averaged over gray/INFERNO/MAGMA/HOT; single threshold across modes; tie selects larger threshold; independently calibrate baseline and main CNN and their blob8 unions",
+  "controls": [
+   "blob8",
+   "baseline",
+   "baseline_blob8"
+  ],
+  "stage1_gate": "max of relative_palette and relative_palette_blob8 mean recolour F1 must strictly exceed strongest control mean recolour F1; report both variants, do not switch after results",
+  "stage2_gate": "primary fixed-fold recolour mean paired difference >2 sample SD(ddof1) across seeds; source-out mean difference>=0; gray mean difference>=-.02; same fixed method must pass, no per-mode threshold retuning",
+  "source_groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G04"
+  ],
+  "inference": "four-flip mean logits then sigmoid; AMP; fixed existing OOF geometry; no image cap, no speckle, no test tuning",
+  "training_labels": "all original GT module instances, matching WP7 crop labeling; no relabeling",
+  "budget": "serial GPU only; 8h cumulative conservative process wall-time charge including inference; stop before next model if remaining cannot cover observed run cost; active run checked each iteration"
+ },
+ "resources": {
+  "gpus": 1,
+  "timeout_minutes": 480
+ }
+}

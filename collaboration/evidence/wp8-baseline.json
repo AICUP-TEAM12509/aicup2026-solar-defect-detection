@@ -1,0 +1,272 @@
+{
+ "geometry": {
+  "seconds": 443.853883900214,
+  "variants": [
+   {
+    "parameters": {
+     "threshold": 5,
+     "min_area": 16,
+     "seams": false
+    },
+    "score": 0.13767958796276583,
+    "details": {
+     "F1_TIoU": 0.196685,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.590055,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   },
+   {
+    "parameters": {
+     "threshold": 5,
+     "min_area": 16,
+     "seams": true
+    },
+    "score": 0.14538372282783396,
+    "details": {
+     "F1_TIoU": 0.207691,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.623073,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   },
+   {
+    "parameters": {
+     "threshold": 10,
+     "min_area": 16,
+     "seams": true
+    },
+    "score": 0.15031944741068934,
+    "details": {
+     "F1_TIoU": 0.214742,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.644226,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   },
+   {
+    "parameters": {
+     "threshold": 2,
+     "min_area": 16,
+     "seams": true
+    },
+    "score": 0.10074825965632554,
+    "details": {
+     "F1_TIoU": 0.143926,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.431778,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   }
+  ],
+  "folds": [
+   {
+    "fold": 0,
+    "score": 0.1420900014288944,
+    "details": {
+     "F1_TIoU": 0.202986,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.608957,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   },
+   {
+    "fold": 1,
+    "score": 0.12815800645314243,
+    "details": {
+     "F1_TIoU": 0.183083,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.549249,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   },
+   {
+    "fold": 2,
+    "score": 0.15750777787326511,
+    "details": {
+     "F1_TIoU": 0.225011,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.675033,
+     "TIoU_hotspot": 0.0,
+     "TIoU_crack": 0.0
+    }
+   }
+  ]
+ },
+ "retired_learned": {
+  "seconds": 2597.38859899994,
+  "details": {
+   "raw": {
+    "F1_TIoU": 0.077613,
+    "F1_TEXT": 0.0,
+    "TIoU_solar_panel": 0.231267,
+    "TIoU_hotspot": 0.000652,
+    "TIoU_crack": 0.000919
+   },
+   "snapped": {
+    "F1_TIoU": 0.10226,
+    "F1_TEXT": 0.0,
+    "TIoU_solar_panel": 0.305141,
+    "TIoU_hotspot": 0.00093,
+    "TIoU_crack": 0.000709
+   }
+  }
+ },
+ "existing_mainline": {
+  "default": {
+   "thr_eo": 0.5,
+   "thr_ir": 0.5,
+   "score": 0.3446,
+   "F1_TIoU": 0.492275,
+   "F1_TEXT": 0.0,
+   "TIoU_solar_panel": 0.928895,
+   "TIoU_hotspot": 0.479182,
+   "TIoU_crack": 0.068748,
+   "per_class": {
+    "solar_panel": {
+     "recall": 0.9285,
+     "precision": 0.9293,
+     "gt": 55810,
+     "pred": 55865
+    },
+    "hotspot": {
+     "recall": 0.3205,
+     "precision": 0.949,
+     "gt": 444,
+     "pred": 153
+    },
+    "crack": {
+     "recall": 0.0366,
+     "precision": 0.5614,
+     "gt": 352,
+     "pred": 23
+    }
+   },
+   "text_means": {
+    "('crack', 'conductive')": 0.418,
+    "('crack', 'impact')": 0.432,
+    "('crack', 'surface')": null,
+    "('hotspot', 'cell_crack')": null,
+    "('hotspot', 'diode')": null,
+    "('hotspot', 'internal')": 0.984,
+    "('hotspot', 'panel_break')": 0.678
+   },
+   "text_matched": {
+    "('crack', 'conductive')": 5,
+    "('crack', 'impact')": 8,
+    "('crack', 'surface')": 0,
+    "('hotspot', 'cell_crack')": 0,
+    "('hotspot', 'diode')": 0,
+    "('hotspot', 'internal')": 150,
+    "('hotspot', 'panel_break')": 1
+   },
+   "folds": {
+    "0": {
+     "score": 0.2247,
+     "F1_TIoU": 0.320978,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.922833,
+     "TIoU_hotspot": 0.009124,
+     "TIoU_crack": 0.030977
+    },
+    "1": {
+     "score": 0.4244,
+     "F1_TIoU": 0.606235,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.955456,
+     "TIoU_hotspot": 0.86325,
+     "TIoU_crack": 0.0
+    },
+    "2": {
+     "score": 0.621,
+     "F1_TIoU": 0.887108,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.924111,
+     "TIoU_hotspot": 0.744717,
+     "TIoU_crack": 0.992497
+    }
+   }
+  },
+  "oof_selected": {
+   "thr_eo": 0.1,
+   "thr_ir": 0.3,
+   "score": 0.3645,
+   "F1_TIoU": 0.520756,
+   "F1_TEXT": 0.0,
+   "TIoU_solar_panel": 0.928998,
+   "TIoU_hotspot": 0.505,
+   "TIoU_crack": 0.128271,
+   "per_class": {
+    "solar_panel": {
+     "recall": 0.9282,
+     "precision": 0.9298,
+     "gt": 55810,
+     "pred": 55825
+    },
+    "hotspot": {
+     "recall": 0.345,
+     "precision": 0.9417,
+     "gt": 444,
+     "pred": 166
+    },
+    "crack": {
+     "recall": 0.0732,
+     "precision": 0.5165,
+     "gt": 352,
+     "pred": 50
+    }
+   },
+   "text_means": {
+    "('crack', 'conductive')": 0.418,
+    "('crack', 'impact')": 0.432,
+    "('crack', 'surface')": null,
+    "('hotspot', 'cell_crack')": null,
+    "('hotspot', 'diode')": null,
+    "('hotspot', 'internal')": 0.969,
+    "('hotspot', 'panel_break')": 0.678
+   },
+   "text_matched": {
+    "('crack', 'conductive')": 18,
+    "('crack', 'impact')": 8,
+    "('crack', 'surface')": 0,
+    "('hotspot', 'cell_crack')": 0,
+    "('hotspot', 'diode')": 0,
+    "('hotspot', 'internal')": 162,
+    "('hotspot', 'panel_break')": 1
+   },
+   "folds": {
+    "0": {
+     "score": 0.242,
+     "F1_TIoU": 0.345771,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.923208,
+     "TIoU_hotspot": 0.009124,
+     "TIoU_crack": 0.104981
+    },
+    "1": {
+     "score": 0.4125,
+     "F1_TIoU": 0.589236,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.955114,
+     "TIoU_hotspot": 0.812594,
+     "TIoU_crack": 0.0
+    },
+    "2": {
+     "score": 0.6034,
+     "F1_TIoU": 0.862061,
+     "F1_TEXT": 0.0,
+     "TIoU_solar_panel": 0.924245,
+     "TIoU_hotspot": 0.779628,
+     "TIoU_crack": 0.882308
+    }
+   }
+  },
+  "note": "Existing coordinator report; final C text strategy not rerun on full OOF"
+ }
+}

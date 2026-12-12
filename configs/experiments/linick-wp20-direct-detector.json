@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp20-direct-detector",
+ "git_commit": "d21b89b5d0050fe547671a17485fbbc57f02d618",
+ "task": "direct-yolo11s-obb-group-oof",
+ "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+ "parameters": {
+  "model": "yolo11s-obb.pt",
+  "ultralytics": "8.4.214",
+  "classes": {
+   "IR": [
+    "hotspot"
+   ],
+   "EO": [
+    "crack"
+   ]
+  },
+  "auxiliary_panel": false,
+  "negative_images": "all non-anomaly training frames retained with empty labels",
+  "epochs": 30,
+  "imgsz": 1024,
+  "batch": 8,
+  "workers": 4,
+  "seed": 42,
+  "folds": "configs/official_split.yaml",
+  "checkpoint": "fixed final last.pt; no outer-fold best checkpoint selection or early stopping",
+  "primary_confidence": 0.25,
+  "cached_confidence": 0.01,
+  "confidence_sensitivity": [
+   0.05,
+   0.1,
+   0.25,
+   0.5
+  ],
+  "nms_iou": 0.5,
+  "max_det": 300,
+  "gt_conversion": "minimum rotated rectangle of each anomaly; pad per modality derived from maximum training rectangle overhang plus16 so normalized corners remain within image; subtract same constant at prediction, preserve raw OBB corners",
+  "ir_palette_training": "each training image has original plus one deterministic independently recoloured full-image copy, uniform INFERNO/MAGMA/HOT/JET/GRAY, JPEG integer60..95; same group split, 50% augmented dataset; HSV disabled for IR",
+  "validation_colour": "native colour/gray counts reported; no native colour training IR expected, so separately evaluate labelled synthetic INFERNO/MAGMA/HOT JPEG90, geometry unchanged",
+  "baseline": "EO existing fold classifier p>=.1, no speckle; IR same p>=.1 union blob8; literal WP14 current-fold probabilities reused only with matching geometry identity; no cap",
+  "eo_candidate_gate": "fixed primary OOF soft-F1 or AP50 improvement >=.03 over baseline; no threshold selected from held/test images",
+  "test_base": "cand-wp12-blob6; hotspot detector-only A and module-union B; EO only changed if EO OOF gate passes",
+  "reason": "reuse frozen existing representative sentences and cached cause probabilities by best overlap; unmatched defaults panel_break/conductive from same frozen pool, no sentence modification",
+  "gpu_policy": "one training at a time; gpu_guard before model; wait without killing Ollama/llama-server; planned8GPUh, no deployment/upload"
+ },
+ "resources": {
+  "gpus": 1,
+  "timeout_minutes": 480
+ }
+}

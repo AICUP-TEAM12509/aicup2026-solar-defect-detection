@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "name": "linick-wp21-vlm-zero-shot",
+ "git_commit": "cdccddcfab2f7ecb3eadbd0b396033fbef30c641",
+ "task": "local-yes-no-module-scoring",
+ "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+ "parameters": {
+  "model": "official local8B on-load NF4, fallback4B only if capacity fails",
+  "side": 384,
+  "batch": 4,
+  "prompts": "exact two prompts frozen in collaboration/tasks/linick-wp21-vlm-zero-shot.json, SHA checked",
+  "pilot_modules_per_group": 50,
+  "palette": "one deterministic INFERNO/MAGMA/HOT JPEG90 full-image variant, then crop",
+  "threshold": "101 score quantiles maximize official soft F1 on training labels; gate threshold restricted4..8; report calibration optimism",
+  "baseline": "identical GT module/CNN OOF bank rows; IRblob z, EOcurrentCNN; no model training",
+  "fusion": [
+   "VLM only",
+   "mean frozen training CDF ranks",
+   "IRband-gated z4..8"
+  ],
+  "candidate": "highest original training positive-group macro AP beating baseline; cache-blob6 base; unchanged representative sentences; automatic binary decisions and pipeline reassembly; no upload",
+  "prior_gpu_seconds": 0
+ },
+ "resources": {
+  "gpus": 1,
+  "timeout_minutes": 360
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "queried_on": "2026-11-16",
+  "repository": "googlecolab/backend-info",
+  "commit": "55454a94001efbd73beefec3200bc493b5f5f6bb",
+  "commit_date": "2026-11-12T19:42:29Z",
+  "limitation": "Official submitted snapshot; not a live Colab runtime. GPU host driver not exposed by these manifests.",
+  "os-info-gpu.txt": [
+    "Ubuntu 24.04.4 LTS",
+    "Python 3.13.16",
+    "R version 4.6.1 (2026-06-24) -- \"Happy Hop\"",
+    "julia version 1.12.6"
+  ],
+  "pip-freeze.gpu.txt": [
+    "cuda-toolkit==13.0.3.0",
+    "torch==2.14.1+cu130",
+    "torchaudio==2.11.0+cu130",
+    "torchvision==0.29.1+cu130",
+    "triton==3.8.0"
+  ],
+  "apt-list-gpu.txt": [
+    "cuda-command-line-tools-13-0/unknown,now 13.0.3-1 amd64 [installed]",
+    "cuda-compat-13-0/unknown,now 580.126.20-1ubuntu1 amd64 [installed,upgradable to: 580.178.04-1ubuntu1]",
+    "cuda-cudart-13-0/unknown,now 13.0.96-1 amd64 [installed]",
+    "cuda-cudart-dev-13-0/unknown,now 13.0.96-1 amd64 [installed]",
+    "cuda-toolkit-13-0-config-common/unknown,now 13.0.96-1 all [installed]"
+  ]
+}

@@ -1,0 +1,880 @@
+[
+ {
+  "modality": "IR",
+  "tag": "wp10-full-r25-v2",
+  "source_macro": {
+   "ap": 0.6587935810148021,
+   "auc": 0.952266334152079,
+   "recall_at_precision90": 0.2828765462042202
+  },
+  "anonymous70": {
+   "positives": 137,
+   "negatives": 8102,
+   "ap": 0.9945727382658435,
+   "auc": 0.9998171128332736,
+   "recall_at_precision90": 0.9927007299270073,
+   "threshold90": 0.5071158409118652
+  },
+  "anonymous_case": {
+   "case": "anonymous70",
+   "validation": "anonymous70",
+   "modality": "IR",
+   "tag": "wp10-full-r25-v2",
+   "metrics": {
+    "positives": 137,
+    "negatives": 8102,
+    "ap": 0.9945727382658435,
+    "auc": 0.9998171128332736,
+    "recall_at_precision90": 0.9927007299270073,
+    "threshold90": 0.5071158409118652
+   },
+   "ratio": 0.25,
+   "synthetic_only": false,
+   "excluded_unclean_groups": [],
+   "generated": {
+    "identity": {
+     "parameters": {
+      "modality": "IR",
+      "delta": [
+       1.1333333333333333,
+       2.2152046783625736
+      ],
+      "area": [
+       0.015,
+       0.11142147249425204
+      ],
+      "contrast": [
+       44.0,
+       142.0
+      ],
+      "line_width": [
+       1.4324999749660492,
+       2.3874999582767487
+      ],
+      "groups": [
+       "G01",
+       "G02",
+       "G03",
+       "G04",
+       "G05",
+       "G06",
+       "G07",
+       "G08",
+       "G09",
+       "G10",
+       "G11",
+       "G12"
+      ],
+      "calibration_count": 307,
+      "synthetic_only": false,
+      "calibration_source": "training-positive distribution, normal fallback"
+     },
+     "normal_rows_sha256": "85f4d45cd4213bc7d6c3745c98cf882fc152e3f727cd178b943010d9e65052ee",
+     "per_group": 64,
+     "seed": 42,
+     "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+     "modality": "IR",
+     "validation": "anonymous70",
+     "case": "anonymous70"
+    },
+    "groups": [
+     "G01",
+     "G02",
+     "G03",
+     "G04",
+     "G05",
+     "G06",
+     "G07",
+     "G08",
+     "G09",
+     "G10",
+     "G11",
+     "G12"
+    ],
+    "missing_groups": [],
+    "modules": 768,
+    "x_sha256": "5c9e607f005bb903595e7bbf5ab551328f48e7a93db192696794f813d4f197be",
+    "y_sha256": "376968eccb82bc4b8d9056afed1a0c3ecbb179ce4db2aeee4c87208036c975bd"
+   },
+   "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r25-v2-anonymous70-anonymous70.pt",
+   "sha256": "27bf1547a58074accb5a2bac23b794a85218ecd59f693f69cad64f53f101afa3",
+   "seconds": 114.18761590000031
+  },
+  "source_cases": [
+   {
+    "case": "G01",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r25-v2",
+    "metrics": {
+     "positives": 7,
+     "negatives": 2067,
+     "ap": 0.982142857142857,
+     "auc": 0.9999308867233395,
+     "recall_at_precision90": 0.8571428571428571,
+     "threshold90": 0.9982810020446777
+    },
+    "ratio": 0.25,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.1304347826086956,
+        2.269005847953217
+       ],
+       "area": [
+        0.015,
+        0.12847877358490575
+       ],
+       "contrast": [
+        43.0,
+        142.0
+       ],
+       "line_width": [
+        1.4324999749660492,
+        2.3874999582767487
+       ],
+       "groups": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 437,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "146010f0726a166c16395af8c128eda66b5367a86e7337c47d2cdd38000da065",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G01"
+     },
+     "groups": [
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "b86f633b9e411e9718aed27b7188affadf90840d00026982c128b0726c90a4c1",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r25-v2-source-G01.pt",
+    "sha256": "8e9f2e8ae9124b64dab878e0f20f7b4a2b52e3e93c1f7f6ef93d086648562587",
+    "seconds": 113.04346390000046
+   },
+   {
+    "case": "G02",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r25-v2",
+    "metrics": {
+     "positives": 190,
+     "negatives": 15673,
+     "ap": 0.6721190230661672,
+     "auc": 0.9821483140634076,
+     "recall_at_precision90": 0.24210526315789474,
+     "threshold90": 0.8050006031990051
+    },
+    "ratio": 0.25,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.12,
+        4.832307692307693
+       ],
+       "area": [
+        0.015,
+        0.29335200471698114
+       ],
+       "contrast": [
+        111.3,
+        143.0
+       ],
+       "line_width": [
+        1.4324999749660492,
+        2.3874999582767487
+       ],
+       "groups": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 254,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "dcd56d5ac71b53c365d076b6c69cd0c30ca66dfe150fa29e1430afa7c8d67064",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G02"
+     },
+     "groups": [
+      "G01",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "0edae732feead9dc04c5f8044b5a1435f695bf3b6d3d07098fed77b73b5f5742",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r25-v2-source-G02.pt",
+    "sha256": "035fb7d254f76a3f7f11da55605a45ce7456dcac5ae53ddaa415e782065f2248",
+    "seconds": 112.2893778000007
+   },
+   {
+    "case": "G03",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r25-v2",
+    "metrics": {
+     "positives": 31,
+     "negatives": 456,
+     "ap": 0.213496277075535,
+     "auc": 0.8462436332767402,
+     "recall_at_precision90": 0.03225806451612903,
+     "threshold90": 0.9902161359786987
+    },
+    "ratio": 0.25,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.1304347826086956,
+        2.111111111111111
+       ],
+       "area": [
+        0.015,
+        0.07276559017565733
+       ],
+       "contrast": [
+        42.2,
+        142.0
+       ],
+       "line_width": [
+        1.4324999749660492,
+        2.3874999582767487
+       ],
+       "groups": [
+        "G01",
+        "G02",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 413,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "bac7a49deb7b5457760e68922659a9fa446817fcd92004f1972a4462ba91190c",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G03"
+     },
+     "groups": [
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "e095c6e9f0d438ddee10d329b0ed73776bdce14015e95d81e4fa9667caa7937f",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r25-v2-source-G03.pt",
+    "sha256": "b7e3256ae5f1856087936fefdfccc07fbce95d3f8b16c4b34ec396c5ec7c7671",
+    "seconds": 107.93157009999959
+   },
+   {
+    "case": "G04",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r25-v2",
+    "metrics": {
+     "positives": 216,
+     "negatives": 2365,
+     "ap": 0.7674161667746492,
+     "auc": 0.9807425025448282,
+     "recall_at_precision90": 0.0,
+     "threshold90": null
+    },
+    "ratio": 0.25,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.7933333333333334,
+        4.914935064935065
+       ],
+       "area": [
+        0.038175027905804404,
+        0.297059234243794
+       ],
+       "contrast": [
+        39.0,
+        104.20000000000005
+       ],
+       "line_width": [
+        1.909999966621399,
+        2.738600015640259
+       ],
+       "groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 228,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "c9f60de0bbb30f50b5304663bff86b35ea691008b1620ab1b877c5850d1ae809",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G04"
+     },
+     "groups": [
+      "G01",
+      "G02",
+      "G03",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "c716d06aead4b93049d8b7674cf6b0e6778fb20021ba3d4670f504c8e382f65b",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r25-v2-source-G04.pt",
+    "sha256": "47f9c92aea6d9d4902f1c98becd10816b749ae7823e48127f9fc6f61ebb1e7a5",
+    "seconds": 111.42912309999974
+   }
+  ],
+  "ap_gain": -0.031082797147743202,
+  "proxy_ap_drop": 0.0014443414677759447,
+  "eligible": false
+ },
+ {
+  "modality": "IR",
+  "tag": "wp10-full-r50-v2",
+  "source_macro": {
+   "ap": 0.6880562482240761,
+   "auc": 0.9222971063084082,
+   "recall_at_precision90": 0.5572194374825954
+  },
+  "anonymous70": {
+   "positives": 137,
+   "negatives": 8102,
+   "ap": 0.9949223745617473,
+   "auc": 0.9999040518066189,
+   "recall_at_precision90": 0.9927007299270073,
+   "threshold90": 0.6737285852432251
+  },
+  "anonymous_case": {
+   "case": "anonymous70",
+   "validation": "anonymous70",
+   "modality": "IR",
+   "tag": "wp10-full-r50-v2",
+   "metrics": {
+    "positives": 137,
+    "negatives": 8102,
+    "ap": 0.9949223745617473,
+    "auc": 0.9999040518066189,
+    "recall_at_precision90": 0.9927007299270073,
+    "threshold90": 0.6737285852432251
+   },
+   "ratio": 0.5,
+   "synthetic_only": false,
+   "excluded_unclean_groups": [],
+   "generated": {
+    "identity": {
+     "parameters": {
+      "modality": "IR",
+      "delta": [
+       1.1333333333333333,
+       2.2152046783625736
+      ],
+      "area": [
+       0.015,
+       0.11142147249425204
+      ],
+      "contrast": [
+       44.0,
+       142.0
+      ],
+      "line_width": [
+       1.4324999749660492,
+       2.3874999582767487
+      ],
+      "groups": [
+       "G01",
+       "G02",
+       "G03",
+       "G04",
+       "G05",
+       "G06",
+       "G07",
+       "G08",
+       "G09",
+       "G10",
+       "G11",
+       "G12"
+      ],
+      "calibration_count": 307,
+      "synthetic_only": false,
+      "calibration_source": "training-positive distribution, normal fallback"
+     },
+     "normal_rows_sha256": "85f4d45cd4213bc7d6c3745c98cf882fc152e3f727cd178b943010d9e65052ee",
+     "per_group": 64,
+     "seed": 42,
+     "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+     "modality": "IR",
+     "validation": "anonymous70",
+     "case": "anonymous70"
+    },
+    "groups": [
+     "G01",
+     "G02",
+     "G03",
+     "G04",
+     "G05",
+     "G06",
+     "G07",
+     "G08",
+     "G09",
+     "G10",
+     "G11",
+     "G12"
+    ],
+    "missing_groups": [],
+    "modules": 768,
+    "x_sha256": "5c9e607f005bb903595e7bbf5ab551328f48e7a93db192696794f813d4f197be",
+    "y_sha256": "376968eccb82bc4b8d9056afed1a0c3ecbb179ce4db2aeee4c87208036c975bd"
+   },
+   "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r50-v2-anonymous70-anonymous70.pt",
+   "sha256": "4ff803a55250c556bc09f29ae3ec457ef24bee60b052cba9b13c7bbe6b78fb98",
+   "seconds": 114.20207750000009
+  },
+  "source_cases": [
+   {
+    "case": "G01",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r50-v2",
+    "metrics": {
+     "positives": 7,
+     "negatives": 2067,
+     "ap": 0.9682539682539681,
+     "auc": 0.9998617734466791,
+     "recall_at_precision90": 0.8571428571428571,
+     "threshold90": 0.9983627200126648
+    },
+    "ratio": 0.5,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.1304347826086956,
+        2.269005847953217
+       ],
+       "area": [
+        0.015,
+        0.12847877358490575
+       ],
+       "contrast": [
+        43.0,
+        142.0
+       ],
+       "line_width": [
+        1.4324999749660492,
+        2.3874999582767487
+       ],
+       "groups": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 437,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "146010f0726a166c16395af8c128eda66b5367a86e7337c47d2cdd38000da065",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G01"
+     },
+     "groups": [
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "b86f633b9e411e9718aed27b7188affadf90840d00026982c128b0726c90a4c1",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r50-v2-source-G01.pt",
+    "sha256": "71013601bec6ddb2623eb4ea305e2f57a306af4ddf0e7016f54fdf3ce7ca4ffa",
+    "seconds": 112.85579479999979
+   },
+   {
+    "case": "G02",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r50-v2",
+    "metrics": {
+     "positives": 190,
+     "negatives": 15673,
+     "ap": 0.8546968783670081,
+     "auc": 0.9887829220214449,
+     "recall_at_precision90": 0.7421052631578947,
+     "threshold90": 0.8093041777610779
+    },
+    "ratio": 0.5,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.12,
+        4.832307692307693
+       ],
+       "area": [
+        0.015,
+        0.29335200471698114
+       ],
+       "contrast": [
+        111.3,
+        143.0
+       ],
+       "line_width": [
+        1.4324999749660492,
+        2.3874999582767487
+       ],
+       "groups": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 254,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "dcd56d5ac71b53c365d076b6c69cd0c30ca66dfe150fa29e1430afa7c8d67064",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G02"
+     },
+     "groups": [
+      "G01",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "0edae732feead9dc04c5f8044b5a1435f695bf3b6d3d07098fed77b73b5f5742",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r50-v2-source-G02.pt",
+    "sha256": "2f3380a45f6fa309a4fca8aac99fd28937aed628e3560218c209663d8f764b1b",
+    "seconds": 111.25574790000064
+   },
+   {
+    "case": "G03",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r50-v2",
+    "metrics": {
+     "positives": 31,
+     "negatives": 456,
+     "ap": 0.11435810533528322,
+     "auc": 0.7172113752122241,
+     "recall_at_precision90": 0.0,
+     "threshold90": null
+    },
+    "ratio": 0.5,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.1304347826086956,
+        2.111111111111111
+       ],
+       "area": [
+        0.015,
+        0.07276559017565733
+       ],
+       "contrast": [
+        42.2,
+        142.0
+       ],
+       "line_width": [
+        1.4324999749660492,
+        2.3874999582767487
+       ],
+       "groups": [
+        "G01",
+        "G02",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 413,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "bac7a49deb7b5457760e68922659a9fa446817fcd92004f1972a4462ba91190c",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G03"
+     },
+     "groups": [
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "e095c6e9f0d438ddee10d329b0ed73776bdce14015e95d81e4fa9667caa7937f",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r50-v2-source-G03.pt",
+    "sha256": "040987b849173f6b51d12ea628b44b9d59f0c927533ddbf0cb2c1cb829b43ca4",
+    "seconds": 107.24788389999958
+   },
+   {
+    "case": "G04",
+    "validation": "source",
+    "modality": "IR",
+    "tag": "wp10-full-r50-v2",
+    "metrics": {
+     "positives": 216,
+     "negatives": 2365,
+     "ap": 0.8149160409400448,
+     "auc": 0.9833323545532848,
+     "recall_at_precision90": 0.6296296296296297,
+     "threshold90": 0.3370262086391449
+    },
+    "ratio": 0.5,
+    "synthetic_only": false,
+    "excluded_unclean_groups": [],
+    "generated": {
+     "identity": {
+      "parameters": {
+       "modality": "IR",
+       "delta": [
+        1.7933333333333334,
+        4.914935064935065
+       ],
+       "area": [
+        0.038175027905804404,
+        0.297059234243794
+       ],
+       "contrast": [
+        39.0,
+        104.20000000000005
+       ],
+       "line_width": [
+        1.909999966621399,
+        2.738600015640259
+       ],
+       "groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+       ],
+       "calibration_count": 228,
+       "synthetic_only": false,
+       "calibration_source": "training-positive distribution, normal fallback"
+      },
+      "normal_rows_sha256": "c9f60de0bbb30f50b5304663bff86b35ea691008b1620ab1b877c5850d1ae809",
+      "per_group": 64,
+      "seed": 42,
+      "generator_sha256": "7d98b678265a6e2f1929f2f2afb9c2aa7075d3dab5844fd9179cbb81c79dd3aa",
+      "modality": "IR",
+      "validation": "source",
+      "case": "G04"
+     },
+     "groups": [
+      "G01",
+      "G02",
+      "G03",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+     ],
+     "missing_groups": [],
+     "modules": 704,
+     "x_sha256": "c716d06aead4b93049d8b7674cf6b0e6778fb20021ba3d4670f504c8e382f65b",
+     "y_sha256": "76ea7ae36c340146db59201d8fc1374e2f20e7243db1fffe279ba3424335770c"
+    },
+    "checkpoint": "D:\\aicup-solar\\runs\\wp10\\models\\IR-wp10-full-r50-v2-source-G04.pt",
+    "sha256": "99b00bece34c9fff058cc9e76be317f681e78c14979e064f7826cbd37de9a6dc",
+    "seconds": 112.56827379999959
+   }
+  ],
+  "ap_gain": -0.0018201299384692504,
+  "proxy_ap_drop": 0.0010947051718721568,
+  "eligible": false
+ }
+]

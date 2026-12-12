@@ -1,0 +1,35 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp16-external-ir",
+  "revision": 2,
+  "title": "IR anomaly classifier co-trained with external InfraredSolarModules (MIT)",
+  "status": "done",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-17T15:30:00+00:00",
+  "hypothesis": "Test IR hotspot F1 (.258) is far below validation (.66); 20k external field IR module crops from other sites may make the IR CNN less site-specific. External data is allowed (docs/COMPETITION.md line 31) and must be listed in the final report: InfraredSolarModules, Raptor Maps, MIT, IR anomaly classifier pre/co-training.",
+  "deliverables": [
+    "scripts/wp16_external_ir.py using the WP14 stage-1 protocol and reusing the saved WP14 baseline predictions as control",
+    "Aggregate summary on D: (no external images or crops in Git)",
+    "Candidate only if the pre-declared gate passes; no upload by agent"
+  ],
+  "validation": {
+    "dataset_version": null,
+    "split_sha256": null,
+    "evaluator_version": null
+  },
+  "budget": {
+    "max_gpu_hours": 2,
+    "max_runs": 6
+  },
+  "experiments": [],
+  "handoff": {
+    "summary": "Gate (one seed, fixed before running): ext CNN recolour-mean F1 >= baseline CNN + .05, and ext+blob8 >= .6755 - .005. FAILED. 6 models, ~0.17 GPU h, 50% external share (16274 modules, 6274 positive). Recolour mean / gray soft-IoU hotspot F1: baseline .4550/.5079, ext .3924/.4591 (worse), baseline+blob8 and ext+blob8 both .6755/.6627 (identical: the CNN adds no recall beyond blob8 either way). External 40x24 RaptorMaps crops shift the CNN away from our domain without adding complementary hits.",
+    "next_action": "Do not use external co-training. No candidate built. Hotspot test gap still awaits the blob6 / greyonly leaderboard probes.",
+    "blockers": [],
+    "evidence": [
+      "scripts/wp16_external_ir.py",
+      "tests/test_wp16_external_ir.py"
+    ]
+  }
+}

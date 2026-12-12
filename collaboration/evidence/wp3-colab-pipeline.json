@@ -1,0 +1,361 @@
+{
+  "scope": "WSL Ubuntu22.04 / Python3.13.18 / torch2.14.1+cu130 / RTX5070Ti; NOT actual Colab",
+  "purpose": "Synthetic wiring only, no quality or official format claims",
+  "pytest_integration": {
+    "passed": 3,
+    "seconds": 564.67
+  },
+  "text": {
+    "output": "/mnt/d/aicup-solar/runs/wp3-text-smoke-2B-1794780019339166719",
+    "seconds": 470.3282096181065,
+    "inference": {
+      "source": {
+        "model": "Qwen/Qwen3-VL-2B-Instruct",
+        "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+        "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+      },
+      "load_seconds": 131.7388088805601,
+      "allocator_budget_mib": 14497.0,
+      "linear4bit_count": 196,
+      "vision_linear4bit_count": 0,
+      "cpu_offload": false,
+      "calls": [
+        {
+          "sample_id": "synthetic-0000",
+          "instance": 0,
+          "seconds": 3.3690726719796658,
+          "input_tokens": 144,
+          "generated_tokens": 48
+        },
+        {
+          "sample_id": "synthetic-0000",
+          "instance": 1,
+          "seconds": 1.3727603498846292,
+          "input_tokens": 144,
+          "generated_tokens": 48
+        },
+        {
+          "sample_id": "synthetic-0000",
+          "instance": 2,
+          "seconds": 1.1400876138359308,
+          "input_tokens": 124,
+          "generated_tokens": 39
+        }
+      ],
+      "inference_seconds": 5.882724998053163,
+      "instances": 3,
+      "peak_allocated_mib": 2153.19482421875
+    },
+    "training": {
+      "source": {
+        "model": "Qwen/Qwen3-VL-2B-Instruct",
+        "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+        "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+      },
+      "load_seconds": 186.63864499982446,
+      "allocator_budget_mib": 14497.0,
+      "linear4bit_count": 196,
+      "vision_linear4bit_count": 0,
+      "cpu_offload": false,
+      "eligible_instances": 12,
+      "skipped_instances": 0,
+      "synthetic": true,
+      "microsteps": [
+        {
+          "loss": 5.1545820236206055,
+          "sample_id": "synthetic-0008",
+          "labeled_tokens": 13,
+          "input_tokens": 135
+        },
+        {
+          "loss": 4.9743733406066895,
+          "sample_id": "synthetic-0010",
+          "labeled_tokens": 13,
+          "input_tokens": 135
+        },
+        {
+          "loss": 4.8998613357543945,
+          "sample_id": "synthetic-0004",
+          "labeled_tokens": 13,
+          "input_tokens": 149
+        },
+        {
+          "loss": 4.8495402336120605,
+          "sample_id": "synthetic-0009",
+          "labeled_tokens": 13,
+          "input_tokens": 135
+        }
+      ],
+      "training_seconds": 3.394218672066927,
+      "peak_allocated_mib": 3595.82568359375,
+      "peak_reserved_mib": 4150.0,
+      "batch": 1,
+      "accumulation": 2,
+      "optimizer_steps": 2,
+      "checkpoint": "non-reentrant",
+      "adapter_changed": true
+    },
+    "placeholder_score": {
+      "localization": 1.0,
+      "text": 0.0,
+      "total": 0.5
+    }
+  },
+  "segmentation": {
+    "weights": "/mnt/d/aicup-solar/runs/wp3-seg-1794779953593558347/train/weights/best.pt",
+    "seconds": 61.57570788310841,
+    "placeholder_score": {
+      "scoring_name": "placeholder_synthetic_wiring",
+      "is_placeholder": true,
+      "overall": {
+        "localization": 0.0,
+        "text": 0.0,
+        "total": 0.0
+      },
+      "samples": [
+        {
+          "sample_id": "synthetic-0000",
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "gt_count": 3,
+          "pred_count": 5,
+          "matches": [],
+          "unmatched_gt": [
+            0,
+            1,
+            2
+          ],
+          "unmatched_pred": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "cross_label_matches": []
+        },
+        {
+          "sample_id": "synthetic-0001",
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "gt_count": 2,
+          "pred_count": 5,
+          "matches": [],
+          "unmatched_gt": [
+            0,
+            1
+          ],
+          "unmatched_pred": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "cross_label_matches": []
+        },
+        {
+          "sample_id": "synthetic-0002",
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "gt_count": 3,
+          "pred_count": 5,
+          "matches": [],
+          "unmatched_gt": [
+            0,
+            1,
+            2
+          ],
+          "unmatched_pred": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "cross_label_matches": []
+        },
+        {
+          "sample_id": "synthetic-0003",
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "gt_count": 2,
+          "pred_count": 5,
+          "matches": [],
+          "unmatched_gt": [
+            0,
+            1
+          ],
+          "unmatched_pred": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "cross_label_matches": []
+        }
+      ],
+      "classes": [
+        {
+          "label": "synthetic_pair",
+          "gt_count": 5,
+          "pred_count": 13,
+          "matched_count": 0,
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "samples": [
+            {
+              "sample_id": "synthetic-0000",
+              "gt_count": 3,
+              "pred_count": 3,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            },
+            {
+              "sample_id": "synthetic-0001",
+              "gt_count": 1,
+              "pred_count": 3,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            },
+            {
+              "sample_id": "synthetic-0002",
+              "gt_count": 1,
+              "pred_count": 4,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            },
+            {
+              "sample_id": "synthetic-0003",
+              "gt_count": 0,
+              "pred_count": 3,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "label": "synthetic_ring",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matched_count": 0,
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "samples": [
+            {
+              "sample_id": "synthetic-0002",
+              "gt_count": 1,
+              "pred_count": 0,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "label": "synthetic_spot",
+          "gt_count": 4,
+          "pred_count": 7,
+          "matched_count": 0,
+          "metrics": {
+            "localization": 0.0,
+            "text": 0.0,
+            "total": 0.0
+          },
+          "samples": [
+            {
+              "sample_id": "synthetic-0000",
+              "gt_count": 0,
+              "pred_count": 2,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            },
+            {
+              "sample_id": "synthetic-0001",
+              "gt_count": 1,
+              "pred_count": 2,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            },
+            {
+              "sample_id": "synthetic-0002",
+              "gt_count": 1,
+              "pred_count": 1,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            },
+            {
+              "sample_id": "synthetic-0003",
+              "gt_count": 2,
+              "pred_count": 2,
+              "matched_count": 0,
+              "metrics": {
+                "localization": 0.0,
+                "text": 0.0,
+                "total": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "predictions": 20
+  },
+  "windows_rgb_only": {
+    "training_seconds": 9.871494599618018,
+    "rgb_png_exact_roundtrip_count": 12,
+    "model_stem_channels": 3,
+    "validation_predictions": 20,
+    "placeholder_score": 0
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "purpose": "Synthetic wiring only; no official data or quality claims",
+  "text": {
+    "2B": {
+      "output": "D:\\aicup-solar\\runs\\wp3-text-smoke-2B-1794777090975608500",
+      "seconds": 31.29965559998527,
+      "inference": {
+        "source": {
+          "model": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+        },
+        "load_seconds": 2.859760500025004,
+        "allocator_budget_mib": 14525.0,
+        "linear4bit_count": 196,
+        "vision_linear4bit_count": 0,
+        "cpu_offload": false,
+        "calls": [
+          {
+            "sample_id": "synthetic-0000",
+            "instance": 0,
+            "seconds": 2.4688188997097313,
+            "input_tokens": 144,
+            "generated_tokens": 48
+          },
+          {
+            "sample_id": "synthetic-0000",
+            "instance": 1,
+            "seconds": 1.9546027998439968,
+            "input_tokens": 144,
+            "generated_tokens": 48
+          },
+          {
+            "sample_id": "synthetic-0000",
+            "instance": 2,
+            "seconds": 1.6098969001322985,
+            "input_tokens": 124,
+            "generated_tokens": 39
+          }
+        ],
+        "inference_seconds": 6.033849900122732,
+        "instances": 3,
+        "peak_allocated_mib": 2153.19482421875
+      },
+      "training": {
+        "source": {
+          "model": "Qwen/Qwen3-VL-2B-Instruct",
+          "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+        },
+        "load_seconds": 3.512541299685836,
+        "allocator_budget_mib": 14525.0,
+        "linear4bit_count": 196,
+        "vision_linear4bit_count": 0,
+        "cpu_offload": false,
+        "eligible_instances": 12,
+        "skipped_instances": 0,
+        "synthetic": true,
+        "microsteps": [
+          {
+            "loss": 5.166102886199951,
+            "sample_id": "synthetic-0008",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          },
+          {
+            "loss": 4.984374523162842,
+            "sample_id": "synthetic-0010",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          },
+          {
+            "loss": 4.926023006439209,
+            "sample_id": "synthetic-0004",
+            "labeled_tokens": 13,
+            "input_tokens": 149
+          },
+          {
+            "loss": 4.844613075256348,
+            "sample_id": "synthetic-0009",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          }
+        ],
+        "training_seconds": 1.7590099000371993,
+        "peak_allocated_mib": 3563.82568359375,
+        "peak_reserved_mib": 4150.0,
+        "batch": 1,
+        "accumulation": 2,
+        "optimizer_steps": 2,
+        "checkpoint": "non-reentrant",
+        "adapter_changed": true
+      },
+      "placeholder_score": {
+        "localization": 1.0,
+        "text": 0.0,
+        "total": 0.5
+      }
+    },
+    "4B": {
+      "output": "D:\\aicup-solar\\runs\\wp3-text-smoke-4B-1794771596836915900",
+      "seconds": 36.96688640024513,
+      "training": {
+        "source": {
+          "model": "Qwen/Qwen3-VL-4B-Instruct",
+          "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+          "weights": {
+            "model-00001-of-00002.safetensors": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9",
+            "model-00002-of-00002.safetensors": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+          }
+        },
+        "load_seconds": 5.169456599745899,
+        "allocator_budget_mib": 14525.0,
+        "eligible_instances": 12,
+        "skipped_instances": 0,
+        "synthetic": true,
+        "microsteps": [
+          {
+            "loss": 5.097118854522705,
+            "sample_id": "synthetic-0008",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          },
+          {
+            "loss": 5.140002727508545,
+            "sample_id": "synthetic-0010",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          },
+          {
+            "loss": 4.833221912384033,
+            "sample_id": "synthetic-0004",
+            "labeled_tokens": 13,
+            "input_tokens": 149
+          },
+          {
+            "loss": 4.778511047363281,
+            "sample_id": "synthetic-0009",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          }
+        ],
+        "training_seconds": 1.9609028999693692,
+        "peak_allocated_mib": 5074.90234375,
+        "peak_reserved_mib": 5786.0,
+        "batch": 1,
+        "accumulation": 2,
+        "optimizer_steps": 2,
+        "checkpoint": "non-reentrant",
+        "adapter_changed": true
+      },
+      "placeholder_score": {
+        "localization": 1.0,
+        "text": 0.0,
+        "total": 0.5
+      },
+      "inference": {
+        "source": {
+          "model": "Qwen/Qwen3-VL-4B-Instruct",
+          "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+          "weights": {
+            "model-00001-of-00002.safetensors": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9",
+            "model-00002-of-00002.safetensors": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+          }
+        },
+        "load_seconds": 5.104651799891144,
+        "allocator_budget_mib": 14525.0,
+        "inference_seconds": 7.904489899985492,
+        "instances": 3,
+        "peak_allocated_mib": 3473.42236328125
+      }
+    },
+    "8B": {
+      "output": "D:\\aicup-solar\\runs\\wp3-text-smoke-8B-1794777003545717000",
+      "seconds": 44.926314200274646,
+      "inference": {
+        "source": {
+          "model": "Qwen/Qwen3-VL-8B-Instruct",
+          "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+          "weights": {
+            "model-00001-of-00004.safetensors": "d5d0aef0eb170fc7453a296c43c0849a56f510555d3588e4fd662bb35490aefa",
+            "model-00002-of-00004.safetensors": "8be88fb5501e4d5719a6d4cc212e6a13480330e74f3e8c77daa1a68f199106b5",
+            "model-00003-of-00004.safetensors": "83de00eafe6e0d57ccd009dbcf71c9974d74df2f016c27afb7e95aafd16b2192",
+            "model-00004-of-00004.safetensors": "0a88b98e9f96270973f567e6a2c103ede6ccdf915ca3075e21c755604d0377a5"
+          }
+        },
+        "load_seconds": 8.849275100044906,
+        "allocator_budget_mib": 14525.0,
+        "linear4bit_count": 252,
+        "vision_linear4bit_count": 0,
+        "cpu_offload": false,
+        "calls": [
+          {
+            "sample_id": "synthetic-0000",
+            "instance": 0,
+            "seconds": 3.0301092001609504,
+            "input_tokens": 144,
+            "generated_tokens": 48
+          },
+          {
+            "sample_id": "synthetic-0000",
+            "instance": 1,
+            "seconds": 2.5332414000295103,
+            "input_tokens": 144,
+            "generated_tokens": 48
+          },
+          {
+            "sample_id": "synthetic-0000",
+            "instance": 2,
+            "seconds": 2.576701099984348,
+            "input_tokens": 124,
+            "generated_tokens": 48
+          }
+        ],
+        "inference_seconds": 8.140690000262111,
+        "instances": 3,
+        "peak_allocated_mib": 7091.49462890625
+      },
+      "training": {
+        "source": {
+          "model": "Qwen/Qwen3-VL-8B-Instruct",
+          "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+          "weights": {
+            "model-00001-of-00004.safetensors": "d5d0aef0eb170fc7453a296c43c0849a56f510555d3588e4fd662bb35490aefa",
+            "model-00002-of-00004.safetensors": "8be88fb5501e4d5719a6d4cc212e6a13480330e74f3e8c77daa1a68f199106b5",
+            "model-00003-of-00004.safetensors": "83de00eafe6e0d57ccd009dbcf71c9974d74df2f016c27afb7e95aafd16b2192",
+            "model-00004-of-00004.safetensors": "0a88b98e9f96270973f567e6a2c103ede6ccdf915ca3075e21c755604d0377a5"
+          }
+        },
+        "load_seconds": 8.960817300248891,
+        "allocator_budget_mib": 14525.0,
+        "linear4bit_count": 252,
+        "vision_linear4bit_count": 0,
+        "cpu_offload": false,
+        "eligible_instances": 12,
+        "skipped_instances": 0,
+        "synthetic": true,
+        "microsteps": [
+          {
+            "loss": 3.9628610610961914,
+            "sample_id": "synthetic-0008",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          },
+          {
+            "loss": 3.983971118927002,
+            "sample_id": "synthetic-0010",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          },
+          {
+            "loss": 3.9622788429260254,
+            "sample_id": "synthetic-0004",
+            "labeled_tokens": 13,
+            "input_tokens": 149
+          },
+          {
+            "loss": 3.930955171585083,
+            "sample_id": "synthetic-0009",
+            "labeled_tokens": 13,
+            "input_tokens": 135
+          }
+        ],
+        "training_seconds": 2.13743540039286,
+        "peak_allocated_mib": 10683.5810546875,
+        "peak_reserved_mib": 13136.0,
+        "batch": 1,
+        "accumulation": 2,
+        "optimizer_steps": 2,
+        "checkpoint": "non-reentrant",
+        "adapter_changed": true
+      },
+      "placeholder_score": {
+        "localization": 1.0,
+        "text": 0.0,
+        "total": 0.5
+      }
+    }
+  },
+  "segmentation": {
+    "cli_training_seconds": 7.716949299909174,
+    "validation_samples": 4,
+    "epochs": 1,
+    "channels": 4,
+    "image_size": 128,
+    "placeholder_localization": 0,
+    "placeholder_text": 0,
+    "placeholder_total": 0,
+    "topology_policy": "explicit convex_hull, per-instance area audit; reject by default",
+    "postprocessing": "native retina mask -> exact pixel-cell polygon union -> simplify/clip"
+  }
+}

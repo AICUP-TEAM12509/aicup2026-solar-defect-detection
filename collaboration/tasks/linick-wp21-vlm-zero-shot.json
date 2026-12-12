@@ -1,0 +1,72 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp21-vlm-zero-shot",
+ "revision": 5,
+ "title": "Zero-shot local Qwen3-VL module anomaly scoring as a site-independent signal",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-18T14:12:17+08:00",
+ "hypothesis": "Every trained detector/classifier so far memorises the training sites (WP14/WP16/WP20). The test set holds unseen sites (200 pseudo-colour IR frames, new EO scenes). A generic VLM that never trained on our sites can score module crops (hotspot in IR, crack in EO) with no site memorisation. All training groups therefore act as honest held-out data, and the training labels are used only to choose prompt and threshold.",
+ "deliverables": [
+  "Module-crop scorer using the already-downloaded Qwen3-VL (8B 4-bit preferred, 4B fallback), scored from yes/no token log-probs; no fine-tuning",
+  "Per-group AP and official soft-F1 on ALL training modules, IR hotspot and EO crack, compared on identical modules with blob z (IR) and the current CNN",
+  "IR: also score palette-coloured copies of training crops (existing palette simulation), because the test domain has 200 pseudo-colour frames",
+  "Fusion study chosen on training data only: VLM alone, VLM rank-averaged with blob z, VLM as a gate on blob z bands [4,8)",
+  "If any fusion beats blob z on per-group mean AP for training data: automatic candidate from the WP12 cache with official check and SHA; no upload"
+ ],
+ "rules": [
+  "No test labels, no pseudo-labels on test images, no manual inspection of test images to tune",
+  "Prompt and threshold are chosen on training groups only, with a fixed prompt set (at most 6 prompts) declared before scoring",
+  "Images, crops, labels and predictions stay outside Git; check_private_assets must PASS before every commit; never git add -A",
+  "Do not touch the uncommitted WP11 files in the working tree",
+  "One GPU job at a time; if llama-server/Ollama holds the GPU, wait for it to unload, do not kill it"
+ ],
+ "validation": {
+  "dataset_version": "train-pixels-labels-sha256:15566292851f58c3fec4b52d4e3a97464d9d117d83451236a2bdff8d234bd277",
+  "split_sha256": "3178497552abae940d6921ce228fa81ec7136be709c89bea13be31c9773e4caa",
+  "evaluator_version": "official-soft-tiou-sha256:a2d5eefaa0aef4bb3661976bb867efb0e362045a4e8f9cd86f8ac6d54ffb3ec4"
+ },
+ "prompts": [
+  {
+   "id": "ir-hotspot-v1",
+   "modality": "IR",
+   "text": "This is a thermal infrared image of one photovoltaic solar module. Is there a localized abnormally hot region compared with the rest of the module, rather than ordinary grid lines, panel edges, or a small junction-box glow? Answer exactly yes or no."
+  },
+  {
+   "id": "eo-crack-v1",
+   "modality": "EO",
+   "text": "Inspect this rectified photovoltaic solar module. Is there visible cracking of the glass or cells, shattered material, or physical breakage? Do not count ordinary straight cell grid lines, reflections, dirt, or shadows as cracks. Answer exactly yes or no."
+  }
+ ],
+ "execution_contract": {
+  "model": "Downloaded official Qwen3-VL-8B-Instruct loaded with bitsandbytes NF4; no fine-tuning, no downloads. 4B fallback only if 8B cannot fit. Pinned model_registry revisions and weight provenance recorded.",
+  "crop": "module_cls.warp margin.25; EO384x640, IR192x320, raw RGB/thermal pixels, not classifier_view; same GT module indices as existing CNN OOF banks",
+  "vision": "384-side area budget; full batch4 only, lower batch on resource pressure, no larger-batch benchmark or concurrent GPU process",
+  "score": "single lowercase yes/no token IDs verified; last valid assistant-prefix hidden state times only their two unquantized LM-head rows; logits difference equals log-prob difference exactly by normalization cancellation; no generation",
+  "pilot": "deterministic up-to50 modules per group and modality, labels not used for sampling; also IR palette copies; record throughput/VRAM and estimate full train plus all potential test-cache modules before full run",
+  "ir_colour": "one additional full-image recolour variant per training frame, deterministic hash picks INFERNO/MAGMA/HOT, JPEG90 before crops; all modules rescored, not test-driven",
+  "evaluation": "GT-module ranking/official soft F1, same polygons for VLM/blob/CNN; AP undefined without positives, macro over positive groups only; normal-only groups still contribute FP to overall soft F1. Report train-selected operating points as calibration, not independent validation.",
+  "ir_fusion": "VLM alone; .5 mean of frozen training empirical-CDF ranks of VLM and blob z; gated continuous score z below4, 4+4*sigmoid(VLM) in [4,8), z at/above8. Gate operating point keeps z>=8 and accepts band using VLM threshold chosen on training only.",
+  "eo_fusion": "VLM alone and .5 empirical-CDF rank mean with current CNN. No invented EO blob z; IR [4,8) gate is not applicable to EO.",
+  "candidate": "If a modality fusion macro AP exceeds its baseline (IR blob z, EO current CNN), choose highest macro AP method; choose threshold only on training official soft F1. Use frozen training CDFs for test, never fit CDF/prompt/threshold on test; automatic WP12 cache reassembly and checker only.",
+  "limits": "One GPU job; wait without killing Ollama. Cumulative6h includes model load/pilot/full/test. WP20 already reviewed by coordinator and no training remains. No WP20 drafts or WP11 files modified."
+ },
+ "budget": {
+  "max_gpu_hours": 6,
+  "max_runs": 12
+ },
+ "experiments": [
+  "linick-20261118-wp21-pilot-blocked"
+ ],
+ "handoff": {
+  "summary": "NEGATIVE. Full zero-shot Qwen3-VL-8B run finished (5862 s, single process). Training macro AP on GT modules: IR original VLM .259 vs blob z .820 (CNN .674); IR palette VLM .263 vs blob z .852; EO VLM .458 vs CNN .629. Best fusions (IR band_gate .810 / palette .845, EO rank_average .606) all below baseline, so no candidate is eligible and none was built (candidate-summary.json empty).",
+  "next_action": "Close WP21. Keep cand-wp22-gate-z6 as next upload. Colour-frame hotspot recall needs a different lever than zero-shot VLM.",
+  "blockers": [],
+  "evidence": [
+   "collaboration/reports/WP21_ZERO_SHOT.md",
+   "D:/aicup-solar/runs/wp21-resume/complete.json",
+   "D:/aicup-solar/runs/wp21-resume/training-summary.json"
+  ]
+ }
+}

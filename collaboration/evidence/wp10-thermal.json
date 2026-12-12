@@ -1,0 +1,2748 @@
+{
+  "implementation_sha256": {
+    "src/aicup_solar/relative_thermal.py": "9a69d9e395417746544ca3cd6ab01a761e6598522dec53c45c88d58fd6091147",
+    "src/aicup_solar/thermal_contrast.py": "4449d21d7b68c00371021dec264be30753b2c0e55550ab4bd3eca80aae3e502d",
+    "scripts/validate_relative_thermal.py": "ed98c52b37facaeeebdd0d5698ffe2ceea2108b2fd73ca38f54766eb9c2ec92b"
+  },
+  "validation_sha256": {
+    "bright": "aa93d567e79a7420a0b5d53f9037e69db7c65f10e45fdaffab27cf5dfcd1549a",
+    "contrast": "8a3b007759ca6f02acf4233907472abc4a72ec4dbce3eb12feb925a33ed9811e",
+    "contrast-mean": "331e2047fec006965afad4301901e1c6cea1de2f0c9997b30bf25546c3e25b1f"
+  },
+  "bright": {
+    "aggregates": {
+      "gray": {
+        "classifier": {
+          "source_macro": [
+            0.6899097157109058,
+            0.9537529997813016,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.9960188234675116,
+            0.9999463951407871,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.07441140564720854,
+            0.5460641540758635,
+            0.0
+          ],
+          "anonymous_proxy": [
+            0.045040431899482064,
+            0.5844015265222429,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6574662200172661,
+            0.9390850019737689,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.9960188234675116,
+            0.9999463951407871,
+            1.0
+          ]
+        }
+      },
+      "hot": {
+        "classifier": {
+          "source_macro": [
+            0.6901715605753358,
+            0.9538358781135745,
+            0.49063109161793367
+          ],
+          "anonymous_proxy": [
+            0.9960189776503304,
+            0.9999459446797854,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.07441140564720854,
+            0.5460641540758635,
+            0.0
+          ],
+          "anonymous_proxy": [
+            0.045040431899482064,
+            0.5844015265222429,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6586127149119821,
+            0.9391965096224618,
+            0.49063109161793367
+          ],
+          "anonymous_proxy": [
+            0.9960189776503304,
+            0.9999459446797854,
+            1.0
+          ]
+        }
+      },
+      "inferno": {
+        "classifier": {
+          "source_macro": [
+            0.6901969891421843,
+            0.9539631685619094,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.995931523613886,
+            0.9999454942187835,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.07441140564720854,
+            0.5460641540758635,
+            0.0
+          ],
+          "anonymous_proxy": [
+            0.045040431899482064,
+            0.5844015265222429,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6576955367314435,
+            0.9392738822883209,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.995931523613886,
+            0.9999454942187835,
+            1.0
+          ]
+        }
+      }
+    },
+    "source_rows": [
+      {
+        "case": "G01",
+        "mode": "gray",
+        "weight": 0.25,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992958307266235
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9982271789344389
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.023209741557364383,
+            "auc": 0.4449512751399544,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.023209741557364383,
+            "auc": 0.4449512751399544,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "gray",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861602255173781,
+            "auc": 0.999630944265532,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.0001387341326335445
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861602255173781,
+            "auc": 0.999630944265532,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.0001387341326335445
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009643496329471644,
+            "auc": 0.42735126113631555,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009643496329471644,
+            "auc": 0.42735126113631555,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "gray",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.30600214443970636,
+            "auc": 0.8602150537634408,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.30600214443970636,
+            "auc": 0.8602150537634408,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.10454928786664802,
+            "auc": 0.6991369552914545,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.10454928786664802,
+            "auc": 0.6991369552914545,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "gray",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4674764928865385,
+            "auc": 0.9551660010962335,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9788546562194824
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3377025101119798,
+            "auc": 0.896494009866103,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9779660227925516
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.1602430968353501,
+            "auc": 0.6128171247357295,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.1602430968353501,
+            "auc": 0.6128171247357295,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G01",
+        "mode": "hot",
+        "weight": 0.25,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.9999999999999998,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992965459823608
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9982271789344389
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.023209741557364383,
+            "auc": 0.4449512751399544,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.023209741557364383,
+            "auc": 0.4449512751399544,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "hot",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9862249153220479,
+            "auc": 0.9996418581066332,
+            "recall_at_precision90": 0.9578947368421052,
+            "threshold90": 0.00014624542382080108
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9862249153220479,
+            "auc": 0.9996418581066332,
+            "recall_at_precision90": 0.9578947368421052,
+            "threshold90": 0.00014624542382080108
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009643496329471644,
+            "auc": 0.42735126113631555,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009643496329471644,
+            "auc": 0.42735126113631555,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "hot",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3057891403955327,
+            "auc": 0.8603565365025467,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3057891403955327,
+            "auc": 0.8603565365025467,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.10454928786664802,
+            "auc": 0.6991369552914545,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.10454928786664802,
+            "auc": 0.6991369552914545,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "hot",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4686721865837627,
+            "auc": 0.9553451178451178,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9791755676269531
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.34243680393034787,
+            "auc": 0.8967876438806671,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9782170641591627
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.1602430968353501,
+            "auc": 0.6128171247357295,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.1602430968353501,
+            "auc": 0.6128171247357295,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G01",
+        "mode": "inferno",
+        "weight": 0.25,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992387294769287
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9982594790594075
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.023209741557364383,
+            "auc": 0.4449512751399544,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.023209741557364383,
+            "auc": 0.4449512751399544,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "inferno",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861235578256473,
+            "auc": 0.9996212057611649,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.00013982206291984767
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861235578256473,
+            "auc": 0.9996212057611649,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.00013982206291984767
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009643496329471644,
+            "auc": 0.42735126113631555,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009643496329471644,
+            "auc": 0.42735126113631555,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "inferno",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3080379675392741,
+            "auc": 0.8612054329371817,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3080379675392741,
+            "auc": 0.8612054329371817,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.10454928786664802,
+            "auc": 0.6991369552914545,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.10454928786664802,
+            "auc": 0.6991369552914545,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "inferno",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4666264312038158,
+            "auc": 0.9550260355492914,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9812119007110596
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3366206215608529,
+            "auc": 0.896268890454937,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9798331129097559
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.1602430968353501,
+            "auc": 0.6128171247357295,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.1602430968353501,
+            "auc": 0.6128171247357295,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      }
+    ]
+  },
+  "contrast": {
+    "aggregates": {
+      "gray": {
+        "classifier": {
+          "source_macro": [
+            0.6899097157109058,
+            0.9537529997813016,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.9960188234675116,
+            0.9999463951407871,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.29797600524184437,
+            0.9004804163503815,
+            0.13885155316606929
+          ],
+          "anonymous_proxy": [
+            0.35024724200139157,
+            0.9492276395663322,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6859636310754572,
+            0.9593143591189881,
+            0.24194688109161794
+          ],
+          "anonymous_proxy": [
+            0.9960188234675116,
+            0.9999463951407871,
+            1.0
+          ]
+        }
+      },
+      "hot": {
+        "classifier": {
+          "source_macro": [
+            0.6901715605753358,
+            0.9538358781135745,
+            0.49063109161793367
+          ],
+          "anonymous_proxy": [
+            0.9960189776503304,
+            0.9999459446797854,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.29797600524184437,
+            0.9004804163503815,
+            0.13885155316606929
+          ],
+          "anonymous_proxy": [
+            0.35024724200139157,
+            0.9492276395663322,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6885690817090445,
+            0.9594963389311766,
+            0.24063109161793372
+          ],
+          "anonymous_proxy": [
+            0.9960189776503304,
+            0.9999459446797854,
+            1.0
+          ]
+        }
+      },
+      "inferno": {
+        "classifier": {
+          "source_macro": [
+            0.6901969891421843,
+            0.9539631685619094,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.995931523613886,
+            0.9999454942187835,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.29797600524184437,
+            0.9004804163503815,
+            0.13885155316606929
+          ],
+          "anonymous_proxy": [
+            0.35024724200139157,
+            0.9492276395663322,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6862052281824738,
+            0.9595482633157735,
+            0.24194688109161794
+          ],
+          "anonymous_proxy": [
+            0.995931523613886,
+            0.9999454942187835,
+            1.0
+          ]
+        }
+      }
+    },
+    "source_rows": [
+      {
+        "case": "G01",
+        "mode": "gray",
+        "weight": 0.5,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992958307266235
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.7545918367346939,
+            "auc": 0.9995162070633768,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02958489049680505,
+            "auc": 0.9357246527057848,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02958489049680505,
+            "auc": 0.9357246527057848,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "gray",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861602255173781,
+            "auc": 0.999630944265532,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.0001387341326335445
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861602255173781,
+            "auc": 0.999630944265532,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.0001387341326335445
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.15990090088565778,
+            "auc": 0.970533636458274,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.15990090088565778,
+            "auc": 0.970533636458274,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "gray",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.30600214443970636,
+            "auc": 0.8602150537634408,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.30600214443970636,
+            "auc": 0.8602150537634408,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.20010122466517702,
+            "auc": 0.7220571590265987,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.20010122466517702,
+            "auc": 0.7220571590265987,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "gray",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4674764928865385,
+            "auc": 0.9551660010962335,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9788546562194824
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.6971003176100506,
+            "auc": 0.9778952313836033,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9141960734856746
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.8023170049197377,
+            "auc": 0.9736062172108684,
+            "recall_at_precision90": 0.5231481481481481,
+            "threshold90": 0.5231039754249233
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.8023170049197377,
+            "auc": 0.9736062172108684,
+            "recall_at_precision90": 0.5231481481481481,
+            "threshold90": 0.5231039754249233
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G01",
+        "mode": "hot",
+        "weight": 0.5,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.9999999999999998,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992965459823608
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.7545918367346939,
+            "auc": 0.9995162070633768,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02958489049680505,
+            "auc": 0.9357246527057848,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02958489049680505,
+            "auc": 0.9357246527057848,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "hot",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9862249153220479,
+            "auc": 0.9996418581066332,
+            "recall_at_precision90": 0.9578947368421052,
+            "threshold90": 0.00014624542382080108
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9862249153220479,
+            "auc": 0.9996418581066332,
+            "recall_at_precision90": 0.9578947368421052,
+            "threshold90": 0.00014624542382080108
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.15990090088565778,
+            "auc": 0.970533636458274,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.15990090088565778,
+            "auc": 0.970533636458274,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "hot",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3057891403955327,
+            "auc": 0.8603565365025467,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3057891403955327,
+            "auc": 0.8603565365025467,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.20010122466517702,
+            "auc": 0.7220571590265987,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.20010122466517702,
+            "auc": 0.7220571590265987,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "hot",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4686721865837627,
+            "auc": 0.9553451178451178,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9791755676269531
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7076704343839032,
+            "auc": 0.9784707540521493,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9151106033876166
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.8023170049197377,
+            "auc": 0.9736062172108684,
+            "recall_at_precision90": 0.5231481481481481,
+            "threshold90": 0.5231039754249233
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.8023170049197377,
+            "auc": 0.9736062172108684,
+            "recall_at_precision90": 0.5231481481481481,
+            "threshold90": 0.5231039754249233
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G01",
+        "mode": "inferno",
+        "weight": 0.5,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992387294769287
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.7545918367346939,
+            "auc": 0.9995162070633768,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02958489049680505,
+            "auc": 0.9357246527057848,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02958489049680505,
+            "auc": 0.9357246527057848,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "inferno",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861235578256473,
+            "auc": 0.9996212057611649,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.00013982206291984767
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861235578256473,
+            "auc": 0.9996212057611649,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.00013982206291984767
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.15990090088565778,
+            "auc": 0.970533636458274,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.15990090088565778,
+            "auc": 0.970533636458274,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "inferno",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3080379675392741,
+            "auc": 0.8612054329371817,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3080379675392741,
+            "auc": 0.8612054329371817,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.20010122466517702,
+            "auc": 0.7220571590265987,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.20010122466517702,
+            "auc": 0.7220571590265987,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "inferno",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4666264312038158,
+            "auc": 0.9550260355492914,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9812119007110596
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.6960675506302799,
+            "auc": 0.9778502075013702,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.921030489986113
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.8023170049197377,
+            "auc": 0.9736062172108684,
+            "recall_at_precision90": 0.5231481481481481,
+            "threshold90": 0.5231039754249233
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.8023170049197377,
+            "auc": 0.9736062172108684,
+            "recall_at_precision90": 0.5231481481481481,
+            "threshold90": 0.5231039754249233
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      }
+    ]
+  },
+  "contrast-mean": {
+    "aggregates": {
+      "gray": {
+        "classifier": {
+          "source_macro": [
+            0.6899097157109058,
+            0.9537529997813016,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.9960188234675116,
+            0.9999463951407871,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.2692553565757976,
+            0.8956968175004802,
+            0.13769414575866187
+          ],
+          "anonymous_proxy": [
+            0.3123104579996574,
+            0.9081032528689861,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6701408280349206,
+            0.9575647897822095,
+            0.24194688109161794
+          ],
+          "anonymous_proxy": [
+            0.9960188234675116,
+            0.9999463951407871,
+            1.0
+          ]
+        }
+      },
+      "hot": {
+        "classifier": {
+          "source_macro": [
+            0.6901715605753358,
+            0.9538358781135745,
+            0.49063109161793367
+          ],
+          "anonymous_proxy": [
+            0.9960189776503304,
+            0.9999459446797854,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.2692553565757976,
+            0.8956968175004802,
+            0.13769414575866187
+          ],
+          "anonymous_proxy": [
+            0.3123104579996574,
+            0.9081032528689861,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6721768687010772,
+            0.9577125122926988,
+            0.24063109161793372
+          ],
+          "anonymous_proxy": [
+            0.9960189776503304,
+            0.9999459446797854,
+            1.0
+          ]
+        }
+      },
+      "inferno": {
+        "classifier": {
+          "source_macro": [
+            0.6901969891421843,
+            0.9539631685619094,
+            0.49194688109161794
+          ],
+          "anonymous_proxy": [
+            0.995931523613886,
+            0.9999454942187835,
+            1.0
+          ]
+        },
+        "rule": {
+          "source_macro": [
+            0.2692553565757976,
+            0.8956968175004802,
+            0.13769414575866187
+          ],
+          "anonymous_proxy": [
+            0.3123104579996574,
+            0.9081032528689861,
+            0.0
+          ]
+        },
+        "fusion": {
+          "source_macro": [
+            0.6706068979702702,
+            0.9577933106887278,
+            0.24194688109161794
+          ],
+          "anonymous_proxy": [
+            0.995931523613886,
+            0.9999454942187835,
+            1.0
+          ]
+        }
+      }
+    },
+    "source_rows": [
+      {
+        "case": "G01",
+        "mode": "gray",
+        "weight": 0.5,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992958307266235
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.7545918367346939,
+            "auc": 0.9995162070633768,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02066765386922322,
+            "auc": 0.8969521044992743,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02066765386922322,
+            "auc": 0.8969521044992743,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "gray",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861602255173781,
+            "auc": 0.999630944265532,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.0001387341326335445
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861602255173781,
+            "auc": 0.999630944265532,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.0001387341326335445
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.12106003455950899,
+            "auc": 0.9460936844120126,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.12106003455950899,
+            "auc": 0.9460936844120126,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "gray",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.30600214443970636,
+            "auc": 0.8602150537634408,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.30600214443970636,
+            "auc": 0.8602150537634408,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.2130646298322444,
+            "auc": 0.7940011318619129,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.2130646298322444,
+            "auc": 0.7940011318619129,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "gray",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4674764928865385,
+            "auc": 0.9551660010962335,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9788546562194824
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.6338091054479039,
+            "auc": 0.9708969540364889,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9141960734856746
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7222291080422139,
+            "auc": 0.9457403492287212,
+            "recall_at_precision90": 0.5185185185185185,
+            "threshold90": 0.5855319720406037
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7222291080422139,
+            "auc": 0.9457403492287212,
+            "recall_at_precision90": 0.5185185185185185,
+            "threshold90": 0.5855319720406037
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G01",
+        "mode": "hot",
+        "weight": 0.5,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.9999999999999998,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992965459823608
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.7545918367346939,
+            "auc": 0.999516207063377,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02066765386922322,
+            "auc": 0.8969521044992743,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02066765386922322,
+            "auc": 0.8969521044992743,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "hot",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9862249153220479,
+            "auc": 0.9996418581066332,
+            "recall_at_precision90": 0.9578947368421052,
+            "threshold90": 0.00014624542382080108
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9862249153220479,
+            "auc": 0.9996418581066332,
+            "recall_at_precision90": 0.9578947368421052,
+            "threshold90": 0.00014624542382080108
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.12106003455950899,
+            "auc": 0.9460936844120126,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.12106003455950899,
+            "auc": 0.9460936844120126,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "hot",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3057891403955327,
+            "auc": 0.8603565365025467,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3057891403955327,
+            "auc": 0.8603565365025467,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.2130646298322444,
+            "auc": 0.7940011318619129,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.2130646298322444,
+            "auc": 0.7940011318619129,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "hot",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4686721865837627,
+            "auc": 0.9553451178451178,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9791755676269531
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.642101582352034,
+            "auc": 0.9713354474982382,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9151106033876166
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7222291080422139,
+            "auc": 0.9457403492287212,
+            "recall_at_precision90": 0.5185185185185185,
+            "threshold90": 0.5855319720406037
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7222291080422139,
+            "auc": 0.9457403492287212,
+            "recall_at_precision90": 0.5185185185185185,
+            "threshold90": 0.5855319720406037
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G01",
+        "mode": "inferno",
+        "weight": 0.5,
+        "modules": 2074,
+        "valid_modules": 2074,
+        "usable_modules": 2074,
+        "metrics": {
+          "classifier": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 1.0,
+            "auc": 1.0,
+            "recall_at_precision90": 1.0,
+            "threshold90": 0.9992387294769287
+          },
+          "fusion": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.7545918367346939,
+            "auc": 0.999516207063377,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02066765386922322,
+            "auc": 0.8969521044992743,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.02066765386922322,
+            "auc": 0.8969521044992743,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.0033751205400192863,
+            "auc": 0.26003870343492985,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.007534334083039455,
+            "auc": 0.7611790724998271,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 7,
+            "negatives": 2067,
+            "ap": 0.005351960864456055,
+            "auc": 0.6014237334992052,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G02",
+        "mode": "inferno",
+        "weight": 0,
+        "modules": 15863,
+        "valid_modules": 15863,
+        "usable_modules": 15863,
+        "metrics": {
+          "classifier": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861235578256473,
+            "auc": 0.9996212057611649,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.00013982206291984767
+          },
+          "fusion": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.9861235578256473,
+            "auc": 0.9996212057611649,
+            "recall_at_precision90": 0.9631578947368421,
+            "threshold90": 0.00013982206291984767
+          },
+          "rule_deploy": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.12106003455950899,
+            "auc": 0.9460936844120126,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.12106003455950899,
+            "auc": 0.9460936844120126,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_mean": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.011977557838996407,
+            "auc": 0.2472404772538761,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.009451846259293442,
+            "auc": 0.4098481464939705,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 190,
+            "negatives": 15673,
+            "ap": 0.01568018989336463,
+            "auc": 0.64954161867375,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G03",
+        "mode": "inferno",
+        "weight": 0,
+        "modules": 487,
+        "valid_modules": 487,
+        "usable_modules": 487,
+        "metrics": {
+          "classifier": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3080379675392741,
+            "auc": 0.8612054329371817,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "fusion": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3080379675392741,
+            "auc": 0.8612054329371817,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_deploy": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.2130646298322444,
+            "auc": 0.7940011318619129,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.2130646298322444,
+            "auc": 0.7940011318619129,
+            "recall_at_precision90": 0.03225806451612903,
+            "threshold90": 0.9923182653169517
+          },
+          "rule_mean": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.15066324724248242,
+            "auc": 0.8159663271080929,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.3430869973723588,
+            "auc": 0.9414261460101867,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 31,
+            "negatives": 456,
+            "ap": 0.0717367592476397,
+            "auc": 0.3792091114883984,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      },
+      {
+        "case": "G04",
+        "mode": "inferno",
+        "weight": 0.25,
+        "modules": 2581,
+        "valid_modules": 2581,
+        "usable_modules": 2581,
+        "metrics": {
+          "classifier": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.4666264312038158,
+            "auc": 0.9550260355492914,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.9812119007110596
+          },
+          "fusion": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.6336742297814654,
+            "auc": 0.9708303969931877,
+            "recall_at_precision90": 0.004629629629629629,
+            "threshold90": 0.921030489986113
+          },
+          "rule_deploy": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7222291080422139,
+            "auc": 0.9457403492287212,
+            "recall_at_precision90": 0.5185185185185185,
+            "threshold90": 0.5855319720406037
+          },
+          "rule": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.7222291080422139,
+            "auc": 0.9457403492287212,
+            "recall_at_precision90": 0.5185185185185185,
+            "threshold90": 0.5855319720406037
+          },
+          "rule_mean": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.10419093740793464,
+            "auc": 0.6498590556730092,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_p95": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.3426367798927571,
+            "auc": 0.9182366298645368,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          },
+          "rule_area": {
+            "positives": 216,
+            "negatives": 2365,
+            "ap": 0.08999273504966454,
+            "auc": 0.4456923890063425,
+            "recall_at_precision90": 0.0,
+            "threshold90": null
+          }
+        }
+      }
+    ]
+  }
+}

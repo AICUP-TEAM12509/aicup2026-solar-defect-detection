@@ -1,0 +1,65 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp39-dino-probe",
+ "revision": 1,
+ "title": "Frozen DINOv2 features + linear head for EO crack (GPT plan method 7)",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T23:59:00+08:00",
+ "hypothesis": "With only 3 independent crack modules, a frozen self-supervised backbone with a linear head generalises to unseen crack groups better than the fully fine-tuned CNN.",
+ "deliverables": [
+  "scripts/wp39_dino_probe.py"
+ ],
+ "validation": {
+  "dataset_version": "9_16 train EO GT module crops (EO-hr-gt-crops.npz)",
+  "split_sha256": null,
+  "evaluator_version": "leave-one-group-out crack AP vs EO-hr CNN OOF"
+ },
+ "budget": {
+  "max_gpu_hours": 0.3,
+  "max_runs": 2
+ },
+ "experiments": [],
+ "results": {
+  "vits14": {
+   "G04": [
+    0.7247,
+    0.8672
+   ],
+   "G01": [
+    0.023,
+    0.0192
+   ],
+   "G07": [
+    0.9861,
+    1.0
+   ]
+  },
+  "vitl14": {
+   "G04": [
+    0.8442,
+    0.8672
+   ],
+   "G01": [
+    0.0592,
+    0.0192
+   ],
+   "G07": [
+    1.0,
+    1.0
+   ]
+  },
+  "format": "[best dino AP, cnn oof AP]"
+ },
+ "handoff": {
+  "summary": "Negative: frozen DINOv2-S/L linear probes do not beat the CNN; the unseen-morphology group G01 stays near AP 0 for both. Combined with WP11 (patch kNN anomaly), WP14 (palette aug), WP19 (synthetic crack) and WP21 (zero-shot), representation changes on the 3 crack entities have hit their limit; crack needs new independent labelled entities.",
+  "next_action": "Crack gain requires external labelled EO crack data (needs user download approval).",
+  "blockers": [
+   "no approved external EO crack dataset"
+  ],
+  "evidence": [
+   "collaboration/tasks/linick-wp39-dino-probe.json"
+  ]
+ }
+}

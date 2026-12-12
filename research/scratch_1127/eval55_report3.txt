@@ -1,0 +1,45 @@
+modules 12740 pos 716 frames 571 sequences 182
+
+[orig]
+  agc        AP 0.912 | R@FPR1% 0.852 R@FPR2% 0.920 | @.15 P 0.780 R 0.904 pred/frame 1.45
+  cam        AP 0.906 | R@FPR1% 0.842 R@FPR2% 0.916 | @.15 P 0.763 R 0.901 pred/frame 1.48
+  old        AP 0.914 | R@FPR1% 0.883 R@FPR2% 0.927 | @.15 P 0.779 R 0.915 pred/frame 1.47
+
+[he]
+  agc        AP 0.846 | R@FPR1% 0.797 R@FPR2% 0.865 | @.15 P 0.801 R 0.825 pred/frame 1.29
+  cam        AP 0.852 | R@FPR1% 0.809 R@FPR2% 0.874 | @.15 P 0.805 R 0.818 pred/frame 1.27
+  old        AP 0.727 | R@FPR1% 0.624 R@FPR2% 0.714 | @.15 P 0.729 R 0.682 pred/frame 1.17
+
+[phe5]
+  agc        AP 0.880 | R@FPR1% 0.835 R@FPR2% 0.902 | @.15 P 0.771 R 0.878 pred/frame 1.43
+  cam        AP 0.879 | R@FPR1% 0.830 R@FPR2% 0.898 | @.15 P 0.780 R 0.870 pred/frame 1.40
+  old        AP 0.828 | R@FPR1% 0.763 R@FPR2% 0.834 | @.15 P 0.756 R 0.816 pred/frame 1.35
+
+[lin]
+  agc        AP 0.909 | R@FPR1% 0.870 R@FPR2% 0.918 | @.15 P 0.793 R 0.904 pred/frame 1.43
+  cam        AP 0.908 | R@FPR1% 0.869 R@FPR2% 0.909 | @.15 P 0.801 R 0.885 pred/frame 1.39
+  old        AP 0.861 | R@FPR1% 0.807 R@FPR2% 0.876 | @.15 P 0.819 R 0.817 pred/frame 1.25
+
+add-pool agc vs old (modules old<.15 on the same render; tau per fold from the other 2 folds, target precision >= .40):
+  [orig] taus [None, None, None] | audit adds 0 TP 0 prec 0.000 | miss-pool positives 61
+  [he  ] taus [0.15, 0.15, 0.15] | audit adds 168 TP 113 prec 0.673 | miss-pool positives 228
+  [phe5] taus [0.2, 0.15, 0.15] | audit adds 121 TP 55 prec 0.455 | miss-pool positives 132
+  [lin ] taus [0.2, 0.2, 0.15] | audit adds 125 TP 58 prec 0.464 | miss-pool positives 131
+
+add-pool cam vs old (modules old<.15 on the same render; tau per fold from the other 2 folds, target precision >= .40):
+  [orig] taus [None, None, None] | audit adds 0 TP 0 prec 0.000 | miss-pool positives 61
+  [he  ] taus [0.15, 0.15, 0.15] | audit adds 163 TP 114 prec 0.699 | miss-pool positives 228
+  [phe5] taus [0.15, 0.15, 0.15] | audit adds 115 TP 55 prec 0.478 | miss-pool positives 132
+  [lin ] taus [0.2, 0.2, 0.15] | audit adds 112 TP 52 prec 0.464 | miss-pool positives 131
+
+pipelines agc vs old (module-level hotspot F1 on PV-HSD val; rule = top & drop >= 30 on the same render):
+  [orig] A F1 0.689 (TP 661 FP 543) | B F1 0.689 taus [None, None, None] adds 0 TP 0 seqs(TP) 0 | C F1 0.685 (TP 638 FP 510) taus [0.15, 0.2, 0.2] | rule-only modules 583 prec 0.364
+  [he  ] A F1 0.571 (TP 542 FP 641) | B F1 0.616 taus [0.15, 0.15, 0.15] adds 132 TP 84 seqs(TP) 36 | C F1 0.634 (TP 619 FP 617) taus [0.15, 0.15, 0.15] | rule-only modules 788 prec 0.372
+  [phe5] A F1 0.644 (TP 595 FP 536) | B F1 0.659 taus [0.2, 0.15, 0.15] adds 114 TP 51 seqs(TP) 32 | C F1 0.666 (TP 621 FP 528) taus [0.2, 0.2, 0.15] | rule-only modules 623 prec 0.385
+  [lin ] A F1 0.672 (TP 593 FP 456) | B F1 0.689 taus [0.2, 0.2, 0.15] adds 116 TP 55 seqs(TP) 27 | C F1 0.685 (TP 623 FP 479) taus [0.15, 0.25, 0.2] | rule-only modules 593 prec 0.383
+
+pipelines cam vs old (module-level hotspot F1 on PV-HSD val; rule = top & drop >= 30 on the same render):
+  [orig] A F1 0.689 (TP 661 FP 543) | B F1 0.689 taus [None, None, None] adds 0 TP 0 seqs(TP) 0 | C F1 0.675 (TP 632 FP 525) taus [0.2, 0.25, 0.15] | rule-only modules 583 prec 0.364
+  [he  ] A F1 0.571 (TP 542 FP 641) | B F1 0.620 taus [0.15, 0.15, 0.15] adds 129 TP 87 seqs(TP) 40 | C F1 0.629 (TP 621 FP 636) taus [0.15, 0.15, 0.1] | rule-only modules 788 prec 0.372
+  [phe5] A F1 0.644 (TP 595 FP 536) | B F1 0.661 taus [0.15, 0.15, 0.15] adds 108 TP 51 seqs(TP) 30 | C F1 0.671 (TP 632 FP 536) taus [0.15, 0.15, 0.15] | rule-only modules 623 prec 0.385
+  [lin ] A F1 0.672 (TP 593 FP 456) | B F1 0.685 taus [0.2, 0.2, 0.15] adds 104 TP 47 seqs(TP) 27 | C F1 0.686 (TP 612 FP 457) taus [0.2, 0.25, 0.2] | rule-only modules 593 prec 0.383

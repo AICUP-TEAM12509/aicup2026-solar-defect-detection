@@ -1,0 +1,59 @@
+{
+  "protocol_version": 1,
+  "task_id": "linick-wp44-proxy-val",
+  "revision": 1,
+  "title": "Offline proxy for hotspot rules on ironbow-rendered training IR",
+  "status": "done",
+  "owner": "linick",
+  "resource_alias": "linick-gpu",
+  "updated_at": "2026-11-21T18:00:00+08:00",
+  "hypothesis": "Running the PV-HSD detectors (never trained on competition images) on WP35 ironbow-rendered training IR against GT modules gives a local proxy that can replace LB probing for threshold/edge rules.",
+  "deliverables": [
+    "scripts/wp44_proxy_val.py",
+    "collaboration/tasks/linick-wp44-proxy-val.json"
+  ],
+  "validation": {
+    "dataset_version": "9_16 train IR (WP35 ironbow render) + GT module polygons",
+    "split_sha256": null,
+    "evaluator_version": "module-level F1 (GT geometry)"
+  },
+  "budget": {
+    "max_gpu_hours": 0.2,
+    "max_runs": 1
+  },
+  "experiments": [],
+  "results": {
+    "modules": 26701,
+    "hotspots": 444,
+    "AP_mean_detector": 0.4896,
+    "module_F1": {
+      "thr.15(a15)": 0.3804,
+      "thr.20": 0.4335,
+      "thr.30": 0.5605,
+      "e1": 0.3623,
+      "x1": 0.3692
+    },
+    "prevalence_adjusted_G1000": {
+      "a15": 0.652,
+      "mean02": 0.682,
+      "e1": 0.603,
+      "x1": 0.649
+    },
+    "public_lb_hotspot": {
+      "a15": 0.412,
+      "mean02": 0.41,
+      "e1": 0.231,
+      "x1": 0.415
+    },
+    "hot_edge_frac_train": 0.248,
+    "panel_edge_frac_train": 0.357
+  },
+  "handoff": {
+    "summary": "Proxy does not reproduce LB: it predicts a15 ~.65 (LB .41), favours higher thresholds (LB flat .15 vs .20), shows e1 only -.05 (LB -.18) and x1 slightly negative (LB slightly positive). Training hotspots are mostly interior while test edge-peak predictions are the precise ones, so test hotspots differ from every labelled source; the proxy cannot replace LB for fine choices.",
+    "next_action": "Use LB only for d1/d2-type low-risk candidates; no further rule tuning from the proxy.",
+    "blockers": [],
+    "evidence": [
+      "collaboration/tasks/linick-wp44-proxy-val.json"
+    ]
+  }
+}

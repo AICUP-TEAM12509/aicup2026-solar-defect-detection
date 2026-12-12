@@ -1,0 +1,8 @@
+mode: baseline
+output: D:/aicup-solar/runs/wp3-text-baseline
+ledger: D:/aicup-solar/runs/wp3-ledger.jsonl
+group_key: label # or metadata:FIELD; API accepts an arbitrary callable key
+missing: error
+scorer:
+  kind: placeholder_exact # wiring only; use bert_f1 with explicit options in real CV
+  # options: {model_type: distilbert-base-uncased, num_layers: 5, device: cuda, rescale_with_baseline: false}

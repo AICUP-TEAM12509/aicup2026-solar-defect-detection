@@ -1,0 +1,60 @@
+{
+ "protocol_version": 1,
+ "task_id": "linick-wp35-joint-detector",
+ "revision": 2,
+ "title": "Joint PV-HSD + palette-rendered competition IR hotspot detector",
+ "status": "done",
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-19T13:40:00+08:00",
+ "hypothesis": "LB r1 implies colour-frame hotspot additions of about 35-40% precision while PV-HSD predicts about 75%, so the competition hotspot definition differs from PV-HSD. Adding the palette-rendered competition training IR (with its hotspot labels) to detector training teaches that definition; it should beat the PV-HSD-only detector on held-out competition groups without hurting PV-HSD val.",
+ "deliverables": [
+  "scripts/wp35_joint_dataset.py and scripts/wp35_joint_train.py",
+  "Held-out-group module AP (folds G04, G02, G01+G03) for joint vs PV-HSD-only YOLO11s vs blob z",
+  "If positive: an all-groups joint model, test scores and a guarded candidate; no upload by the agent"
+ ],
+ "validation": {
+  "dataset_version": "competition train IR (prepared/train.json) rendered with runs/wp26/test_palette_curve.npy; PV-HSD WP28 masked split",
+  "split_sha256": null,
+  "evaluator_version": "scripts/wp35_joint_train.py module_eval"
+ },
+ "budget": {
+  "max_gpu_hours": 3,
+  "max_runs": 4
+ },
+ "experiments": [],
+ "handoff": {
+  "summary": "Negative. Held-out module AP (blob z / joint / PV-HSD-only YOLO11s): G04 .587/.308/.923, G02 .986/.749/.768, G01+G03 .687/.032/.019. Adding competition-train labels destroys the PV-HSD detector on G04 and does not help elsewhere; the competition train labels (mostly whole warm modules in distant frames) conflict with spot-type hotspots. No candidate built.",
+  "next_action": "Do not train on competition train IR labels. Use LB for the threshold direction (a15 / a25).",
+  "blockers": [],
+  "evidence": [
+   "collaboration/tasks/linick-wp35-joint-detector.json"
+  ]
+ },
+ "results": {
+  "folds": {
+   "G04": {
+    "modules": 2581,
+    "positives": 216,
+    "z": 0.587,
+    "joint": 0.308,
+    "pvhsd_only": 0.923
+   },
+   "G02": {
+    "modules": 14805,
+    "positives": 183,
+    "z": 0.986,
+    "joint": 0.749,
+    "pvhsd_only": 0.768
+   },
+   "G01+G03": {
+    "modules": 2561,
+    "positives": 38,
+    "z": 0.687,
+    "joint": 0.032,
+    "pvhsd_only": 0.019
+   }
+  },
+  "note": "G04 fold first run failed at weight loading (Ultralytics renamed name=model to yolo11s); evaluated with --eval-only on the same trained weights."
+ }
+}

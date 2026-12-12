@@ -1,0 +1,1512 @@
+{
+  "merged": [
+    {
+      "train": {
+        "images": 1402,
+        "frames": 701,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G07",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "solar_panel": 45575,
+          "crack": 42,
+          "hotspot": 228
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 24432,
+            "crack": 42
+          },
+          "IR": {
+            "solar_panel": 21143,
+            "hotspot": 228
+          }
+        }
+      },
+      "validation": {
+        "images": 690,
+        "frames": 345,
+        "groups": [
+          "G04",
+          "G05",
+          "G06",
+          "G08",
+          "G09"
+        ],
+        "gt": {
+          "crack": 310,
+          "solar_panel": 10235,
+          "hotspot": 216
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 310,
+            "solar_panel": 5121
+          },
+          "IR": {
+            "solar_panel": 5114,
+            "hotspot": 216
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 1390,
+        "frames": 695,
+        "groups": [
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10"
+        ],
+        "gt": {
+          "crack": 318,
+          "solar_panel": 46866,
+          "hotspot": 437
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 318,
+            "solar_panel": 24849
+          },
+          "IR": {
+            "solar_panel": 22017,
+            "hotspot": 437
+          }
+        }
+      },
+      "validation": {
+        "images": 702,
+        "frames": 351,
+        "groups": [
+          "G01",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "solar_panel": 8944,
+          "crack": 34,
+          "hotspot": 7
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 4704,
+            "crack": 34
+          },
+          "IR": {
+            "solar_panel": 4240,
+            "hotspot": 7
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 1392,
+        "frames": 696,
+        "groups": [
+          "G01",
+          "G04",
+          "G05",
+          "G06",
+          "G08",
+          "G09",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 344,
+          "solar_panel": 19179,
+          "hotspot": 223
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 344,
+            "solar_panel": 9825
+          },
+          "IR": {
+            "solar_panel": 9354,
+            "hotspot": 223
+          }
+        }
+      },
+      "validation": {
+        "images": 700,
+        "frames": 350,
+        "groups": [
+          "G02",
+          "G03",
+          "G07",
+          "G10"
+        ],
+        "gt": {
+          "solar_panel": 36631,
+          "crack": 8,
+          "hotspot": 221
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 19728,
+            "crack": 8
+          },
+          "IR": {
+            "solar_panel": 16903,
+            "hotspot": 221
+          }
+        }
+      }
+    }
+  ],
+  "logo": [
+    {
+      "train": {
+        "images": 1516,
+        "frames": 758,
+        "groups": [
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 318,
+          "solar_panel": 51406,
+          "hotspot": 437
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 318,
+            "solar_panel": 27216
+          },
+          "IR": {
+            "solar_panel": 24190,
+            "hotspot": 437
+          }
+        }
+      },
+      "validation": {
+        "images": 576,
+        "frames": 288,
+        "groups": [
+          "G01"
+        ],
+        "gt": {
+          "solar_panel": 4404,
+          "crack": 34,
+          "hotspot": 7
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 2337,
+            "crack": 34
+          },
+          "IR": {
+            "solar_panel": 2067,
+            "hotspot": 7
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 1698,
+        "frames": 849,
+        "groups": [
+          "G01",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 21889,
+          "hotspot": 254
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 11305
+          },
+          "IR": {
+            "solar_panel": 10584,
+            "hotspot": 254
+          }
+        }
+      },
+      "validation": {
+        "images": 394,
+        "frames": 197,
+        "groups": [
+          "G02"
+        ],
+        "gt": {
+          "solar_panel": 33921,
+          "hotspot": 190
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 18248
+          },
+          "IR": {
+            "solar_panel": 15673,
+            "hotspot": 190
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2046,
+        "frames": 1023,
+        "groups": [
+          "G01",
+          "G02",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 54715,
+          "hotspot": 413
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 28914
+          },
+          "IR": {
+            "solar_panel": 25801,
+            "hotspot": 413
+          }
+        }
+      },
+      "validation": {
+        "images": 46,
+        "frames": 23,
+        "groups": [
+          "G03"
+        ],
+        "gt": {
+          "solar_panel": 1095,
+          "hotspot": 31
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 639
+          },
+          "IR": {
+            "solar_panel": 456,
+            "hotspot": 31
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 1482,
+        "frames": 741,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "solar_panel": 51387,
+          "crack": 42,
+          "hotspot": 228
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 27495,
+            "crack": 42
+          },
+          "IR": {
+            "solar_panel": 23892,
+            "hotspot": 228
+          }
+        }
+      },
+      "validation": {
+        "images": 610,
+        "frames": 305,
+        "groups": [
+          "G04"
+        ],
+        "gt": {
+          "crack": 310,
+          "solar_panel": 4423,
+          "hotspot": 216
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 310,
+            "solar_panel": 2058
+          },
+          "IR": {
+            "solar_panel": 2365,
+            "hotspot": 216
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2070,
+        "frames": 1035,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 55101,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 29220
+          },
+          "IR": {
+            "solar_panel": 25881,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 22,
+        "frames": 11,
+        "groups": [
+          "G05"
+        ],
+        "gt": {
+          "solar_panel": 709
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 333
+          },
+          "IR": {
+            "solar_panel": 376
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2084,
+        "frames": 1042,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 54957,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 29049
+          },
+          "IR": {
+            "solar_panel": 25908,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 8,
+        "frames": 4,
+        "groups": [
+          "G06"
+        ],
+        "gt": {
+          "solar_panel": 853
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 504
+          },
+          "IR": {
+            "solar_panel": 349
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 1976,
+        "frames": 988,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G08",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 344,
+          "solar_panel": 55243,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 344,
+            "solar_panel": 29260
+          },
+          "IR": {
+            "solar_panel": 25983,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 116,
+        "frames": 58,
+        "groups": [
+          "G07"
+        ],
+        "gt": {
+          "solar_panel": 567,
+          "crack": 8
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 293,
+            "crack": 8
+          },
+          "IR": {
+            "solar_panel": 274
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2078,
+        "frames": 1039,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G09",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 54744,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 28947
+          },
+          "IR": {
+            "solar_panel": 25797,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 14,
+        "frames": 7,
+        "groups": [
+          "G08"
+        ],
+        "gt": {
+          "solar_panel": 1066
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 606
+          },
+          "IR": {
+            "solar_panel": 460
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2056,
+        "frames": 1028,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G10",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 52626,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 27933
+          },
+          "IR": {
+            "solar_panel": 24693,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 36,
+        "frames": 18,
+        "groups": [
+          "G09"
+        ],
+        "gt": {
+          "solar_panel": 3184
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 1620
+          },
+          "IR": {
+            "solar_panel": 1564
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 1948,
+        "frames": 974,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G11",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 54762,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 29005
+          },
+          "IR": {
+            "solar_panel": 25757,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 144,
+        "frames": 72,
+        "groups": [
+          "G10"
+        ],
+        "gt": {
+          "solar_panel": 1048
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 548
+          },
+          "IR": {
+            "solar_panel": 500
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2012,
+        "frames": 1006,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G12"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 54306,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 28704
+          },
+          "IR": {
+            "solar_panel": 25602,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 80,
+        "frames": 40,
+        "groups": [
+          "G11"
+        ],
+        "gt": {
+          "solar_panel": 1504
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 849
+          },
+          "IR": {
+            "solar_panel": 655
+          }
+        }
+      }
+    },
+    {
+      "train": {
+        "images": 2046,
+        "frames": 1023,
+        "groups": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10",
+          "G11"
+        ],
+        "gt": {
+          "crack": 352,
+          "solar_panel": 52774,
+          "hotspot": 444
+        },
+        "per_modality": {
+          "EO": {
+            "crack": 352,
+            "solar_panel": 28035
+          },
+          "IR": {
+            "solar_panel": 24739,
+            "hotspot": 444
+          }
+        }
+      },
+      "validation": {
+        "images": 46,
+        "frames": 23,
+        "groups": [
+          "G12"
+        ],
+        "gt": {
+          "solar_panel": 3036
+        },
+        "per_modality": {
+          "EO": {
+            "solar_panel": 1518
+          },
+          "IR": {
+            "solar_panel": 1518
+          }
+        }
+      }
+    }
+  ],
+  "hash_distances": {
+    "G01": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 287,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 22.0,
+            "median": 30.0,
+            "p90": 36.0,
+            "max": 46.0
+          },
+          "fraction_le2": 0.010452961672473868,
+          "fraction_le4": 0.010452961672473868,
+          "fraction_le8": 0.013937282229965157
+        },
+        "nearest_within_group": {
+          "n": 288,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 2.0,
+            "median": 8.0,
+            "p90": 14.0,
+            "max": 18.0
+          },
+          "fraction_le2": 0.20833333333333334,
+          "fraction_le4": 0.2951388888888889,
+          "fraction_le8": 0.625
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 287,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 24.0,
+            "median": 30.0,
+            "p90": 36.0,
+            "max": 44.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.006968641114982578,
+          "fraction_le8": 0.017421602787456445
+        },
+        "nearest_within_group": {
+          "n": 288,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 2.0,
+            "median": 8.0,
+            "p90": 16.0,
+            "max": 22.0
+          },
+          "fraction_le2": 0.11805555555555555,
+          "fraction_le4": 0.2361111111111111,
+          "fraction_le8": 0.5590277777777778
+        }
+      }
+    },
+    "G02": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 196,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 7.0,
+            "median": 28.0,
+            "p90": 34.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.04591836734693878,
+          "fraction_le4": 0.0663265306122449,
+          "fraction_le8": 0.11734693877551021
+        },
+        "nearest_within_group": {
+          "n": 197,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 4.800000000000011,
+            "max": 8.0
+          },
+          "fraction_le2": 0.7614213197969543,
+          "fraction_le4": 0.8984771573604061,
+          "fraction_le8": 1.0
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 196,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 8.0,
+            "median": 28.0,
+            "p90": 36.0,
+            "max": 40.0
+          },
+          "fraction_le2": 0.030612244897959183,
+          "fraction_le4": 0.05612244897959184,
+          "fraction_le8": 0.10714285714285714
+        },
+        "nearest_within_group": {
+          "n": 197,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 6.800000000000011,
+            "max": 18.0
+          },
+          "fraction_le2": 0.5888324873096447,
+          "fraction_le4": 0.7817258883248731,
+          "fraction_le8": 0.9289340101522843
+        }
+      }
+    },
+    "G03": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 22,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 24.0,
+            "median": 30.0,
+            "p90": 36.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.045454545454545456,
+          "fraction_le8": 0.045454545454545456
+        },
+        "nearest_within_group": {
+          "n": 23,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 2.0,
+            "median": 12.0,
+            "p90": 25.6,
+            "max": 28.0
+          },
+          "fraction_le2": 0.17391304347826086,
+          "fraction_le4": 0.2608695652173913,
+          "fraction_le8": 0.30434782608695654
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 22,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 26.2,
+            "median": 31.0,
+            "p90": 34.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.045454545454545456,
+          "fraction_le8": 0.045454545454545456
+        },
+        "nearest_within_group": {
+          "n": 23,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 16.0,
+            "p90": 22.0,
+            "max": 24.0
+          },
+          "fraction_le2": 0.17391304347826086,
+          "fraction_le4": 0.2608695652173913,
+          "fraction_le8": 0.34782608695652173
+        }
+      }
+    },
+    "G04": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 304,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 16.0,
+            "median": 28.0,
+            "p90": 34.0,
+            "max": 40.0
+          },
+          "fraction_le2": 0.003289473684210526,
+          "fraction_le4": 0.009868421052631578,
+          "fraction_le8": 0.04276315789473684
+        },
+        "nearest_within_group": {
+          "n": 305,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 4.0,
+            "p90": 10.0,
+            "max": 20.0
+          },
+          "fraction_le2": 0.4360655737704918,
+          "fraction_le4": 0.6950819672131148,
+          "fraction_le8": 0.8524590163934426
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 304,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 18.0,
+            "median": 30.0,
+            "p90": 36.0,
+            "max": 40.0
+          },
+          "fraction_le2": 0.003289473684210526,
+          "fraction_le4": 0.013157894736842105,
+          "fraction_le8": 0.023026315789473683
+        },
+        "nearest_within_group": {
+          "n": 305,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 16.0,
+            "max": 22.0
+          },
+          "fraction_le2": 0.5901639344262295,
+          "fraction_le4": 0.6852459016393443,
+          "fraction_le8": 0.7737704918032787
+        }
+      }
+    },
+    "G05": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 10,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 13.2,
+            "median": 24.0,
+            "p90": 28.799999999999997,
+            "max": 36.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.1
+        },
+        "nearest_within_group": {
+          "n": 11,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 6.0,
+            "median": 16.0,
+            "p90": 18.0,
+            "max": 20.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.18181818181818182
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 10,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 18.6,
+            "median": 26.0,
+            "p90": 32.8,
+            "max": 40.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.1
+        },
+        "nearest_within_group": {
+          "n": 11,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 6.0,
+            "median": 10.0,
+            "p90": 18.0,
+            "max": 20.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.18181818181818182
+        }
+      }
+    },
+    "G06": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 3,
+          "quantiles": {
+            "min": 8.0,
+            "p10": 10.0,
+            "median": 18.0,
+            "p90": 19.6,
+            "max": 20.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.3333333333333333
+        },
+        "nearest_within_group": {
+          "n": 4,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 4.0,
+            "median": 4.0,
+            "p90": 13.800000000000002,
+            "max": 18.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.75,
+          "fraction_le8": 0.75
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 3,
+          "quantiles": {
+            "min": 14.0,
+            "p10": 16.0,
+            "median": 24.0,
+            "p90": 25.6,
+            "max": 26.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.0
+        },
+        "nearest_within_group": {
+          "n": 4,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 2.0,
+            "median": 8.0,
+            "p90": 21.0,
+            "max": 24.0
+          },
+          "fraction_le2": 0.5,
+          "fraction_le4": 0.5,
+          "fraction_le8": 0.5
+        }
+      }
+    },
+    "G07": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 57,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 20.0,
+            "median": 30.0,
+            "p90": 36.0,
+            "max": 46.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.03508771929824561
+        },
+        "nearest_within_group": {
+          "n": 58,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 6.0,
+            "median": 10.0,
+            "p90": 16.0,
+            "max": 24.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.06896551724137931,
+          "fraction_le8": 0.41379310344827586
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 57,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 20.0,
+            "median": 28.0,
+            "p90": 34.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.017543859649122806
+        },
+        "nearest_within_group": {
+          "n": 58,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 6.0,
+            "median": 10.0,
+            "p90": 18.0,
+            "max": 28.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.06896551724137931,
+          "fraction_le8": 0.3620689655172414
+        }
+      }
+    },
+    "G08": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 6,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 1.0,
+            "median": 4.0,
+            "p90": 8.0,
+            "max": 10.0
+          },
+          "fraction_le2": 0.3333333333333333,
+          "fraction_le4": 0.6666666666666666,
+          "fraction_le8": 0.8333333333333334
+        },
+        "nearest_within_group": {
+          "n": 7,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 4.0,
+            "max": 4.0
+          },
+          "fraction_le2": 0.5714285714285714,
+          "fraction_le4": 1.0,
+          "fraction_le8": 1.0
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 6,
+          "quantiles": {
+            "min": 6.0,
+            "p10": 7.0,
+            "median": 16.0,
+            "p90": 16.0,
+            "max": 16.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.3333333333333333
+        },
+        "nearest_within_group": {
+          "n": 7,
+          "quantiles": {
+            "min": 4.0,
+            "p10": 4.0,
+            "median": 6.0,
+            "p90": 12.8,
+            "max": 14.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.2857142857142857,
+          "fraction_le8": 0.7142857142857143
+        }
+      }
+    },
+    "G09": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 17,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 2.0,
+            "median": 16.0,
+            "p90": 26.0,
+            "max": 30.0
+          },
+          "fraction_le2": 0.17647058823529413,
+          "fraction_le4": 0.29411764705882354,
+          "fraction_le8": 0.35294117647058826
+        },
+        "nearest_within_group": {
+          "n": 18,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 2.0,
+            "median": 2.0,
+            "p90": 4.0,
+            "max": 6.0
+          },
+          "fraction_le2": 0.6111111111111112,
+          "fraction_le4": 0.9444444444444444,
+          "fraction_le8": 1.0
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 17,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 4.4,
+            "median": 14.0,
+            "p90": 24.8,
+            "max": 30.0
+          },
+          "fraction_le2": 0.11764705882352941,
+          "fraction_le4": 0.11764705882352941,
+          "fraction_le8": 0.4117647058823529
+        },
+        "nearest_within_group": {
+          "n": 18,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 4.0,
+            "max": 18.0
+          },
+          "fraction_le2": 0.8333333333333334,
+          "fraction_le4": 0.9444444444444444,
+          "fraction_le8": 0.9444444444444444
+        }
+      }
+    },
+    "G10": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 71,
+          "quantiles": {
+            "min": 14.0,
+            "p10": 22.0,
+            "median": 28.0,
+            "p90": 34.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.0
+        },
+        "nearest_within_group": {
+          "n": 72,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 2.0,
+            "median": 8.0,
+            "p90": 18.0,
+            "max": 24.0
+          },
+          "fraction_le2": 0.1527777777777778,
+          "fraction_le4": 0.2222222222222222,
+          "fraction_le8": 0.5555555555555556
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 71,
+          "quantiles": {
+            "min": 8.0,
+            "p10": 20.0,
+            "median": 28.0,
+            "p90": 36.0,
+            "max": 40.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.014084507042253521
+        },
+        "nearest_within_group": {
+          "n": 72,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 4.200000000000001,
+            "median": 12.0,
+            "p90": 20.0,
+            "max": 22.0
+          },
+          "fraction_le2": 0.027777777777777776,
+          "fraction_le4": 0.1111111111111111,
+          "fraction_le8": 0.2638888888888889
+        }
+      }
+    },
+    "G11": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 39,
+          "quantiles": {
+            "min": 12.0,
+            "p10": 18.0,
+            "median": 28.0,
+            "p90": 36.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.0
+        },
+        "nearest_within_group": {
+          "n": 40,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 7.800000000000001,
+            "median": 12.0,
+            "p90": 20.200000000000003,
+            "max": 24.0
+          },
+          "fraction_le2": 0.05,
+          "fraction_le4": 0.05,
+          "fraction_le8": 0.425
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 39,
+          "quantiles": {
+            "min": 16.0,
+            "p10": 23.200000000000003,
+            "median": 30.0,
+            "p90": 36.0,
+            "max": 38.0
+          },
+          "fraction_le2": 0.0,
+          "fraction_le4": 0.0,
+          "fraction_le8": 0.0
+        },
+        "nearest_within_group": {
+          "n": 40,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 4.0,
+            "median": 12.0,
+            "p90": 18.60000000000001,
+            "max": 24.0
+          },
+          "fraction_le2": 0.05,
+          "fraction_le4": 0.125,
+          "fraction_le8": 0.175
+        }
+      }
+    },
+    "G12": {
+      "EO": {
+        "lexical_adjacency": {
+          "n": 22,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 6.0,
+            "median": 18.0,
+            "p90": 24.0,
+            "max": 26.0
+          },
+          "fraction_le2": 0.045454545454545456,
+          "fraction_le4": 0.045454545454545456,
+          "fraction_le8": 0.2727272727272727
+        },
+        "nearest_within_group": {
+          "n": 23,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 2.0,
+            "max": 4.0
+          },
+          "fraction_le2": 0.9130434782608695,
+          "fraction_le4": 1.0,
+          "fraction_le8": 1.0
+        }
+      },
+      "IR": {
+        "lexical_adjacency": {
+          "n": 22,
+          "quantiles": {
+            "min": 2.0,
+            "p10": 8.0,
+            "median": 21.0,
+            "p90": 30.0,
+            "max": 34.0
+          },
+          "fraction_le2": 0.045454545454545456,
+          "fraction_le4": 0.09090909090909091,
+          "fraction_le8": 0.22727272727272727
+        },
+        "nearest_within_group": {
+          "n": 23,
+          "quantiles": {
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 2.0,
+            "p90": 4.0,
+            "max": 6.0
+          },
+          "fraction_le2": 0.5217391304347826,
+          "fraction_le4": 0.9565217391304348,
+          "fraction_le8": 1.0
+        }
+      }
+    }
+  },
+  "seconds": 12.691987799946219,
+  "ordering_caveat": "Anonymous filenames have no guaranteed temporal order; lexical adjacency is not temporal adjacency."
+}

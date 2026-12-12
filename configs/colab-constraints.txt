@@ -1,0 +1,3 @@
+# Colab submitted GPU snapshot queried 2026-11-16; test in isolated Python 3.13.
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130

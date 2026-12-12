@@ -1,0 +1,39 @@
+{
+ "protocol_version": 1,
+ "owner": "linick",
+ "resource_alias": "linick-gpu",
+ "updated_at": "2026-11-27T15:00:00+08:00",
+ "task_id": "linick-wp57-dual-veto",
+ "revision": 1,
+ "status": "review",
+ "title": "Dual-model veto deletion of old-detector colour hotspots (GPT round 11 WP57)",
+ "hypothesis": "gdc colour hotspots supported mainly by the old wp28 detector, without independent shape-rule support (top & drop >= 30), that both new detectors (agc, cam) score below tau_del are mostly false positives; tau_del chosen only on external PV-HSD sequences.",
+ "deliverables": [
+  "scratch wp57_ext.py: PV-HSD val deletion pool per render and tau in {.01,.03,.05,.10,.15}",
+  "scratch wp57_test.py: test-side candidate counts and LB-pool overlaps"
+ ],
+ "validation": {
+  "dataset_version": "PV-HSD-2025 local copy + runs/wp25 sequence-held-out split",
+  "split_sha256": null,
+  "evaluator_version": "eval55.py / eval56.py report"
+ },
+ "budget": {
+  "max_gpu_hours": 0,
+  "max_runs": 0
+ },
+ "experiments": [
+  "external-deletion-pool"
+ ],
+ "handoff": {
+  "summary": "External (8 renders, 571 frames): deletion pool old>=.15 & top & ~rule & agc<tau & cam<tau is small: tau .10 n 9-39 per render, pooled precision ~.12 (he .04, far .00, sub .10, lin .11, orig .17, phe5 .19, sharp .21, soft .28 = reverse), tau .15 pooled ~.19 (soft .38, orig .33). Test: gdc colour hot 1576 (rule 939, old>=.15 1017); dual-veto candidates tau .10 = 288 but only 33 old-supported (tau .15: 63); the rest overlap LB pool hwE (29%, above deletion break-even .25). Fails GPT's pre-registered scale criterion (>=100 candidates) and has a soft-render reversal; expected gain ~+.0007 total at tau .10.",
+  "next_action": "Low priority: only build gdl minus the 33 (tau .10, old-supported) as a spare-slot pool test after w5t/w5a are read; otherwise WP58.",
+  "blockers": [],
+  "evidence": [
+   "submissions/檔名對照.md (11-27 WP57 bullet)"
+  ]
+ },
+ "results": {
+  "verdict": "weak / not deployed (scale criterion failed)",
+  "summary": "External (8 renders, 571 frames): deletion pool old>=.15 & top & ~rule & agc<tau & cam<tau is small: tau .10 n 9-39 per render, pooled precision ~.12 (he .04, far .00, sub .10, lin .11, orig .17, phe5 .19, sharp .21, soft .28 = reverse), tau .15 pooled ~.19 (soft .38, orig .33). Test: gdc colour hot 1576 (rule 939, old>=.15 1017); dual-veto candidates tau .10 = 288 but only 33 old-supported (tau .15: 63); the rest overlap LB pool hwE (29%, above deletion break-even .25). Fails GPT's pre-registered scale criterion (>=100 candidates) and has a soft-render reversal; expected gain ~+.0007 total at tau .10."
+ }
+}
