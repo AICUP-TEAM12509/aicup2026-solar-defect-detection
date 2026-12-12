@@ -4,7 +4,7 @@
 > **GitHub 儲存庫**：https://github.com/AICUP-TEAM12509/aicup2026-solar-defect-detection  
 > **Hugging Face 模型權重**：https://huggingface.co/TEAM12509/aicup2026-solar-hotspot-weights  
 > **Public LB 最高紀錄**：`0.8703571`（`gdl_0870_v12p1.json`）  
-> **最終鎖定提交**：`gdl_0870_v12p2.json` — **Public LB `0.8685452` / Private LB `0.8360559`（Rank 102 / 368）**  
+> **最終鎖定提交**：`gdl_0870_v12p2.json` — **Public LB `0.8685452`（Rank 102 / 368） / Private LB `0.8360559`（Rank 74 / 368，前 20.1%）**  
 > **技術報告**：[docs/AI_CUP_2026_Technical_Report.md](docs/AI_CUP_2026_Technical_Report.md) ｜ [docs/AI_CUP_2026_Technical_Report.pdf](docs/AI_CUP_2026_Technical_Report.pdf)
 
 ---
